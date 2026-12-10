@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "review": "editorial_draft_not_kitchen_tested",
+  "recipes": {
+    "r002": {
+      "steps": [
+        "Încălzește cuptorul la 200°C (căldură sus-jos). Spală și curăță {i001}, apoi taie-i în bucăți de 3 cm.",
+        "Amestecă într-un bol {i145}, {i013} zdrobit, {i112} și {i110}. Unge {i055} și cartofii cu amestecul.",
+        "Așază totul într-o tavă într-un singur strat. Coace 40–50 minute; întoarce cartofii după 25 minute.",
+        "Verifică dacă partea cea mai groasă a puiului atinge 74°C fără să atingi osul cu termometrul. Cartofii trebuie să fie moi. Împarte în porții."
+      ]
+    },
+    "r003": {
+      "steps": [
+        "Toacă mărunt {i002} și {i013}. Încălzește {i146} într-o tigaie, la foc mediu.",
+        "Călește ceapa 4 minute și usturoiul 30 secunde. Adaugă {i059}, desfă-o cu spatula și gătește 7–9 minute până carnea atinge 71°C.",
+        "Adaugă {i137} și {i110}. Fierbe la foc mic 15–20 minute, amestecând din când în când.",
+        "Fierbe {i089} în apă conform timpului de pe ambalaj. Scurge pastele și amestecă-le cu sosul 1 minut. Împarte în porții."
+      ]
+    },
+    "r004": {
+      "steps": [
+        "Taie {i006} cubulețe și rade {i082}. Bate {i152} cu {i110} într-un bol.",
+        "Încinge {i145} într-o tigaie antiaderentă, la foc mediu. Călește ardeiul 3–4 minute.",
+        "Redu focul, toarnă ouăle și presară cașcavalul. Acoperă 4–6 minute, până oul este complet închegat. Împarte omleta în porții."
+      ]
+    },
+    "r005": {
+      "steps": [
+        "Pune {i144} într-o crăticioară la foc mediu. Când laptele începe să fiarbă ușor, adaugă {i092}.",
+        "Redu focul și amestecă 5–7 minute, până fulgii se înmoaie. Dacă este prea dens, adaugă puțină apă potabilă.",
+        "Curăță și feliază {i035}. Împarte terciul în boluri, adaugă banana și {i120}. Servește imediat."
+      ]
+    },
+    "r006": {
+      "steps": [
+        "Spală {i033}, scoate cotoarele și taie merele în cuburi mici.",
+        "Distribuie {i077} în boluri. Adaugă merele, {i130} tocate și {i127}.",
+        "Amestecă ușor. Servește rece; păstrează iaurtul la frigider până la servire."
+      ]
+    },
+    "r011": {
+      "steps": [
+        "Clătește {i087}. Toacă {i002} și {i003}; taie {i054} în cuburi de aproximativ 2 cm.",
+        "Încinge {i145} într-o cratiță. Călește ceapa și morcovul 4 minute, apoi adaugă puiul și rumenește 5 minute.",
+        "Adaugă orezul, {i150} și {i110}. Adu la fierbere, acoperă și gătește la foc mic 15–20 minute.",
+        "Verifică dacă orezul este fraged și puiul atinge 74°C. Lasă acoperit 5 minute, apoi împarte în porții."
+      ]
+    },
+    "r012": {
+      "steps": [
+        "Spală {i007} și {i008}; taie-le în bucăți. Taie {i002} în felii subțiri.",
+        "Pune legumele într-un bol și adaugă {i080} cuburi și {i141} scurse.",
+        "Adaugă {i146} și {i114}. Amestecă delicat și împarte în porții."
+      ]
+    },
+    "r018": {
+      "steps": [
+        "Clătește {i087} și fierbe-l în apă conform ambalajului. Taie {i015} în buchețele și fierbe-l separat 5–7 minute.",
+        "Încălzește cuptorul la 190°C. Unge {i070} cu {i146} și presară {i110}.",
+        "Coace somonul aproximativ 12–18 minute, în funcție de grosime, până atinge 63°C în centru.",
+        "Taie {i037} în felii. Servește somonul cu orezul, broccoli și lămâia, împărțind totul în porții."
+      ]
+    },
+    "r030": {
+      "steps": [
+        "Spală {i033}, îndepărtează cotoarele și taie merele cuburi.",
+        "Curăță {i035}, {i036} și {i039}; taie-le în bucăți de o îmbucătură.",
+        "Stoarce {i037} peste fructe, amestecă și servește imediat în boluri."
+      ]
+    },
+    "r033": {
+      "steps": [
+        "Scurge și clătește {i104}; cantitatea este de năut scurs. Stoarce {i037} și curăță {i013}.",
+        "Mixează năutul cu {i146}, sucul de lămâie, usturoiul, {i129} și {i110} timp de 1–2 minute.",
+        "Dacă pasta este prea densă, adaugă apă potabilă câte o lingură și mixează. Servește rece."
+      ]
+    },
+    "r038": {
+      "steps": [
+        "Taie {i093} felii. Prăjește-le 2–3 minute pe fiecare parte într-o tigaie uscată.",
+        "Taie {i007} cuburi și toacă {i115}. Amestecă-le cu {i146} și {i110}.",
+        "Freacă pâinea caldă cu {i013} curățat, distribuie roșiile peste felii și servește imediat."
+      ]
+    },
+    "r043": {
+      "steps": [
+        "Spală {i017} și scurge-l. Bate {i152} cu {i084} ras și {i110}.",
+        "Încălzește {i146} la foc mediu și gătește spanacul 2–3 minute până se înmoaie.",
+        "Toarnă ouăle peste spanac. Redu focul, acoperă și gătește 6–8 minute, până ouăle se încheagă complet. Taie în porții."
+      ]
+    },
+    "r048": {
+      "steps": [
+        "Taie {i054} în fâșii. Amestecă puiul cu {i166}, {i145} și {i110}.",
+        "Gătește puiul într-o tigaie la foc mediu-mare 7–10 minute, întorcându-l, până atinge 74°C.",
+        "Taie {i049}, {i007} și {i002} cuburi; stoarce {i182} peste ele și adaugă {i167} tocat.",
+        "Încălzește {i158} într-o tigaie uscată 20–30 secunde pe fiecare parte. Umple cu pui și legume și împarte în porții."
+      ]
+    },
+    "r050": {
+      "steps": [
+        "Taie {i158} în triunghiuri, așază-le pe o tavă și coace la 190°C aproximativ 8–12 minute, până devin crocante.",
+        "Curăță {i049} și zdrobește pulpa cu sucul din {i182} și {i110}.",
+        "Toacă {i007}, {i002} și {i167}; amestecă-le cu avocado. Servește cu tortilla crocantă."
+      ]
+    },
+    "r052": {
+      "steps": [
+        "Amestecă {i090} cu {i136} într-un bol. Separat, bate {i152} cu {i144}.",
+        "Toarnă lichidul peste făină și amestecă până nu mai rămân porțiuni uscate; nu bate excesiv. Lasă 5 minute.",
+        "Încinge o tigaie antiaderentă la foc mediu. Folosește treptat {i085} pentru uns tigaia. Toarnă câte o porție mică de aluat.",
+        "Coace aproximativ 2 minute până apar bule, întoarce și mai coace 1–2 minute, până centrul este gătit. Repetă cu aluatul rămas.",
+        "Servește clătitele cu {i171}, împărțind cantitatea între porții."
+      ]
+    },
+    "r054": {
+      "steps": [
+        "Fierbe {i088} conform instrucțiunilor de pe ambalaj. Scurge pastele.",
+        "Topește {i085} la foc mic, adaugă {i090} și amestecă 1 minut cu telul.",
+        "Adaugă treptat {i144}, amestecând continuu. Fierbe ușor 3–5 minute până se îngroașă.",
+        "Oprește focul, adaugă {i162} ras și {i110}. Amestecă până se topește, apoi încorporează pastele."
+      ]
+    },
+    "r065": {
+      "steps": [
+        "Distribuie {i078} în boluri.",
+        "Toacă {i130} și împrăștie-le peste iaurt.",
+        "Adaugă {i127} și servește rece."
+      ]
+    },
+    "r066": {
+      "steps": [
+        "Taie {i054} cuburi. Amestecă-l cu {i146}, {i114} și jumătate din sucul stors din {i037}. Marinează 10 minute la frigider.",
+        "Rade {i008}, stoarce excesul de lichid și amestecă cu {i078}, {i013} zdrobit și sucul de lămâie rămas.",
+        "Gătește puiul într-o tigaie încinsă 8–12 minute, până atinge 74°C în centru.",
+        "Încălzește {i100} și servește cu puiul și sosul de iaurt."
+      ]
+    },
+    "r092": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului. Taie {i054} cuburi de 2 cm.",
+        "Amestecă {i148}, {i127}, {i125} ras și {i013} zdrobit într-un bol.",
+        "Încinge {i145} la foc mediu-mare și rumenește puiul 5–7 minute. Adaugă sosul și gătește încă 3–5 minute, până puiul atinge 74°C.",
+        "Servește imediat peste orez, împărțind în porții."
+      ]
+    },
+    "r095": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului și scurge-l. Taie {i003} cuburi și pregătește {i020}.",
+        "Încinge jumătate din {i145} într-o tigaie. Bate {i152} și gătește-le până sunt complet închegate; scoate-le pe o farfurie.",
+        "Adaugă restul uleiului și gătește morcovii și mazărea 4–5 minute. Adaugă orezul și {i148}; amestecă 2–3 minute.",
+        "Pune ouăle înapoi în tigaie, amestecă 1 minut și servește imediat."
+      ]
+    },
+    "r100": {
+      "steps": [
+        "Fierbe {i154} conform ambalajului. Scurge și clătește {i104}; cantitatea este de năut scurs.",
+        "Toacă {i002}, {i013} și {i125}. Încinge {i145} și călește ceapa 5 minute, apoi usturoiul și ghimbirul 1 minut.",
+        "Adaugă {i170} și amestecă 30 secunde. Pune {i137} și năutul; fierbe la foc mic 15–20 minute.",
+        "Servește sosul cu năut peste orez, împărțind în porții."
+      ]
+    },
+    "r113": {
+      "steps": [
+        "Prăjește {i093} până devine crocantă. Curăță {i049} și zdrobește pulpa cu sucul stors din {i037} și {i110}.",
+        "Gătește {i152} într-o tigaie antiaderentă până sunt complet închegate.",
+        "Întinde avocado pe pâine, adaugă ouăle și servește."
+      ]
+    }
+  }
+}
