@@ -16,7 +16,7 @@ public final class NutritionPlanner {
  }
  /** Lower score is better. A complete day may be compared with voluntary targets. */
  public static double loss(Day d,int kcal,int protein){
-  double loss=(4-d.planned)*150.0+(d.planned-d.complete)*28.0;
+  double loss=(4-d.planned)*1000.0+(d.planned-d.complete)*320.0;
   if(!d.isComplete())return loss;
   if(kcal>0)loss+=Math.min(180,100*Math.abs(d.known[0]-kcal)/kcal);
   if(protein>0)loss+=Math.min(90,65*Math.max(0,protein-d.known[1])/protein);
