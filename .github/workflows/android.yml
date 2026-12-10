@@ -15,6 +15,9 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
       - run: python tools/build_db.py
+      - name: Import generic USDA nutrition records
+        run: |
+          python tools/import_usda.py || echo '::warning::USDA import unavailable; nutrition stays unknown'
       - name: Package licensed food photographs
         run: |
           python -m pip install Pillow==11.3.0 CairoSVG==2.8.2
