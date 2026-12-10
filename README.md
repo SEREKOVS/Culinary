@@ -2,9 +2,9 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.5.0-dev
+## v0.6.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
-- Interfață Android nativă, crem-verde; onboarding în 6 pași (magazin, buget/persoane/zile, obiective, bucătării, stil alimentar, timp și varietate), Acasă, Explorează, Meniu, Cumpărături, Profil.
+- Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
 - Selecția de supermarket nu înseamnă acces la produsele lui: prețurile reale nu sunt importate. Simularea de prețuri este opțională, marcată DEMO, fără legătură cu comerciantul. Bugetul nu este garantat în modul real.
 - Ecran de abonament demonstrativ; nicio plată efectivă.
@@ -51,3 +51,6 @@ Buget: slider 10–2.000 lei, pas 10 lei, editare exactă 1–100.000 lei și co
 
 ## v0.5 — integritate vizuală și date culinare
 Aliniere grile la marginea superioară, surse logo explicite fără fallback arbitrar către parteneri, fallback la numele magazinului. 22 rețete editoriale proprii cu pași parametrizați după gramajul din catalog; restul sunt draft scurt. Porțiile din detalii sunt independente de plan. Motorul folosește un scor euristic pentru tema culinară zilnică, varietate, priorități, familii de ingrediente și repetări; nu este optimizator medical sau garanție de compatibilitate. Import USDA SR Legacy: `python tools/import_usda.py`; mapări generice și conversii ml/bucăți aproximative; totaluri numai când fiecare ingredient are date. Prețurile reale rămân neintegrate: `python tools/import_prices.py date.csv --authorized` validează observații datate, nu descarcă date și nu le conectează încă la coș. Format CSV: ingredient_id,chain,store_id,product_id,product_name,pack_quantity,unit,price_lei,observed_at,source_url. Nu utiliza fără drepturi de reutilizare. Surse de referință: https://fdc.nal.usda.gov/download-datasets/ și https://monitorulpreturilor.info/Home/ .
+
+## v0.6 — profil și bucătărie
+Profil opțional pentru un singur adult (19–78 ani), local în SharedPreferences: vârstă, înălțime, greutate, sex pentru calcul, activitate. Estimare orientativă Mifflin–St Jeor (https://doi.org/10.1093/ajcn/51.2.241), multiplicatori de activitate aproximativi 1.2/1.55/1.725. Nu se calculează deficit automat, nu se recomandă dietă medicală. Ținte manuale opționale de energie/proteine sunt salvate pentru panoul v0.7, nu garantează atingerea lor și nu modifică porțiile familiei. Profilul se poate șterge prin dezactivarea lui. Echipamente vizuale și metadate editoriale pentru 114 rețete; filtre în generare, înlocuire și restaurare, inclusiv rețete fără gătit. Air fryer și microunde sunt opțiuni pentru extindere, fără rețete dedicate. Ingrediente preferate cu scor pozitiv și excluse strict pe ID; nu echivalează cu siguranța pentru alergii. Prețurile reale, acoperirea nutriției și fotografiile complete rămân neintegrate/incomplete. Datele personale nu sunt trimise pe server în acest prototip.
