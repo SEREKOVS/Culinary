@@ -42,7 +42,7 @@ public class MainActivity extends Activity {
  boolean cooking=false;
  final LinkedHashSet<String> liked=new LinkedHashSet<>(), skipped=new LinkedHashSet<>();
  final ArrayList<String> tasteDeck=new ArrayList<>();
- JSONObject photoCredits=new JSONObject(), detailedRecipes=new JSONObject();
+ JSONObject photoCredits=new JSONObject(), detailedRecipes=new JSONObject(), nutritionData=new JSONObject();
  final android.util.LruCache<String,android.graphics.Bitmap> photos=new android.util.LruCache<>(12*1024*1024){@Override protected int sizeOf(String k,android.graphics.Bitmap v){return v.getByteCount();}};
  boolean demo=false, onlyFavorites=false;
  String query="";
@@ -63,7 +63,7 @@ public class MainActivity extends Activity {
    budget=Math.max(1,prefs.getInt("budget",250));store=Math.max(0,Math.min(stores.size()-1,prefs.getInt("store",0)));
    demo=prefs.getBoolean("demo",false);selected.addAll(prefs.getStringSet("cuisines",Collections.emptySet()));favorites.addAll(prefs.getStringSet("favorites",Collections.emptySet()));
    selected.retainAll(cuisines.keySet());favorites.retainAll(recipes.keySet());
-   liked.addAll(prefs.getStringSet("liked",Collections.emptySet()));skipped.addAll(prefs.getStringSet("skipped",Collections.emptySet()));liked.retainAll(recipes.keySet());skipped.retainAll(recipes.keySet());setupDone=prefs.getBoolean("onboarding_v4",false);cookLimit=prefs.getInt("cookLimit",0);repeatMode=prefs.getInt("repeatMode",0);avoid.addAll(prefs.getStringSet("avoid",Collections.emptySet()));goal=prefs.getString("goal","balanced");diet=prefs.getString("diet","all");priorities.addAll(prefs.getStringSet("priorities",Collections.emptySet()));liked.clear();skipped.clear();try{photoCredits=new JSONObject(readAsset("photos/credits.json"));}catch(Exception ignored){}try{detailedRecipes=new JSONObject(readAsset("detailed_recipes.json")).getJSONObject("recipes");}catch(Exception ignored){}
+   liked.addAll(prefs.getStringSet("liked",Collections.emptySet()));skipped.addAll(prefs.getStringSet("skipped",Collections.emptySet()));liked.retainAll(recipes.keySet());skipped.retainAll(recipes.keySet());setupDone=prefs.getBoolean("onboarding_v4",false);cookLimit=prefs.getInt("cookLimit",0);repeatMode=prefs.getInt("repeatMode",0);avoid.addAll(prefs.getStringSet("avoid",Collections.emptySet()));goal=prefs.getString("goal","balanced");diet=prefs.getString("diet","all");priorities.addAll(prefs.getStringSet("priorities",Collections.emptySet()));liked.clear();skipped.clear();try{photoCredits=new JSONObject(readAsset("photos/credits.json"));}catch(Exception ignored){}try{detailedRecipes=new JSONObject(readAsset("detailed_recipes.json")).getJSONObject("recipes");}catch(Exception ignored){}try{nutritionData=new JSONObject(readAsset("nutrition.json")).getJSONObject("ingredients");}catch(Exception ignored){}
    generate();restorePlan();render();
   }catch(Exception e){TextView t=new TextView(this);t.setPadding(24,48,24,24);t.setText("Catalogul nu a putut fi deschis. Reinstalează versiunea de test.\n"+e.getClass().getSimpleName());setContentView(t);}
  }
@@ -138,7 +138,7 @@ public class MainActivity extends Activity {
  void eyebrow(String t){body.addView(text(t,11,GREEN,true));gap(body,7);}
  void setupStore(){
   eyebrow("SUPERMARKET");bigTitle(body,"Unde faci cumpărăturile?");subtitle(body,"Alege magazinul pe care îl folosești cel mai des.");
-  for(int i=0;i<stores.size();i+=2){LinearLayout rr=row();rr.setGravity(Gravity.TOP);rr.setClipChildren(false);for(int k=i;k<Math.min(i+2,stores.size());k++){final int ix=k;boolean active=store==ix;
+  for(int i=0;i<stores.size();i+=2){LinearLayout rr=row();rr.setGravity(Gravity.TOP);rr.setClipChildren(false);rr.setClipToPadding(false);for(int k=i;k<Math.min(i+2,stores.size());k++){final int ix=k;boolean active=store==ix;
     LinearLayout c=col();c.setGravity(Gravity.CENTER_HORIZONTAL);c.setPadding(dp(10),dp(7),dp(10),dp(8));GradientDrawable d=bg(active?SOFT:WHITE,16,true);d.setStroke(dp(active?2:1),active?GREEN:LINE);c.setBackground(d);
     LinearLayout cr=row();cr.setGravity(Gravity.END);TextView ck=text(active?"●":"○",15,active?GREEN:MUTED,false);ck.setContentDescription(active?"Selectat":"Neselectat");cr.addView(ck);c.addView(cr,new LinearLayout.LayoutParams(-1,dp(18)));
     android.graphics.Bitmap logo=storeLogo(ix);if(logo!=null){ImageView iv=new ImageView(this);iv.setImageBitmap(logo);iv.setScaleType(ImageView.ScaleType.FIT_CENTER);iv.setContentDescription(stores.get(ix));c.addView(iv,new LinearLayout.LayoutParams(-1,dp(39)));}else{TextView word=text(stores.get(ix),16,GREEN,true);word.setGravity(Gravity.CENTER);c.addView(word,new LinearLayout.LayoutParams(-1,dp(39)));}
@@ -235,7 +235,7 @@ public class MainActivity extends Activity {
   LinearLayout tc=card(body);LinearLayout tr=row();int[] times={15,30,45,0};String[] tl={"15 min","30 min","45 min","Oricât"};for(int i=0;i<times.length;i++){final int ix=i;LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,-2,1);p.setMargins(0,0,i==3?0:dp(5),0);tr.addView(sectionChip(tl[i],cookLimit==times[i],()->{cookLimit=times[ix];save();renderSetup();}),p);}tc.addView(tr);
   smallSection(body,"Varietate");addTileRow(preferenceTile("Mese variate","leaf",repeatMode==0,()->{repeatMode=0;save();renderSetup();}),preferenceTile("Repetă unele mese","repeat",repeatMode==1,()->{repeatMode=1;save();renderSetup();}));
   gap(body,12);LinearLayout c=card(body);c.setBackground(bg(SOFT,18,false));c.addView(text("Planul tău",18,GREEN,true));gap(c,10);c.addView(text(stores.get(store)+" · "+budget+" lei",17,DARK,true));gap(c,5);c.addView(text(people+" persoane · "+days+" zile · "+(days*4)+" mese",13,MUTED,false));
-  note(body,"Prețuri reale și nutriție validate: indisponibile.");setupFooter("Generează meniul  →",()->{setupDone=true;liked.clear();skipped.clear();save();generate();savePlan();dayIndex=0;tab=0;render();});
+  note(body,"Prețuri reale neintegrate. Nutriție afișată doar când datele USDA sunt complete.");setupFooter("Generează meniul  →",()->{setupDone=true;liked.clear();skipped.clear();save();generate();savePlan();dayIndex=0;tab=0;render();});
  }
 
  void restartSetup(){setupDone=false;onboarding=0;showMoreCuisines=false;displayedSetupStep=-1;save();render();}
@@ -360,8 +360,24 @@ public class MainActivity extends Activity {
   }else if(detailTab==1){
    title(l,"Mod de preparare");if(!detailedRecipes.has(r.optString("id")))note(l,"Instrucțiuni scurte, încă în revizuire.");int i=1;for(String step:stepsOf(r)){LinearLayout c=card(l);c.addView(text("PASUL "+(i++),12,GREEN,true));gap(c,7);c.addView(text(step,16,DARK,false));}
   }else{
-   title(l,"Valori nutriționale");LinearLayout c=card(l);c.addView(text("În curs de verificare",18,DARK,true));gap(c,8);note(c,"Caloriile, proteinele, carbohidrații și grăsimile vor fi afișate numai după validarea datelor și a gramajelor.");}
+   renderNutrition(l,r);}
   bottomRecipeButton("▶  Începe să gătești",()->{cooking=true;cookIndex=0;renderRecipe();});
+ }
+
+ double[] nutritionFor(JSONObject r){
+  JSONArray a=r.optJSONArray("ingredients");if(a==null||a.length()==0)return null;double[] total=new double[4];String[] keys={"kcal","protein","carbs","fat"};
+  for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j);if(li==null)return null;JSONObject n=nutritionData.optJSONObject(li.optString("id"));if(n==null)return null;double qty=li.optDouble("quantity")*n.optDouble("grams_per_unit")/Math.max(1,r.optInt("servings",2))/100.0;
+   if(!Double.isFinite(qty)||qty<0)return null;for(int k=0;k<keys.length;k++){double value=n.optDouble(keys[k]);if(!Double.isFinite(value)||value<0)return null;total[k]+=qty*value;}}
+  return total;
+ }
+ void renderNutrition(LinearLayout l,JSONObject r){
+  title(l,"Valori nutriționale");double[] t=nutritionFor(r);LinearLayout c=card(l);
+  if(t==null){c.addView(text("Date incomplete",18,DARK,true));gap(c,6);note(c,"Nu afișăm totaluri când lipsesc valori pentru un ingredient.");}
+  else {c.addView(text(Math.round(t[0])+" kcal / porție",24,GREEN,true));gap(c,8);c.addView(text(quantity(t[1])+" g proteine · "+quantity(t[2])+" g carbohidrați · "+quantity(t[3])+" g grăsimi",14,DARK,true));gap(c,6);note(c,"Estimare calculată din ingrediente generice USDA, nu analiză de laborator a preparatului.");}
+  title(l,"Cum am calculat");JSONArray a=r.optJSONArray("ingredients");if(a!=null)for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j);if(li==null)continue;String id=li.optString("id");JSONObject i=ingredients.get(id),n=nutritionData.optJSONObject(id);if(i==null)continue;LinearLayout line=card(l);line.addView(text(i.optString("name"),16,DARK,true));gap(line,4);
+   if(n==null){note(line,"Fără date USDA asociate.");continue;}double grams=li.optDouble("quantity")*n.optDouble("grams_per_unit")/Math.max(1,r.optInt("servings",2));note(line,quantity(grams)+" g / porție · "+quantity(grams*n.optDouble("kcal")/100)+" kcal");TextView link=text("USDA FDC #"+n.optString("fdc_id")+" ↗",12,GREEN,true);line.addView(link);link.setOnClickListener(v->{try{startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW,android.net.Uri.parse("https://fdc.nal.usda.gov/food-details/"+n.optString("fdc_id")+"/nutrients")));}catch(Exception ignored){}});
+   note(line,n.optString("description"));}
+  note(l,"Sursă: USDA FoodData Central, SR Legacy 2018. Cantitățile și conversiile ml/bucăți sunt estimări.");
  }
  void gapHorizontal(LinearLayout r,int n){r.addView(new View(this),new LinearLayout.LayoutParams(dp(n),1));}
 
@@ -396,14 +412,14 @@ public class MainActivity extends Activity {
  }
  boolean sweetBreakfast(JSONObject r){String n=normalize(r.optString("title"));return n.contains("pancake")||n.contains("clatite")||n.contains("terci")||n.contains("iaurt")||n.contains("gris")||n.contains("sirop");}
  int dayFit(JSONObject r,int slot,String dayCuisine,Set<String> dayFamilies){
-  int value=preferenceScore(r);String cuisine=r.optString("cuisine"),family=mainFamily(r);if(cuisine.equals(dayCuisine))value+=12;else if(cuisine.equals("global"))value+=5;
+  int value=preferenceScore(r);String cuisine=r.optString("cuisine"),family=mainFamily(r);if(cuisine.equals(dayCuisine))value+=22;else if(cuisine.equals("global"))value+=5;
   if(dayFamilies.contains(family)&&!family.equals("other"))value-=14;
   if(slot%4==1){JSONObject breakfast=recipes.get(planSlots[slot-1]);if(breakfast!=null&&sweetBreakfast(breakfast)&&r.optString("meal").equals("desert"))value-=20;}
-  if(slot%4>=2){JSONObject breakfast=recipes.get(planSlots[slot-slot%4]);if(breakfast!=null&&normalize(breakfast.optString("title")).contains("pancake")&&family.equals("beans")&&cuisine.equals("ro"))value-=16;}
+  if(slot%4>=2){JSONObject breakfast=recipes.get(planSlots[slot-slot%4]);if(breakfast!=null&&normalize(breakfast.optString("title")).contains("pancake")&&family.equals("beans")&&cuisine.equals("ro"))value-=100;}
   return value;
  }
  void generate(){
-  plan.clear();checked.clear();planSlots=new String[days*mealKeys.length];Map<String,Integer> uses=new HashMap<>();ArrayList<String> cuisineRotation=new ArrayList<>(selected);String dayCuisine="";Set<String> dayFamilies=new HashSet<>();
+  plan.clear();checked.clear();planSlots=new String[days*mealKeys.length];Map<String,Integer> uses=new HashMap<>();ArrayList<String> cuisineRotation=new ArrayList<>(selected);if(cuisineRotation.isEmpty())cuisineRotation.addAll(Arrays.asList("ro","it","mx","us","gr","cn","jp"));String dayCuisine="";Set<String> dayFamilies=new HashSet<>();
   for(int k=0;k<planSlots.length;k++){
    final int slot=k;if(k%4==0){dayFamilies.clear();dayCuisine=cuisineRotation.isEmpty()?"":cuisineRotation.get(Math.floorMod(k/4+revision,cuisineRotation.size()));}
    final String dc=dayCuisine;String meal=mealKeys[k%mealKeys.length];ArrayList<String> cand=new ArrayList<>();for(JSONObject r:recipes.values()){String id=r.optString("id");if(mealFits(r,meal)&&dietAllowed(r)&&(cookLimit==0||r.optInt("minutes")<=cookLimit))cand.add(id);}
