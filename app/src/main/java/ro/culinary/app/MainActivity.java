@@ -33,6 +33,12 @@ public class MainActivity extends Activity {
  boolean setupDone=false;
  String goal="balanced",diet="all";
  int cookLimit=0,repeatMode=0;
+ int age=0,heightCm=0,weightKg=0,targetKcal=0,targetProtein=0,activityLevel=0;
+ String profileSex="";
+ boolean adultProfile=false;
+ final LinkedHashSet<String> equipment=new LinkedHashSet<>(Arrays.asList("stove","oven","blender"));
+ final LinkedHashSet<String> preferredIngredients=new LinkedHashSet<>(),excludedIngredients=new LinkedHashSet<>();
+ JSONObject equipmentData=new JSONObject();
  boolean showMoreCuisines=false;
  ScrollView setupScroll;int displayedSetupStep=-1;
  final LinkedHashSet<String> avoid=new LinkedHashSet<>();
@@ -63,13 +69,13 @@ public class MainActivity extends Activity {
    budget=Math.max(1,prefs.getInt("budget",250));store=Math.max(0,Math.min(stores.size()-1,prefs.getInt("store",0)));
    demo=prefs.getBoolean("demo",false);selected.addAll(prefs.getStringSet("cuisines",Collections.emptySet()));favorites.addAll(prefs.getStringSet("favorites",Collections.emptySet()));
    selected.retainAll(cuisines.keySet());favorites.retainAll(recipes.keySet());
-   liked.addAll(prefs.getStringSet("liked",Collections.emptySet()));skipped.addAll(prefs.getStringSet("skipped",Collections.emptySet()));liked.retainAll(recipes.keySet());skipped.retainAll(recipes.keySet());setupDone=prefs.getBoolean("onboarding_v4",false);cookLimit=prefs.getInt("cookLimit",0);repeatMode=prefs.getInt("repeatMode",0);avoid.addAll(prefs.getStringSet("avoid",Collections.emptySet()));goal=prefs.getString("goal","balanced");diet=prefs.getString("diet","all");priorities.addAll(prefs.getStringSet("priorities",Collections.emptySet()));liked.clear();skipped.clear();try{photoCredits=new JSONObject(readAsset("photos/credits.json"));}catch(Exception ignored){}try{detailedRecipes=new JSONObject(readAsset("detailed_recipes.json")).getJSONObject("recipes");}catch(Exception ignored){}try{nutritionData=new JSONObject(readAsset("nutrition.json")).getJSONObject("ingredients");}catch(Exception ignored){}
+   liked.addAll(prefs.getStringSet("liked",Collections.emptySet()));skipped.addAll(prefs.getStringSet("skipped",Collections.emptySet()));liked.retainAll(recipes.keySet());skipped.retainAll(recipes.keySet());setupDone=prefs.getBoolean("onboarding_v6",false);adultProfile=prefs.getBoolean("adultProfile",false);age=prefs.getInt("age",0);heightCm=prefs.getInt("heightCm",0);weightKg=prefs.getInt("weightKg",0);targetKcal=prefs.getInt("targetKcal",0);targetProtein=prefs.getInt("targetProtein",0);activityLevel=prefs.getInt("activityLevel",0);profileSex=prefs.getString("profileSex","");equipment.clear();equipment.addAll(prefs.getStringSet("equipment",new HashSet<>(Arrays.asList("stove","oven","blender"))));preferredIngredients.addAll(prefs.getStringSet("preferredIngredients",Collections.emptySet()));excludedIngredients.addAll(prefs.getStringSet("excludedIngredients",Collections.emptySet()));try{equipmentData=new JSONObject(readAsset("equipment.json"));}catch(Exception ignored){}cookLimit=prefs.getInt("cookLimit",0);repeatMode=prefs.getInt("repeatMode",0);avoid.addAll(prefs.getStringSet("avoid",Collections.emptySet()));goal=prefs.getString("goal","balanced");diet=prefs.getString("diet","all");priorities.addAll(prefs.getStringSet("priorities",Collections.emptySet()));liked.clear();skipped.clear();try{photoCredits=new JSONObject(readAsset("photos/credits.json"));}catch(Exception ignored){}try{detailedRecipes=new JSONObject(readAsset("detailed_recipes.json")).getJSONObject("recipes");}catch(Exception ignored){}try{nutritionData=new JSONObject(readAsset("nutrition.json")).getJSONObject("ingredients");}catch(Exception ignored){}
    generate();restorePlan();render();
   }catch(Exception e){TextView t=new TextView(this);t.setPadding(24,48,24,24);t.setText("Catalogul nu a putut fi deschis. Reinstalează versiunea de test.\n"+e.getClass().getSimpleName());setContentView(t);}
  }
  String readAsset(String name)throws IOException{try(InputStream in=getAssets().open(name);ByteArrayOutputStream out=new ByteArrayOutputStream()){byte[] b=new byte[8192];int n;while((n=in.read(b))!=-1)out.write(b,0,n);return new String(out.toByteArray(),StandardCharsets.UTF_8);}}
  void loadMap(JSONArray a,Map<String,JSONObject> m)throws JSONException{for(int i=0;i<a.length();i++){JSONObject x=a.getJSONObject(i);m.put(x.getString("id"),x);}}
- void save(){prefs.edit().putInt("people",people).putInt("days",days).putInt("budget",budget).putInt("store",store).putBoolean("demo",demo).putStringSet("cuisines",new HashSet<>(selected)).putStringSet("favorites",new HashSet<>(favorites)).putStringSet("liked",new HashSet<>(liked)).putStringSet("skipped",new HashSet<>(skipped)).putBoolean("onboarding_v4",setupDone).putInt("cookLimit",cookLimit).putInt("repeatMode",repeatMode).putStringSet("avoid",new HashSet<>(avoid)).putString("goal",goal).putString("diet",diet).putStringSet("priorities",new HashSet<>(priorities)).apply();}
+ void save(){prefs.edit().putInt("people",people).putInt("days",days).putInt("budget",budget).putInt("store",store).putBoolean("demo",demo).putStringSet("cuisines",new HashSet<>(selected)).putStringSet("favorites",new HashSet<>(favorites)).putStringSet("liked",new HashSet<>(liked)).putStringSet("skipped",new HashSet<>(skipped)).putBoolean("onboarding_v6",setupDone).putBoolean("adultProfile",adultProfile).putInt("age",age).putInt("heightCm",heightCm).putInt("weightKg",weightKg).putInt("targetKcal",targetKcal).putInt("targetProtein",targetProtein).putInt("activityLevel",activityLevel).putString("profileSex",profileSex).putStringSet("equipment",new HashSet<>(equipment)).putStringSet("preferredIngredients",new HashSet<>(preferredIngredients)).putStringSet("excludedIngredients",new HashSet<>(excludedIngredients)).putInt("cookLimit",cookLimit).putInt("repeatMode",repeatMode).putStringSet("avoid",new HashSet<>(avoid)).putString("goal",goal).putString("diet",diet).putStringSet("priorities",new HashSet<>(priorities)).apply();}
  int dp(float v){return Math.round(v*getResources().getDisplayMetrics().density);}
  LinearLayout col(){LinearLayout l=new LinearLayout(this);l.setOrientation(LinearLayout.VERTICAL);return l;}
  LinearLayout row(){LinearLayout l=new LinearLayout(this);l.setOrientation(LinearLayout.HORIZONTAL);l.setGravity(Gravity.CENTER_VERTICAL);return l;}
@@ -126,10 +132,10 @@ public class MainActivity extends Activity {
   int scrollY=setupScroll!=null&&displayedSetupStep==onboarding?setupScroll.getScrollY():0;displayedSetupStep=onboarding;
   root=col();root.setBackgroundColor(CREAM);applyInsets(root);setContentView(root);root.requestApplyInsets();
   LinearLayout header=row();header.setPadding(dp(22),dp(10),dp(22),dp(14));if(onboarding>0){header.addView(action("‹",false,()->{onboarding--;renderSetup();}),new LinearLayout.LayoutParams(dp(42),dp(42)));gapHorizontal(header,12);}
-  TextView brand=text("culinary.",27,GREEN,true);brand.setLetterSpacing(-0.045f);header.addView(brand,new LinearLayout.LayoutParams(0,-2,1));header.addView(text(String.format(Locale.ROOT,"%02d / 06",onboarding+1),12,MUTED,true));root.addView(header);
-  LinearLayout progress=row();progress.setPadding(dp(22),0,dp(22),dp(4));for(int i=0;i<6;i++){View v=new View(this);v.setBackground(bg(i<=onboarding?GREEN:LINE,4,false));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(4),1);p.setMargins(0,0,i==5?0:dp(5),0);progress.addView(v,p);}root.addView(progress);
+  TextView brand=text("culinary.",27,GREEN,true);brand.setLetterSpacing(-0.045f);header.addView(brand,new LinearLayout.LayoutParams(0,-2,1));header.addView(text(String.format(Locale.ROOT,"%02d / 08",onboarding+1),12,MUTED,true));root.addView(header);
+  LinearLayout progress=row();progress.setPadding(dp(22),0,dp(22),dp(4));for(int i=0;i<8;i++){View v=new View(this);v.setBackground(bg(i<=onboarding?GREEN:LINE,4,false));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(4),1);p.setMargins(0,0,i==7?0:dp(5),0);progress.addView(v,p);}root.addView(progress);
   ScrollView sc=new ScrollView(this);setupScroll=sc;sc.setFillViewport(true);sc.setVerticalScrollBarEnabled(false);body=col();body.setPadding(dp(22),dp(22),dp(22),dp(8));sc.addView(body);body.setClipChildren(false);body.setClipToPadding(false);root.addView(sc,new LinearLayout.LayoutParams(-1,0,1));
-  if(onboarding==0)setupStore();else if(onboarding==1)setupBudget();else if(onboarding==2)setupGoals();else if(onboarding==3)setupCuisine();else if(onboarding==4)setupDiet();else setupCooking();sc.post(()->sc.scrollTo(0,scrollY));
+  if(onboarding==0)setupStore();else if(onboarding==1)setupBudget();else if(onboarding==2)setupGoals();else if(onboarding==3)setupCuisine();else if(onboarding==4)setupDiet();else if(onboarding==5)setupPersonal();else if(onboarding==6)setupEquipment();else setupCooking();sc.post(()->sc.scrollTo(0,scrollY));
  }
  android.graphics.Bitmap storeLogo(int i){
   String key="store_"+i;android.graphics.Bitmap cached=photos.get(key);if(cached!=null)return cached;
@@ -178,6 +184,12 @@ public class MainActivity extends Activity {
   final String kind;PreferenceIcon(String k){kind=k;}
   @Override public void draw(android.graphics.Canvas c){android.graphics.Rect b=getBounds();c.save();c.translate(b.left,b.top);c.scale(b.width()/32f,b.height()/32f);android.graphics.Paint p=new android.graphics.Paint(3);p.setColor(GREEN);p.setStrokeWidth(1.7f);p.setStrokeCap(android.graphics.Paint.Cap.ROUND);p.setStrokeJoin(android.graphics.Paint.Join.ROUND);p.setStyle(android.graphics.Paint.Style.STROKE);android.graphics.Path q=new android.graphics.Path();
    switch(kind){
+   case "stove":c.drawRoundRect(4,5,28,27,3,3,p);c.drawCircle(11,12,4,p);c.drawCircle(21,12,4,p);c.drawCircle(11,22,3,p);c.drawCircle(21,22,3,p);break;
+   case "oven":c.drawRoundRect(5,3,27,29,3,3,p);c.drawLine(5,10,27,10,p);c.drawRoundRect(9,14,23,25,2,2,p);c.drawCircle(11,6.5f,1,p);c.drawCircle(21,6.5f,1,p);break;
+   case "airfryer":c.drawRoundRect(7,3,25,29,5,5,p);c.drawLine(7,15,25,15,p);c.drawCircle(16,9,3,p);c.drawLine(13,20,19,20,p);c.drawLine(16,20,16,25,p);break;
+   case "blender":q.moveTo(9,4);q.lineTo(23,4);q.lineTo(20,19);q.lineTo(12,19);q.close();c.drawPath(q,p);c.drawRoundRect(9,20,23,29,2,2,p);c.drawLine(23,7,27,7,p);c.drawLine(27,7,27,14,p);c.drawLine(27,14,21,14,p);break;
+   case "microwave":c.drawRoundRect(3,8,29,25,3,3,p);c.drawRoundRect(6,11,21,22,2,2,p);c.drawCircle(25,13,1,p);c.drawCircle(25,19,2,p);break;
+   case "grill":c.drawOval(4,8,28,20,p);c.drawLine(7,11,25,11,p);c.drawLine(5,14,27,14,p);c.drawLine(8,17,24,17,p);c.drawLine(12,20,7,29,p);c.drawLine(20,20,25,29,p);break;
    case "heart":q.moveTo(16,26);q.cubicTo(3,18,3,9,10,7);q.cubicTo(13,6,15,8,16,11);q.cubicTo(18,8,21,6,24,7);q.cubicTo(31,10,28,19,16,26);c.drawPath(q,p);break;
    case "joints":c.drawCircle(9,8,4,p);c.drawCircle(23,24,4,p);c.drawLine(12,11,20,19,p);c.drawLine(8,13,17,22,p);break;
    case "protein":c.drawRoundRect(5,11,9,21,1,1,p);c.drawRoundRect(23,11,27,21,1,1,p);c.drawLine(9,16,23,16,p);c.drawLine(3,14,3,18,p);c.drawLine(29,14,29,18,p);break;
@@ -228,8 +240,47 @@ public class MainActivity extends Activity {
   gap(body,10);smallSection(body,"Ingrediente de evitat · opțional");
   String[] ak={"lapte","gluten","oua","arahide","fructe cu coaja","soia","peste","crustacee","susan","telina","mustar"};String[] an={"Lapte","Gluten","Ouă","Arahide","Nuci","Soia","Pește","Crustacee","Susan","Țelină","Muștar"};
   for(int i=0;i<ak.length;i+=3){LinearLayout r=row();for(int j=i;j<Math.min(i+3,ak.length);j++){final int ix=j;TextView chip=sectionChip((avoid.contains(ak[j])?"✓ ":"")+an[j],avoid.contains(ak[j]),()->{if(!avoid.add(ak[ix]))avoid.remove(ak[ix]);save();renderSetup();});chip.setTextSize(12);LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,-2,1);p.setMargins(0,0,dp(5),dp(6));r.addView(chip,p);}for(int j=Math.min(i+3,ak.length);j<i+3;j++)r.addView(new View(this),new LinearLayout.LayoutParams(0,1,1));body.addView(r);}
-  note(body,"Filtru orientativ, nu protecție pentru alergii. Verifică etichetele și contaminarea încrucișată.");setupFooter("Continuă  →",()->{onboarding=5;renderSetup();});
+  button(body,"Ingrediente preferate sau excluse  ›",false,this::ingredientPreferences);note(body,"Filtru orientativ, nu protecție pentru alergii. Verifică etichetele și contaminarea încrucișată.");setupFooter("Continuă  →",()->{onboarding=5;renderSetup();});
  }
+ 
+ void ingredientPreferences(){
+  LinearLayout wrap=col();wrap.setPadding(dp(16),dp(8),dp(16),dp(8));EditText search=new EditText(this);search.setSingleLine(true);search.setHint("Caută ingredient");wrap.addView(search);
+  ScrollView sc=new ScrollView(this);LinearLayout list=col();sc.addView(list);wrap.addView(sc,new LinearLayout.LayoutParams(-1,dp(360)));
+  Set<String> likes=new LinkedHashSet<>(preferredIngredients), dislikes=new LinkedHashSet<>(excludedIngredients);
+  Runnable draw=()->{list.removeAllViews();String q=normalize(search.getText().toString());for(JSONObject ing:ingredients.values()){String id=ing.optString("id"),name=ing.optString("name");if(!normalize(name).contains(q)||id.equals("i150"))continue;LinearLayout rr=row();rr.setPadding(0,dp(5),0,dp(5));rr.addView(text(name,14,DARK,true),new LinearLayout.LayoutParams(0,-2,1));TextView like=sectionChip(likes.contains(id)?"♥":"♡",likes.contains(id),()->{}), dislike=sectionChip(dislikes.contains(id)?"✓ Evit":"Evit",dislikes.contains(id),()->{});like.setContentDescription("Prefer "+name);dislike.setContentDescription("Evit "+name);rr.addView(like,new LinearLayout.LayoutParams(dp(48),dp(44)));gapHorizontal(rr,4);rr.addView(dislike,new LinearLayout.LayoutParams(dp(64),dp(44)));like.setOnClickListener(v->{if(!likes.add(id))likes.remove(id);else dislikes.remove(id);boolean a=likes.contains(id),b=dislikes.contains(id);like.setText(a?"♥":"♡");like.setBackground(bg(a?GREEN:SOFT,14,false));like.setTextColor(a?Color.WHITE:GREEN);dislike.setText(b?"✓ Evit":"Evit");dislike.setBackground(bg(b?GREEN:SOFT,14,false));dislike.setTextColor(b?Color.WHITE:GREEN);});dislike.setOnClickListener(v->{if(!dislikes.add(id))dislikes.remove(id);else likes.remove(id);boolean a=likes.contains(id),b=dislikes.contains(id);like.setText(a?"♥":"♡");like.setBackground(bg(a?GREEN:SOFT,14,false));like.setTextColor(a?Color.WHITE:GREEN);dislike.setText(b?"✓ Evit":"Evit");dislike.setBackground(bg(b?GREEN:SOFT,14,false));dislike.setTextColor(b?Color.WHITE:GREEN);});list.addView(rr);line(list);}};
+  search.addTextChangedListener(new android.text.TextWatcher(){public void beforeTextChanged(CharSequence s,int a,int c,int d){}public void onTextChanged(CharSequence s,int a,int b,int c){draw.run();}public void afterTextChanged(android.text.Editable e){}});draw.run();
+  new AlertDialog.Builder(this).setTitle("Preferințe ingrediente").setView(wrap).setNegativeButton("Anulează",null).setPositiveButton("Salvează",(d,w)->{preferredIngredients.clear();preferredIngredients.addAll(likes);excludedIngredients.clear();excludedIngredients.addAll(dislikes);save();if(setupDone){generate();savePlan();render();}else renderSetup();}).show();
+ }
+ void numberSetting(LinearLayout parent,String name,String unit,int value,int min,int max,java.util.function.IntConsumer done){
+  LinearLayout rr=row();rr.setPadding(0,dp(5),0,dp(5));rr.addView(text(name,15,DARK,true),new LinearLayout.LayoutParams(0,-2,1));TextView val=sectionChip(value==0?"—":value+" "+unit,false,()->{});rr.addView(val,new LinearLayout.LayoutParams(dp(124),dp(44)));
+  val.setOnClickListener(v->{EditText input=new EditText(this);input.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);input.setHint(min+"–"+max);if(value>0)input.setText(""+value);AlertDialog dialog=new AlertDialog.Builder(this).setTitle(name+" ("+unit+")").setView(input).setNeutralButton("Șterge",(d,w)->done.accept(0)).setNegativeButton("Anulează",null).setPositiveButton("Salvează",null).create();dialog.setOnShowListener(x->dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(y->{try{int n=Integer.parseInt(input.getText().toString());if(n<min||n>max)throw new NumberFormatException();done.accept(n);dialog.dismiss();}catch(NumberFormatException e){input.setError(min+"–"+max);}}));dialog.show();});parent.addView(rr);
+ }
+ void refreshPersonal(){save();renderSetup();}
+ int estimatedMaintenance(){
+  if(!adultProfile||age<19||age>78||heightCm<120||weightKg<35||profileSex.isEmpty()||activityLevel<1||activityLevel>3)return 0;
+  double rest=10.0*weightKg+6.25*heightCm-5.0*age+(profileSex.equals("male")?5:-161);double[] factor={0,1.2,1.55,1.725};return (int)(Math.round(rest*factor[activityLevel]/50.0)*50);
+ }
+ void setupPersonal(){
+  eyebrow("PROFIL ALIMENTAR");bigTitle(body,"Personalizează porția ta");
+  note(body,"Opțional · pentru un adult, nu pentru întreaga familie.");
+  LinearLayout consent=card(body);Switch sw=new Switch(this);sw.setText("Am cel puțin 19 ani");sw.setTextColor(DARK);sw.setChecked(adultProfile);consent.addView(sw);sw.setOnCheckedChangeListener((b,on)->{adultProfile=on;if(!on){age=heightCm=weightKg=targetKcal=targetProtein=activityLevel=0;profileSex="";}refreshPersonal();});
+  if(adultProfile){
+   LinearLayout p=card(body);numberSetting(p,"Vârstă","ani",age,19,78,x->{age=x;refreshPersonal();});line(p);numberSetting(p,"Înălțime","cm",heightCm,120,230,x->{heightCm=x;refreshPersonal();});line(p);numberSetting(p,"Greutate","kg",weightKg,35,250,x->{weightKg=x;refreshPersonal();});
+   smallSection(p,"Sex utilizat pentru estimare");LinearLayout sr=row();for(String sex:new String[]{"female","male"}){TextView a=sectionChip(sex.equals("female")?"Feminin":"Masculin",profileSex.equals(sex),()->{profileSex=sex;refreshPersonal();});sr.addView(a,new LinearLayout.LayoutParams(0,dp(44),1));gapHorizontal(sr,4);}p.addView(sr);gap(p,9);smallSection(p,"Activitate fizică");LinearLayout ar=row();String[] labels={"Redusă","Moderată","Ridicată"};for(int i=0;i<3;i++){final int ix=i+1;ar.addView(sectionChip(labels[i],activityLevel==ix,()->{activityLevel=ix;refreshPersonal();}),new LinearLayout.LayoutParams(0,dp(44),1));gapHorizontal(ar,3);}p.addView(ar);
+   int estimate=estimatedMaintenance();if(estimate>0){LinearLayout c=card(body);c.setBackground(bg(SOFT,18,false));c.addView(text("Menținere estimată",13,MUTED,true));c.addView(text(estimate+" kcal / zi",27,GREEN,true));note(c,"Estimare Mifflin–St Jeor + activitate. Nu este țintă medicală.");if(estimate>=1500&&estimate<=6000)button(c,"Folosește ca reper",false,()->{targetKcal=estimate;refreshPersonal();});}
+   LinearLayout targets=card(body);smallSection(targets,"Ținte personale · opțional");numberSetting(targets,"Energie zilnică","kcal",targetKcal,1500,6000,x->{targetKcal=x;refreshPersonal();});line(targets);numberSetting(targets,"Proteine zilnice","g",targetProtein,30,250,x->{targetProtein=x;refreshPersonal();});note(targets,"Repere salvate pentru panoul nutrițional. Nu sunt recomandări și nu modifică încă automat porțiile.");
+  }
+  note(body,"Date locale pe telefon. Fără calcul pentru copii, sarcină sau afecțiuni medicale; discută cu un specialist.");setupFooter("Continuă  →",()->{save();onboarding=6;renderSetup();});
+ }
+ void setupEquipment(){
+  eyebrow("BUCĂTĂRIA TA");bigTitle(body,"Cu ce gătești?");
+  String[] keys={"stove","oven","airfryer","blender","microwave","grill"},names={"Aragaz / plită","Cuptor","Air fryer","Blender","Microunde","Grătar"};
+  for(int i=0;i<keys.length;i+=2){final int a=i,b=i+1;addTileRow(preferenceTile(names[a],keys[a],equipment.contains(keys[a]),()->toggleEquipment(keys[a])),preferenceTile(names[b],keys[b],equipment.contains(keys[b]),()->toggleEquipment(keys[b])));}
+  note(body,"Alege ce ai. Rețetele fără echipament pot fi selectate oricând. Air fryer și microunde: încă fără rețete dedicate.");
+  setupFooter("Continuă  →",()->{save();onboarding=7;renderSetup();});
+ }
+ void toggleEquipment(String key){if(!equipment.add(key))equipment.remove(key);save();renderSetup();}
+ boolean equipmentAllowed(JSONObject r){JSONArray req=equipmentData.optJSONArray(r.optString("id"));if(req==null)return false;for(int i=0;i<req.length();i++){String k=req.optString(i);if(k.equals("stove_or_grill")){if(!equipment.contains("stove")&&!equipment.contains("grill"))return false;}else if(!equipment.contains(k))return false;}return true;}
  void setupCooking(){
   eyebrow("RITMUL TĂU");bigTitle(body,"Cât timp ai pentru gătit?");
   LinearLayout tc=card(body);LinearLayout tr=row();int[] times={15,30,45,0};String[] tl={"15 min","30 min","45 min","Oricât"};for(int i=0;i<times.length;i++){final int ix=i;LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,-2,1);p.setMargins(0,0,i==3?0:dp(5),0);tr.addView(sectionChip(tl[i],cookLimit==times[i],()->{cookLimit=times[ix];save();renderSetup();}),p);}tc.addView(tr);
@@ -240,9 +291,9 @@ public class MainActivity extends Activity {
 
  void restartSetup(){setupDone=false;onboarding=0;showMoreCuisines=false;displayedSetupStep=-1;save();render();}
  boolean dietAllowed(JSONObject r){
-  if(diet.equals("all")&&avoid.isEmpty())return true;JSONArray a=r.optJSONArray("ingredients");if(a==null)return false;
+  if(diet.equals("all")&&avoid.isEmpty()&&excludedIngredients.isEmpty())return true;JSONArray a=r.optJSONArray("ingredients");if(a==null)return false;
   for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j);JSONObject i=li==null?null:ingredients.get(li.optString("id"));if(i==null)return false;String name=normalize(i.optString("name")),cat=i.optString("category"),allerg=normalize(i.optString("allergens"));
-    for(String excluded:avoid)if(allerg.contains(excluded))return false;
+    if(excludedIngredients.contains(li.optString("id")))return false;for(String excluded:avoid)if(allerg.contains(excluded))return false;
     if(diet.equals("vegetarian")&&(cat.equals("carne")||cat.equals("peste")||allerg.contains("peste")||allerg.contains("crustacee")))return false;
     if(diet.equals("pescatarian")&&cat.equals("carne"))return false;
     if(diet.equals("no_pork")&&(name.contains("porc")||name.contains("bacon")||name.contains("sunca")||name.contains("carnati")||name.contains("amestec")))return false;
@@ -271,13 +322,13 @@ public class MainActivity extends Activity {
   dayIndex=Math.max(0,Math.min(days-1,dayIndex));dayStrip(l);
   for(int m=0;m<mealKeys.length;m++){final int slot=dayIndex*mealKeys.length+m;LinearLayout line=row();line.addView(text(mealLabels[m],16,GREEN,true),new LinearLayout.LayoutParams(0,-2,1));
    TextView swap=text("Schimbă ↻",12,GREEN,true);swap.setPadding(dp(10),dp(10),0,dp(10));swap.setOnClickListener(v->chooseReplacement(slot));line.addView(swap);l.addView(line);gap(l,4);
-   String id=planSlots[slot];if(id==null){LinearLayout c=card(l);note(c,"Nicio opțiune. Ajustează timpul sau filtrele.");}else{JSONObject recipe=recipes.get(id);if(!cuisineAllowed(recipe))note(l,"Altă bucătărie");recipeCard(l,recipe);}
+   String id=planSlots[slot];if(id==null){LinearLayout c=card(l);note(c,"Nicio opțiune. Ajustează echipamentele, timpul sau filtrele.");}else{JSONObject recipe=recipes.get(id);if(!cuisineAllowed(recipe))note(l,"Altă bucătărie");recipeCard(l,recipe);}
   }
  }
  void chooseReplacement(int slot){
   String current=planSlots[slot],meal=mealKeys[slot%mealKeys.length];
   ArrayList<JSONObject> choices=new ArrayList<>();
-  for(JSONObject r:recipes.values()){String id=r.optString("id");if(id.equals(current)||!mealFits(r,meal)||!dietAllowed(r)||(cookLimit>0&&r.optInt("minutes")>cookLimit))continue;
+  for(JSONObject r:recipes.values()){String id=r.optString("id");if(id.equals(current)||!mealFits(r,meal)||!dietAllowed(r)||!equipmentAllowed(r)||(cookLimit>0&&r.optInt("minutes")>cookLimit))continue;
    if(demo){ArrayList<String> prospective=new ArrayList<>();for(int k=0;k<planSlots.length;k++)if(k!=slot&&planSlots[k]!=null)prospective.add(planSlots[k]);prospective.add(id);if(cost(aggregate(prospective))>budget*100L)continue;}choices.add(r);}
   choices.sort(Comparator.comparing((JSONObject r)->!cuisineAllowed(r)).thenComparing(Comparator.comparingInt((JSONObject r)->preferenceScore(r)).reversed()));
   if(choices.isEmpty()){new AlertDialog.Builder(this).setTitle("Nu sunt alternative").setMessage("Încearcă alte preferințe sau un timp de gătit mai mare.").setPositiveButton("OK",null).show();return;}
@@ -289,8 +340,8 @@ public class MainActivity extends Activity {
  void savePlan(){
   JSONArray a=new JSONArray();for(String id:planSlots)a.put(id==null?JSONObject.NULL:id);prefs.edit().putString("manualPlan",a.toString()).putString("planKey",planKey()).apply();
  }
- String planKey(){return store+"|"+budget+"|"+people+"|"+days+"|"+goal+"|"+diet+"|"+new TreeSet<>(selected)+"|"+new TreeSet<>(priorities)+"|"+new TreeSet<>(avoid)+"|"+cookLimit+"|"+repeatMode+"|"+demo;}
- void restorePlan(){if(!setupDone||!planKey().equals(prefs.getString("planKey","")))return;try{JSONArray a=new JSONArray(prefs.getString("manualPlan","[]"));if(a.length()!=days*mealKeys.length)return;String[] restored=new String[a.length()];ArrayList<String> ids=new ArrayList<>();for(int i=0;i<a.length();i++){if(a.isNull(i))continue;String id=a.getString(i);JSONObject r=recipes.get(id);if(r==null||!mealFits(r,mealKeys[i%mealKeys.length])||!dietAllowed(r)||(cookLimit>0&&r.optInt("minutes")>cookLimit))return;restored[i]=id;ids.add(id);}if(demo&&cost(aggregate(ids))>budget*100L)return;planSlots=restored;plan.clear();plan.addAll(ids);}catch(JSONException ignored){}}
+ String planKey(){return store+"|"+budget+"|"+people+"|"+days+"|"+goal+"|"+diet+"|"+new TreeSet<>(selected)+"|"+new TreeSet<>(priorities)+"|"+new TreeSet<>(avoid)+"|"+cookLimit+"|"+repeatMode+"|"+new TreeSet<>(equipment)+"|"+new TreeSet<>(preferredIngredients)+"|"+new TreeSet<>(excludedIngredients)+"|"+demo;}
+ void restorePlan(){if(!setupDone||!planKey().equals(prefs.getString("planKey","")))return;try{JSONArray a=new JSONArray(prefs.getString("manualPlan","[]"));if(a.length()!=days*mealKeys.length)return;String[] restored=new String[a.length()];ArrayList<String> ids=new ArrayList<>();for(int i=0;i<a.length();i++){if(a.isNull(i))continue;String id=a.getString(i);JSONObject r=recipes.get(id);if(r==null||!mealFits(r,mealKeys[i%mealKeys.length])||!dietAllowed(r)||!equipmentAllowed(r)||(cookLimit>0&&r.optInt("minutes")>cookLimit))return;restored[i]=id;ids.add(id);}if(demo&&cost(aggregate(ids))>budget*100L)return;planSlots=restored;plan.clear();plan.addAll(ids);}catch(JSONException ignored){}}
  void home(){
   eyebrow("PLANUL TĂU");bigTitle(body,"Ce gătim azi?");subtitle(body,"O săptămână pe gustul tău.");
   LinearLayout c=card(body);c.setBackground(bg(GREEN,21,false));c.setPadding(dp(18),dp(17),dp(18),dp(17));
@@ -412,7 +463,7 @@ public class MainActivity extends Activity {
  }
  boolean sweetBreakfast(JSONObject r){String n=normalize(r.optString("title"));return n.contains("pancake")||n.contains("clatite")||n.contains("terci")||n.contains("iaurt")||n.contains("gris")||n.contains("sirop");}
  int dayFit(JSONObject r,int slot,String dayCuisine,Set<String> dayFamilies){
-  int value=preferenceScore(r);String cuisine=r.optString("cuisine"),family=mainFamily(r);if(cuisine.equals(dayCuisine))value+=22;else if(cuisine.equals("global"))value+=5;
+  int value=preferenceScore(r);JSONArray links=r.optJSONArray("ingredients");if(links!=null)for(int i=0;i<links.length();i++){JSONObject li=links.optJSONObject(i);if(li!=null&&preferredIngredients.contains(li.optString("id")))value+=6;}String cuisine=r.optString("cuisine"),family=mainFamily(r);if(cuisine.equals(dayCuisine))value+=22;else if(cuisine.equals("global"))value+=5;
   if(dayFamilies.contains(family)&&!family.equals("other"))value-=14;
   if(slot%4==1){JSONObject breakfast=recipes.get(planSlots[slot-1]);if(breakfast!=null&&sweetBreakfast(breakfast)&&r.optString("meal").equals("desert"))value-=20;}
   if(slot%4>=2){JSONObject breakfast=recipes.get(planSlots[slot-slot%4]);if(breakfast!=null&&normalize(breakfast.optString("title")).contains("pancake")&&family.equals("beans")&&cuisine.equals("ro"))value-=100;}
@@ -422,7 +473,7 @@ public class MainActivity extends Activity {
   plan.clear();checked.clear();planSlots=new String[days*mealKeys.length];Map<String,Integer> uses=new HashMap<>();ArrayList<String> cuisineRotation=new ArrayList<>(selected);if(cuisineRotation.isEmpty())cuisineRotation.addAll(Arrays.asList("ro","it","mx","us","gr","cn","jp"));String dayCuisine="";Set<String> dayFamilies=new HashSet<>();
   for(int k=0;k<planSlots.length;k++){
    final int slot=k;if(k%4==0){dayFamilies.clear();dayCuisine=cuisineRotation.isEmpty()?"":cuisineRotation.get(Math.floorMod(k/4+revision,cuisineRotation.size()));}
-   final String dc=dayCuisine;String meal=mealKeys[k%mealKeys.length];ArrayList<String> cand=new ArrayList<>();for(JSONObject r:recipes.values()){String id=r.optString("id");if(mealFits(r,meal)&&dietAllowed(r)&&(cookLimit==0||r.optInt("minutes")<=cookLimit))cand.add(id);}
+   final String dc=dayCuisine;String meal=mealKeys[k%mealKeys.length];ArrayList<String> cand=new ArrayList<>();for(JSONObject r:recipes.values()){String id=r.optString("id");if(mealFits(r,meal)&&dietAllowed(r)&&equipmentAllowed(r)&&(cookLimit==0||r.optInt("minutes")<=cookLimit))cand.add(id);}
    if(cand.isEmpty())continue;Collections.rotate(cand,-Math.floorMod(revision+k/mealKeys.length,cand.size()));
    cand.sort(Comparator.comparing((String id)->!cuisineAllowed(recipes.get(id))).thenComparing(Comparator.comparingInt((String id)->{
     int used=uses.getOrDefault(id,0);JSONObject r=recipes.get(id);int score=dayFit(r,slot,dc,dayFamilies)+(detailedRecipes.has(id)?15:0)+(photoCredits.has(id)?3:0);
@@ -448,8 +499,8 @@ public class MainActivity extends Activity {
 
  void profile(){
   title(body,"Profilul tău");LinearLayout c=card(body);c.setBackground(bg(SOFT,20,false));c.addView(text("Mănânci bine.\nCheltuiești mai puțin.",25,DARK,true));gap(c,14);c.addView(text("5 lei / lună",32,GREEN,true));gap(c,10);note(c,"Abonament unic, fără reclame și fără versiune gratuită la lansare.");button(c,"Abonament – indisponibil în test",true,()->new AlertDialog.Builder(this).setTitle("Culinary • test intern").setMessage("Nu se efectuează nicio plată. Google Play Billing și validarea abonamentului pe server trebuie implementate înainte de lansare.").setPositiveButton("OK",null).show());
-  title(body,"Preferințe");button(body,"Refă configurarea",false,this::restartSetup);button(body,"Alege bucătăriile",false,this::chooseCuisines);button(body,"Rețetele favorite ("+favorites.size()+")",false,()->{onlyFavorites=true;query="";switchTab(1);});
-  note(body,"Catalog local: "+recipes.size()+" rețete, "+ingredients.size()+" ingrediente. Nu sunt colectate date personale în acest prototip. Rețetele sunt redactate pentru proiect și necesită verificare.");
+  title(body,"Preferințe");LinearLayout p=card(body);p.addView(text("Profil alimentar",17,DARK,true));gap(p,5);note(p,adultProfile?(targetKcal>0?targetKcal+" kcal/zi":"Fără țintă calorică")+(targetProtein>0?" · "+targetProtein+" g proteine":""):"Fără profil personal");button(p,"Editează profilul",false,()->{setupDone=false;onboarding=5;displayedSetupStep=-1;render();});button(body,"Echipamente de gătit",false,()->{setupDone=false;onboarding=6;displayedSetupStep=-1;render();});button(body,"Ingrediente preferate sau excluse",false,this::ingredientPreferences);button(body,"Refă configurarea",false,this::restartSetup);button(body,"Alege bucătăriile",false,this::chooseCuisines);button(body,"Rețetele favorite ("+favorites.size()+")",false,()->{onlyFavorites=true;query="";switchTab(1);});
+  note(body,"Catalog local: "+recipes.size()+" rețete. Profilul și preferințele sunt salvate pe telefon. Rețetele necesită verificare.");
  }
  @Override public void onBackPressed(){if(activeRecipe!=null){if(cooking){cooking=false;renderRecipe();}else render();return;}if(!setupDone&&onboarding>0){onboarding--;renderSetup();}else if(tab!=0)switchTab(0);else super.onBackPressed();}
 }
