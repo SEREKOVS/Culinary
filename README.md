@@ -2,9 +2,9 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.3.0-dev
+## v0.4.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
-- Interfață Android nativă, crem-verde; onboarding în 5 pași (magazin, buget/persoane/zile, obiective, bucătării, stil alimentar), Acasă, Explorează, Meniu, Cumpărături, Profil.
+- Interfață Android nativă, crem-verde; onboarding în 6 pași (magazin, buget/persoane/zile, obiective, bucătării, stil alimentar, timp și varietate), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
 - Selecția de supermarket nu înseamnă acces la produsele lui: prețurile reale nu sunt importate. Simularea de prețuri este opțională, marcată DEMO, fără legătură cu comerciantul. Bugetul nu este garantat în modul real.
 - Ecran de abonament demonstrativ; nicio plată efectivă.
@@ -45,3 +45,6 @@ Acest repository este în prezent public; nu include chei API, credentiale sau d
 
 ## Design v0.3
 Paletă crem foarte deschis și verde pădure. CTA fix, grilă compactă de magazine cu artwork public identificabil (fallback nume complet), navigare cu pictograme vectoriale, obiective nutriționale orientative, bucătării grupate pe regiuni, plan automat de patru mese/zi, listă pe raioane și progres la bifare. Logourile sunt preluate la build din sursele publice consemnate în assets/stores/sources.json. Unele pot fi indisponibile; nu există afiliere. Verificarea drepturilor de utilizare și a identității grafice este necesară înainte de lansare.
+
+## Design v0.4
+Buget: slider 10–2.000 lei, pas 10 lei, editare exactă 1–100.000 lei și cost țintă/persoană/zi. Carduri cu pictograme, fotografii existente pentru bucătării și selecție multiplă, filtre orientative pentru ingrediente de evitat, durată maximă și preferință de repetare. Schimbare individuală a mesei cu recalcularea listei și salvarea planului. Alergenii declarați sunt vizibili în detalii, dar catalogul draft nu garantează siguranța în alergii. Prețurile reale, fotografiile complete și nutriția validată rămân neintegrate.
