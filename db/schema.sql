@@ -1,0 +1,14 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS ingredients(id TEXT PRIMARY KEY,name TEXT NOT NULL,category TEXT NOT NULL,unit TEXT NOT NULL,allergens TEXT,nutrition_status TEXT NOT NULL DEFAULT 'unknown');
+CREATE TABLE IF NOT EXISTS cuisines(id TEXT PRIMARY KEY,name TEXT NOT NULL,region TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS recipes(id TEXT PRIMARY KEY,title TEXT NOT NULL,meal TEXT NOT NULL,servings INTEGER NOT NULL CHECK(servings>0),minutes INTEGER NOT NULL CHECK(minutes>0),steps TEXT NOT NULL,review TEXT NOT NULL DEFAULT 'draft',cuisine TEXT NOT NULL REFERENCES cuisines(id));
+CREATE TABLE IF NOT EXISTS recipe_ingredients(recipe_id TEXT REFERENCES recipes(id),ingredient_id TEXT REFERENCES ingredients(id),quantity REAL NOT NULL CHECK(quantity>0),PRIMARY KEY(recipe_id,ingredient_id));
+CREATE TABLE IF NOT EXISTS chains(id INTEGER PRIMARY KEY,name TEXT UNIQUE NOT NULL);
+CREATE TABLE IF NOT EXISTS sources(id TEXT PRIMARY KEY,url TEXT NOT NULL,license_note TEXT NOT NULL,approval TEXT NOT NULL DEFAULT 'pending');
+CREATE TABLE IF NOT EXISTS stores(id TEXT PRIMARY KEY,chain_id INTEGER NOT NULL REFERENCES chains(id),city TEXT NOT NULL,address TEXT);
+CREATE TABLE IF NOT EXISTS products(id TEXT PRIMARY KEY,source_id TEXT NOT NULL REFERENCES sources(id),external_id TEXT NOT NULL,barcode TEXT,brand TEXT,name TEXT NOT NULL,pack_quantity REAL NOT NULL CHECK(pack_quantity>0),unit TEXT NOT NULL,UNIQUE(source_id,external_id));
+CREATE TABLE IF NOT EXISTS product_matches(product_id TEXT REFERENCES products(id),ingredient_id TEXT REFERENCES ingredients(id),review_state TEXT NOT NULL DEFAULT 'pending',PRIMARY KEY(product_id,ingredient_id));
+CREATE TABLE IF NOT EXISTS price_observations(id INTEGER PRIMARY KEY,product_id TEXT NOT NULL REFERENCES products(id),chain_id INTEGER NOT NULL REFERENCES chains(id),store_id TEXT REFERENCES stores(id),price_bani INTEGER NOT NULL CHECK(price_bani>=0),observed_at TEXT NOT NULL,valid_until TEXT,conditions TEXT,stock TEXT,evidence_url TEXT NOT NULL,scope TEXT NOT NULL CHECK(scope IN ('chain','store','demo')),CHECK(scope!='store' OR store_id IS NOT NULL));
+CREATE TABLE IF NOT EXISTS nutrition(ingredient_id TEXT PRIMARY KEY REFERENCES ingredients(id),source_id TEXT REFERENCES sources(id),external_id TEXT,basis TEXT,kcal REAL,protein REAL,carbs REAL,fat REAL,fiber REAL,salt REAL);
+CREATE TABLE IF NOT EXISTS media(id TEXT PRIMARY KEY,recipe_id TEXT REFERENCES recipes(id),product_id TEXT REFERENCES products(id),url TEXT NOT NULL,license TEXT NOT NULL,attribution TEXT,review TEXT NOT NULL DEFAULT 'pending');
+CREATE INDEX IF NOT EXISTS price_lookup ON price_observations(chain_id,product_id,observed_at);
