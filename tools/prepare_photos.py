@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Package illustrative, individually attributed Commons photographs for the APK."""
+import hashlib, io, json, time, urllib.parse, urllib.request
+from pathlib import Path
+from PIL import Image, ImageOps
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'app/src/main/assets/photos'
+OUT.mkdir(parents=True,exist_ok=True)
+# Source description pages and their licenses were checked individually.
+FILES={
+ 'r001':('Ciorbă cu perișoare.jpg','Sacha47','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'r002':('Chicken and potatoes.jpg','Biser Todorov','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'),
+ 'r003':('Bolognese spaghetti.jpg','Linason Blessing','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'),
+ 'r005':('Banana oatmeal.jpg','Shisma','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'),
+ 'r045':('PizzaMargherita.jpg','SIG SG 510','CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/'),
+ 'r048':('Roast chicken tacos.jpg','ProtoplasmaKid','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'r050':('Guacamole with Homemade Tortilla Chips.jpg','Robert Loescher','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'r052':('American panecakes.jpg','Hortensja Bukietowa','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'),
+ 'r053':('Cheeseburger.jpg','Renee Comet / National Cancer Institute','Public domain','https://creativecommons.org/publicdomain/mark/1.0/'),
+ 'r065':('Greek yoghurt with honey.jpg','ProjectManhattan','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'),
+}
+HEADERS={'User-Agent':'CulinaryAndroid/0.2 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=15) as response:
+        return response.read(25_000_001)
+credits={}
+for key,(name,author,license,license_url) in FILES.items():
+    normalized=name.replace(' ','_')
+    digest=hashlib.md5(normalized.encode('utf-8')).hexdigest()
+    encoded=urllib.parse.quote(normalized,safe='')
+    base=f'https://upload.wikimedia.org/wikipedia/commons/{digest[0]}/{digest[:2]}/{encoded}'
+    thumb=f'https://upload.wikimedia.org/wikipedia/commons/thumb/{digest[0]}/{digest[:2]}/{encoded}/960px-{encoded}'
+    dest=OUT/(key+'.jpg')
+    try:
+        if not dest.exists():
+            last=None
+            for url in (thumb,base):
+                try:
+                    raw=get(url)
+                    with Image.open(io.BytesIO(raw)) as im:
+                        img=ImageOps.exif_transpose(im).convert('RGB')
+                        img.thumbnail((960,960))
+                        img.save(dest,'JPEG',quality=84,optimize=True)
+                    break
+                except Exception as e:
+                    last=e
+            else:
+                raise RuntimeError(last)
+        credits[key]={'title':name,'author':author,'license':license,'license_url':license_url,'source':'https://commons.wikimedia.org/wiki/File:'+encoded,'changes':'Redimensionată și recomprimată; decupaj la afișare. Fotografie ilustrativă.'}
+        print('Packaged',key,name)
+    except Exception as e:
+        print('::warning::Image unavailable',key,str(e))
+    time.sleep(0.5)
+(OUT/'credits.json').write_text(json.dumps(credits,ensure_ascii=False,indent=2),encoding='utf-8')
+print(f'Packaged {len(credits)}/{len(FILES)} photos')
