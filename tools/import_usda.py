@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Import USDA SR Legacy for explicitly mapped generic ingredients. Missing records stay missing."""
+import csv, io, json, zipfile, urllib.request, argparse
+from pathlib import Path
+from collections import defaultdict
+ROOT=Path(__file__).resolve().parents[1]
+URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip'
+# Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
+# ML and pieces need an explicit approximate density / edible weight.
+MAP={
+'i001':(['Potatoes, flesh and skin, raw'],1),
+'i002':(['Onions, raw'],1),'i003':(['Carrots, raw'],1),'i004':(['Celeriac, raw'],1),
+'i005':(['Parsnips, raw'],1),'i006':(['Peppers, sweet, red, raw'],1),
+'i007':(['Tomatoes, red, ripe, raw, year round average'],1),'i008':(['Cucumber, with peel, raw'],1),
+'i009':(['Cabbage, raw'],1),'i010':(['Cabbage, red, raw'],1),'i011':(['Squash, summer, zucchini, includes skin, raw'],1),
+'i012':(['Eggplant, raw'],1),'i013':(['Garlic, raw'],1),'i014':(['Leeks, (bulb and lower leaf-portion), raw'],1),
+'i015':(['Broccoli, raw'],1),'i016':(['Cauliflower, raw'],1),'i017':(['Spinach, raw'],1),
+'i019':(['Mushrooms, white, raw'],1),'i020':(['Peas, green, raw'],1),'i021':(['Beans, snap, green, raw'],1),
+'i022':(['Beets, raw'],1),'i023':(['Radishes, raw'],1),'i025':(['Sweet potato, raw, unprepared'],1),
+'i026':(['Pumpkin, raw'],1),'i027':(['Asparagus, raw'],1),'i028':(['Onions, spring or scallions (includes tops and bulb), raw'],1),
+'i033':(['Apples, raw, with skin'],1),'i034':(['Pears, raw'],1),'i035':(['Bananas, raw'],1),
+'i036':(['Oranges, raw, all commercial varieties'],1),'i037':(['Lemons, raw, without peel'],1),
+'i039':(['Kiwifruit, green, raw'],1),'i040':(['Grapes, red or green (European type, such as Thompson seedless), raw'],1),
+'i041':(['Strawberries, raw'],1),'i042':(['Blueberries, raw'],1),'i043':(['Raspberries, raw'],1),
+'i044':(['Plums, raw'],1),'i045':(['Peaches, yellow, raw'],1),'i046':(['Apricots, raw'],1),
+'i047':(['Watermelon, raw'],1),'i049':(['Avocados, raw, all commercial varieties'],1),
+'i050':(['Pineapple, raw, all varieties'],1),'i051':(['Mangos, raw'],1),
+'i054':(['Chicken, broilers or fryers, breast, meat only, raw'],1),
+'i059':(['Beef, ground, 90% lean meat / 10% fat, raw'],1),
+'i070':(['Fish, salmon, Atlantic, farmed, raw'],1),'i071':(['Fish, cod, Atlantic, raw'],1),
+'i077':(['Yogurt, plain, whole milk'],1),'i078':(['Yogurt, Greek, plain, whole milk'],1),
+'i084':(['Cheese, parmesan, hard'],1),'i085':(['Butter, salted'],1),
+'i087':(['Rice, white, long-grain, regular, raw, unenriched'],1),
+'i088':(['Pasta, dry, enriched'],1),'i089':(['Spaghetti, dry, enriched'],1),
+'i090':(['Wheat flour, white, all-purpose, enriched, bleached'],1),
+'i092':(['Cereals, oats, regular and quick, not fortified, dry','Oats'],1),
+'i093':(['Bread, white, commercially prepared (includes soft bread crumbs)'],1),
+'i094':(['Bread crumbs, dry, grated, plain'],1),
+'i095':(['Couscous, dry'],1),'i096':(['Bulgur, dry'],1),'i097':(['Quinoa, uncooked'],1),
+'i103':(['Lentils, raw'],1),'i104':(['Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids'],1),
+'i105':(['Beans, white, mature seeds, raw'],1),'i109':(['Tofu, raw, firm, prepared with calcium sulfate'],1),
+'i110':(['Salt, table'],1),'i111':(['Spices, pepper, black'],1),'i112':(['Spices, paprika'],1),
+'i113':(['Spices, thyme, dried'],1),'i114':(['Spices, oregano, dried'],1),
+'i115':(['Basil, fresh'],1),'i116':(['Dill weed, fresh'],1),'i117':(['Parsley, fresh'],1),
+'i120':(['Spices, cinnamon, ground'],1),'i123':(['Spices, turmeric, ground'],1),
+'i125':(['Ginger root, raw'],1),'i126':(['Sugars, granulated'],1),'i127':(['Honey'],1),
+'i129':(['Seeds, sesame seeds, whole, dried'],1),'i130':(['Nuts, walnuts, english'],1),
+'i131':(['Nuts, almonds'],1),'i132':(['Peanuts, all types, raw'],1),
+'i135':(['Cocoa, dry powder, unsweetened'],1),'i136':(['Leavening agents, baking powder, double-acting, sodium aluminum sulfate'],1),
+'i137':(['Tomato products, canned, puree, without salt added'],1),'i138':(['Tomato products, canned, paste, without salt added'],1),
+'i144':(['Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D'],1.03),
+'i145':(['Oil, sunflower, linoleic (less than 60%)','Oil, sunflower, high oleic (70% and over)'],0.92),
+'i146':(['Oil, olive, salad or cooking'],0.91),'i147':(['Vinegar, distilled'],1.0),
+'i148':(['Soy sauce made from soy and wheat (shoyu)'],1.16),
+'i150':(['Water, tap, drinking'],1.0),'i152':(['Egg, whole, raw, fresh'],50),
+'i156':(['Rice noodles, dry'],1),'i157':(['Chickpea flour (besan)'],1),
+'i162':(['Cheese, cheddar'],1),'i163':(['Cheese, feta'],1),'i164':(['Cheese, ricotta, whole milk'],1),
+'i166':(['Spices, cumin seed'],1),'i167':(['Coriander (cilantro) leaves, raw'],1),
+'i171':(['Syrups, maple'],1),'i174':(['Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)'],1),
+'i182':(['Limes, raw'],1),
+}
+FIELDS={'1008':'kcal','1003':'protein','1005':'carbs','1004':'fat','1079':'fiber','1093':'sodium_mg'}
+def read_csv(z,name):
+    names=[p for p in z.namelist() if p.rsplit('/',1)[-1]==name]
+    if len(names)!=1: raise ValueError(f'Expected one {name}: {names}')
+    with z.open(names[0]) as f:
+        yield from csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig',newline=''))
+def build(path):
+    with zipfile.ZipFile(path) as z:
+        by_desc=defaultdict(list)
+        for row in read_csv(z,'food.csv'):
+            by_desc[row['description'].casefold()].append(row)
+        matched={}
+        for iid,(names,factor) in MAP.items():
+            for n in names:
+                candidates=by_desc[n.casefold()]
+                if len(candidates)==1:
+                    row=candidates[0];matched[iid]={'fdc_id':row['fdc_id'],'description':row['description'],'grams_per_unit':factor};break
+        wanted={x['fdc_id'] for x in matched.values()};values=defaultdict(dict)
+        for row in read_csv(z,'food_nutrient.csv'):
+            if row['fdc_id'] in wanted and row['nutrient_id'] in FIELDS and row['amount']!='':
+                value=float(row['amount'])
+                if value>=0: values[row['fdc_id']][FIELDS[row['nutrient_id']]]=value
+        records={}
+        for iid,row in matched.items():
+            v=values[row['fdc_id']]
+            if all(k in v for k in ('kcal','protein','carbs','fat')):
+                records[iid]={**row,**v}
+        return {'source':'USDA FoodData Central SR Legacy, April 2018','source_url':'https://fdc.nal.usda.gov/download-datasets/','basis':'per 100 g edible portion; generic food mapping and volume/piece conversions approximate','ingredients':records}
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--zip',type=Path);args=parser.parse_args()
+    path=args.zip or ROOT/'build-data/usda-sr.zip'
+    if args.zip is None and not path.exists():
+        path.parent.mkdir(parents=True,exist_ok=True)
+        with urllib.request.urlopen(URL,timeout=45) as r:
+            raw=r.read(30_000_001)
+        if len(raw)>30_000_000: raise ValueError('Unexpected archive size')
+        path.write_bytes(raw)
+    result=build(path)
+    out=ROOT/'app/src/main/assets/nutrition.json'
+    out.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+    print(f"Imported {len(result['ingredients'])}/{len(MAP)} exact USDA descriptions with core nutrient fields")
+if __name__=='__main__':main()
