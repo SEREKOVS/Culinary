@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.4.0-dev
+## v0.5.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 6 pași (magazin, buget/persoane/zile, obiective, bucătării, stil alimentar, timp și varietate), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -48,3 +48,6 @@ Paletă crem foarte deschis și verde pădure. CTA fix, grilă compactă de maga
 
 ## Design v0.4
 Buget: slider 10–2.000 lei, pas 10 lei, editare exactă 1–100.000 lei și cost țintă/persoană/zi. Carduri cu pictograme, fotografii existente pentru bucătării și selecție multiplă, filtre orientative pentru ingrediente de evitat, durată maximă și preferință de repetare. Schimbare individuală a mesei cu recalcularea listei și salvarea planului. Alergenii declarați sunt vizibili în detalii, dar catalogul draft nu garantează siguranța în alergii. Prețurile reale, fotografiile complete și nutriția validată rămân neintegrate.
+
+## v0.5 — integritate vizuală și date culinare
+Aliniere grile la marginea superioară, surse logo explicite fără fallback arbitrar către parteneri, fallback la numele magazinului. 22 rețete editoriale proprii cu pași parametrizați după gramajul din catalog; restul sunt draft scurt. Porțiile din detalii sunt independente de plan. Motorul folosește un scor euristic pentru tema culinară zilnică, varietate, priorități, familii de ingrediente și repetări; nu este optimizator medical sau garanție de compatibilitate. Import USDA SR Legacy: `python tools/import_usda.py`; mapări generice și conversii ml/bucăți aproximative; totaluri numai când fiecare ingredient are date. Prețurile reale rămân neintegrate: `python tools/import_prices.py date.csv --authorized` validează observații datate, nu descarcă date și nu le conectează încă la coș. Format CSV: ingredient_id,chain,store_id,product_id,product_name,pack_quantity,unit,price_lei,observed_at,source_url. Nu utiliza fără drepturi de reutilizare. Surse de referință: https://fdc.nal.usda.gov/download-datasets/ și https://monitorulpreturilor.info/Home/ .
