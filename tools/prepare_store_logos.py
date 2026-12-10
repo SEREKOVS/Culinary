@@ -13,13 +13,13 @@ FILES={
  1:['Kaufland Logo.svg','Kaufland.png','Logo Kaufland.svg'],
  2:['Penny-Logo.svg','Pennylogo.svg','Penny Market logo 2014.png'],
  3:['Logo PROFI nou OK.png','Profi Logo.jpg'],
- 4:['Le Carrefour.png','Carrefour International.jpg'],
+ 4:[],
  5:['Auchan Retail logo.svg','Auchan wordmark.svg'],
  6:[],
  7:['Logo selgros 2024.svg','Selgros.jpg'],
  8:['Logo METRO.svg','Metro Cash & Carry (logo).png','METRO Cash&Carry.png'],
 }
-DIRECT={6:[('https://static.mega-image.ro/static/next/images/logo_header_mega-image.svg?buildNumber=d24742640b2489edad9ab134d833b1176158340bfd02a7bd9962dd24631744ff','https://www.mega-image.ro/')],7:[('https://www.selgros.ro/themes/contrib/garnet/dist/assets/branding/logo-selgros3d.svg','https://www.selgros.ro/')],5:[('https://www.auchan.ro/arquivos/auchan-favicon.png','https://www.auchan.ro/')]}
+DIRECT={4:[('https://cdn-static.carrefour.ro/unified/assets/images/dist/logo/default/carrefour.png','https://carrefour.ro/corporate/despre-magazine/supeco')],6:[('https://static.mega-image.ro/static/next/images/logo_header_mega-image.svg?buildNumber=d24742640b2489edad9ab134d833b1176158340bfd02a7bd9962dd24631744ff','https://www.mega-image.ro/')],7:[('https://www.selgros.ro/themes/contrib/garnet/dist/assets/branding/logo-selgros3d.svg','https://www.selgros.ro/')],5:[('https://www.auchan.ro/arquivos/auchan-favicon.png','https://www.auchan.ro/')]}
 HEAD={'User-Agent':'CulinaryAndroid/0.5 (https://github.com/SEREKOVS/Culinary; retailer identity)'}
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers=HEAD),timeout=10) as r:
