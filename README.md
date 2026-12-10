@@ -2,24 +2,25 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.2.0-dev
+## v0.3.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
-- Interfață Android nativă, crem-verde; onboarding în 3 pași (magazin, buget/persoane/zile, Add/Skip), Acasă, Explorează, Meniu, Cumpărături, Profil.
+- Interfață Android nativă, crem-verde; onboarding în 5 pași (magazin, buget/persoane/zile, obiective, bucătării, stil alimentar), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
 - Selecția de supermarket nu înseamnă acces la produsele lui: prețurile reale nu sunt importate. Simularea de prețuri este opțională, marcată DEMO, fără legătură cu comerciantul. Bugetul nu este garantat în modul real.
 - Ecran de abonament demonstrativ; nicio plată efectivă.
 - Fotografii ilustrative pentru un subset de 10 rețete, împachetate la compilare dacă sursa este accesibilă. Pentru celelalte, placeholder explicit. Calorii verificate, furnizor de prețuri, motor comercial, conturi și Google Play Billing lipsesc încă. Nu este versiune finală.
 
 ## Preferințe și fotografii
-Add prioritizează; Skip exclude; rețetele neanalizate pot completa planul. Gustările pot include deserturi. Filtrele și bugetul de simulare pot lăsa mese necompletate. Datele sunt draft, fără verificare nutrițională sau comercială. Fotografiile Commons sunt atribuite individual în aplicație; vezi tools/prepare_photos.py. Nu reprezintă o fotografie a rezultatului exact al rețetei.
+Selecția manuală Add/Skip a fost eliminată. Bucătăriile sunt preferințe, iar completările din alte bucătării sunt marcate. Filtrul alimentar și obiectivele folosesc informațiile orientative ale catalogului. Nu sunt recomandări medicale și nu garantează absența alergenilor. Gustările pot include deserturi. Filtrele și bugetul de simulare pot lăsa mese necompletate. Datele sunt draft, fără verificare nutrițională sau comercială. Fotografiile Commons sunt atribuite individual în aplicație; vezi tools/prepare_photos.py. Nu reprezintă o fotografie a rezultatului exact al rețetei.
 
 ## Compilare APK
 GitHub Actions → **Build Culinary APK** → selectează rularea → Artifacts → Culinary-debug. Arhiva conține APK debug. Nu este release semnat pentru Play Store.
 
 Local: JDK 17, Android SDK 35, Gradle 8.9:
 ```sh
-python -m pip install Pillow==11.3.0
+python -m pip install Pillow==11.3.0 CairoSVG==2.8.2
 python tools/prepare_photos.py
+python tools/prepare_store_logos.py
 gradle :app:assembleDebug
 ```
 APK: app/build/outputs/apk/debug/app-debug.apk.
@@ -41,3 +42,6 @@ Rezultat: db/culinary.sqlite3. Nu suprascrie o bază existentă. Datele despre p
 - .github/workflows/android.yml — compilare și artifact APK
 
 Acest repository este în prezent public; nu include chei API, credentiale sau date comerciale neautorizate. Numele Culinary necesită verificare de marcă. Catalogul propriu este draft; nu există validare culinară exhaustivă.
+
+## Design v0.3
+Paletă crem foarte deschis și verde pădure. CTA fix, grilă compactă de magazine cu artwork public identificabil (fallback nume complet), navigare cu pictograme vectoriale, obiective nutriționale orientative, bucătării grupate pe regiuni, plan automat de patru mese/zi, listă pe raioane și progres la bifare. Logourile sunt preluate la build din sursele publice consemnate în assets/stores/sources.json. Unele pot fi indisponibile; nu există afiliere. Verificarea drepturilor de utilizare și a identității grafice este necesară înainte de lansare.
