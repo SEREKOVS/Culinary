@@ -1,0 +1,5851 @@
+{
+  "version": 2,
+  "review": "draft",
+  "ingredients": [
+    {
+      "id": "i001",
+      "name": "cartofi",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i002",
+      "name": "ceapă",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i003",
+      "name": "morcovi",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i004",
+      "name": "țelină rădăcină",
+      "category": "legume",
+      "unit": "g",
+      "allergens": "țelină"
+    },
+    {
+      "id": "i005",
+      "name": "păstârnac",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i006",
+      "name": "ardei gras",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i007",
+      "name": "roșii",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i008",
+      "name": "castraveți",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i009",
+      "name": "varză albă",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i010",
+      "name": "varză roșie",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i011",
+      "name": "dovlecei",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i012",
+      "name": "vinete",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i013",
+      "name": "usturoi",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i014",
+      "name": "praz",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i015",
+      "name": "broccoli",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i016",
+      "name": "conopidă",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i017",
+      "name": "spanac",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i018",
+      "name": "salată verde",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i019",
+      "name": "ciuperci champignon",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i020",
+      "name": "mazăre verde",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i021",
+      "name": "fasole verde",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i022",
+      "name": "sfeclă roșie",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i023",
+      "name": "ridichi",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i024",
+      "name": "porumb",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i025",
+      "name": "cartofi dulci",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i026",
+      "name": "dovleac",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i027",
+      "name": "sparanghel",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i028",
+      "name": "ceapă verde",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i029",
+      "name": "ardei iute",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i030",
+      "name": "gulie",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i031",
+      "name": "apio",
+      "category": "legume",
+      "unit": "g",
+      "allergens": "țelină"
+    },
+    {
+      "id": "i032",
+      "name": "rucola",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i033",
+      "name": "mere",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i034",
+      "name": "pere",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i035",
+      "name": "banane",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i036",
+      "name": "portocale",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i037",
+      "name": "lămâi",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i038",
+      "name": "mandarine",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i039",
+      "name": "kiwi",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i040",
+      "name": "struguri",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i041",
+      "name": "căpșuni",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i042",
+      "name": "afine",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i043",
+      "name": "zmeură",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i044",
+      "name": "prune",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i045",
+      "name": "piersici",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i046",
+      "name": "caise",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i047",
+      "name": "pepene roșu",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i048",
+      "name": "pepene galben",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i049",
+      "name": "avocado",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i050",
+      "name": "ananas",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i051",
+      "name": "mango",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i052",
+      "name": "vișine",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i053",
+      "name": "cireșe",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i054",
+      "name": "piept de pui",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i055",
+      "name": "pulpe de pui",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i056",
+      "name": "aripi de pui",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i057",
+      "name": "pui întreg",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i058",
+      "name": "carne tocată de porc",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i059",
+      "name": "carne tocată de vită",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i060",
+      "name": "carne tocată amestec",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i061",
+      "name": "cotlet de porc",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i062",
+      "name": "ceafă de porc",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i063",
+      "name": "pulpă de porc",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i064",
+      "name": "piept de curcan",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i065",
+      "name": "carne de vită",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i066",
+      "name": "ficat de pui",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i067",
+      "name": "cârnați",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i068",
+      "name": "șuncă",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i069",
+      "name": "bacon",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i070",
+      "name": "somon",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i071",
+      "name": "cod",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i072",
+      "name": "păstrăv",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i073",
+      "name": "ton conservă",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i074",
+      "name": "sardine conservă",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i075",
+      "name": "macrou",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i076",
+      "name": "creveți",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "crustacee"
+    },
+    {
+      "id": "i077",
+      "name": "iaurt natural",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i078",
+      "name": "iaurt grecesc",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i079",
+      "name": "smântână",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i080",
+      "name": "brânză telemea",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i081",
+      "name": "brânză de vaci",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i082",
+      "name": "cașcaval",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i083",
+      "name": "mozzarella",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i084",
+      "name": "parmezan",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i085",
+      "name": "unt",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i086",
+      "name": "chefir",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i087",
+      "name": "orez",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i088",
+      "name": "paste",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i089",
+      "name": "spaghete",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i090",
+      "name": "făină de grâu",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i091",
+      "name": "mălai",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i092",
+      "name": "fulgi de ovăz",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i093",
+      "name": "pâine",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i094",
+      "name": "pesmet",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i095",
+      "name": "couscous",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i096",
+      "name": "bulgur",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i097",
+      "name": "quinoa",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i098",
+      "name": "griș",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i099",
+      "name": "tortilla",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i100",
+      "name": "lipie",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i101",
+      "name": "tăiței",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i102",
+      "name": "foietaj",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i103",
+      "name": "linte uscată",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i104",
+      "name": "năut conservă",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i105",
+      "name": "fasole uscată",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i106",
+      "name": "fasole conservă",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i107",
+      "name": "linte conservă",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i108",
+      "name": "năut uscat",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i109",
+      "name": "tofu",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": "soia"
+    },
+    {
+      "id": "i110",
+      "name": "sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i111",
+      "name": "piper",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i112",
+      "name": "boia dulce",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i113",
+      "name": "cimbru",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i114",
+      "name": "oregano",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i115",
+      "name": "busuioc",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i116",
+      "name": "mărar",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i117",
+      "name": "pătrunjel",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i118",
+      "name": "leuștean",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i119",
+      "name": "foi de dafin",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i120",
+      "name": "scorțișoară",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i121",
+      "name": "chimen",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i122",
+      "name": "curry",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i123",
+      "name": "turmeric",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i124",
+      "name": "rozmarin",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i125",
+      "name": "ghimbir",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i126",
+      "name": "zahăr",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i127",
+      "name": "miere",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i128",
+      "name": "muștar",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "muștar"
+    },
+    {
+      "id": "i129",
+      "name": "semințe de susan",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "susan"
+    },
+    {
+      "id": "i130",
+      "name": "nuci",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "fructe cu coajă"
+    },
+    {
+      "id": "i131",
+      "name": "migdale",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "fructe cu coajă"
+    },
+    {
+      "id": "i132",
+      "name": "arahide",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "arahide"
+    },
+    {
+      "id": "i133",
+      "name": "semințe de floarea-soarelui",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i134",
+      "name": "semințe de dovleac",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i135",
+      "name": "cacao",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i136",
+      "name": "praf de copt",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i137",
+      "name": "roșii pasate",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i138",
+      "name": "pastă de tomate",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i139",
+      "name": "roșii conservă",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i140",
+      "name": "castraveți murați",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i141",
+      "name": "măsline",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i142",
+      "name": "varză murată",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i143",
+      "name": "porumb conservă",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i144",
+      "name": "lapte",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i145",
+      "name": "ulei de floarea-soarelui",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i146",
+      "name": "ulei de măsline",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i147",
+      "name": "oțet",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i148",
+      "name": "sos de soia",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "soia;gluten posibil"
+    },
+    {
+      "id": "i149",
+      "name": "borș",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i150",
+      "name": "apă",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i151",
+      "name": "smântână de gătit",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i152",
+      "name": "ouă",
+      "category": "oua",
+      "unit": "buc",
+      "allergens": "ouă"
+    },
+    {
+      "id": "i153",
+      "name": "orez arborio",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i154",
+      "name": "orez basmati",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i155",
+      "name": "chifle burger",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i156",
+      "name": "tăiței de orez",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i157",
+      "name": "făină de năut",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i158",
+      "name": "tortilla de porumb",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i159",
+      "name": "fulgi de porumb",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i160",
+      "name": "fasole neagră conservă",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i161",
+      "name": "fasole roșie conservă",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i162",
+      "name": "cheddar",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i163",
+      "name": "feta",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i164",
+      "name": "ricotta",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i165",
+      "name": "cremă de brânză",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i166",
+      "name": "chimion măcinat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i167",
+      "name": "coriandru verde",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i168",
+      "name": "coriandru măcinat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i169",
+      "name": "paprika afumată",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i170",
+      "name": "garam masala",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i171",
+      "name": "sirop de arțar",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i172",
+      "name": "pastă de curry roșu",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "crustacee posibile"
+    },
+    {
+      "id": "i173",
+      "name": "gochujang",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "soia;gluten posibil"
+    },
+    {
+      "id": "i174",
+      "name": "tahini",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "susan"
+    },
+    {
+      "id": "i175",
+      "name": "sos Worcestershire",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "pește posibil"
+    },
+    {
+      "id": "i176",
+      "name": "lapte de cocos",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i177",
+      "name": "sos de pește",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "pește"
+    },
+    {
+      "id": "i178",
+      "name": "ulei de susan",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "susan"
+    },
+    {
+      "id": "i179",
+      "name": "jalapeño murat",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i180",
+      "name": "kimchi",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": "pește/crustacee posibile"
+    },
+    {
+      "id": "i181",
+      "name": "pastă miso",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": "soia"
+    },
+    {
+      "id": "i182",
+      "name": "lime",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i183",
+      "name": "hamsii conservă",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i184",
+      "name": "carne tocată de curcan",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    }
+  ],
+  "cuisines": [
+    {
+      "id": "ro",
+      "name": "Românească",
+      "region": "Europa"
+    },
+    {
+      "id": "it",
+      "name": "Italiană",
+      "region": "Europa"
+    },
+    {
+      "id": "fr",
+      "name": "Franceză",
+      "region": "Europa"
+    },
+    {
+      "id": "es",
+      "name": "Spaniolă",
+      "region": "Europa"
+    },
+    {
+      "id": "pt",
+      "name": "Portugheză",
+      "region": "Europa"
+    },
+    {
+      "id": "gr",
+      "name": "Grecească",
+      "region": "Europa"
+    },
+    {
+      "id": "de",
+      "name": "Germană",
+      "region": "Europa"
+    },
+    {
+      "id": "gb",
+      "name": "Britanică",
+      "region": "Europa"
+    },
+    {
+      "id": "hu",
+      "name": "Ungurească",
+      "region": "Europa"
+    },
+    {
+      "id": "pl",
+      "name": "Poloneză",
+      "region": "Europa"
+    },
+    {
+      "id": "se",
+      "name": "Suedeză",
+      "region": "Europa"
+    },
+    {
+      "id": "tr",
+      "name": "Turcească",
+      "region": "Europa și Asia"
+    },
+    {
+      "id": "mx",
+      "name": "Mexicană",
+      "region": "America de Nord"
+    },
+    {
+      "id": "us",
+      "name": "Americană (SUA)",
+      "region": "America de Nord"
+    },
+    {
+      "id": "ca",
+      "name": "Canadiană",
+      "region": "America de Nord"
+    },
+    {
+      "id": "br",
+      "name": "Braziliană",
+      "region": "America de Sud"
+    },
+    {
+      "id": "ar",
+      "name": "Argentiniană",
+      "region": "America de Sud"
+    },
+    {
+      "id": "pe",
+      "name": "Peruană",
+      "region": "America de Sud"
+    },
+    {
+      "id": "jp",
+      "name": "Japoneză",
+      "region": "Asia"
+    },
+    {
+      "id": "cn",
+      "name": "Chineză",
+      "region": "Asia"
+    },
+    {
+      "id": "kr",
+      "name": "Coreeană",
+      "region": "Asia"
+    },
+    {
+      "id": "in",
+      "name": "Indiană",
+      "region": "Asia"
+    },
+    {
+      "id": "th",
+      "name": "Thailandeză",
+      "region": "Asia"
+    },
+    {
+      "id": "vn",
+      "name": "Vietnameză",
+      "region": "Asia"
+    },
+    {
+      "id": "lb",
+      "name": "Libaneză",
+      "region": "Asia"
+    },
+    {
+      "id": "ma",
+      "name": "Marocană",
+      "region": "Africa"
+    },
+    {
+      "id": "eg",
+      "name": "Egipteană",
+      "region": "Africa"
+    },
+    {
+      "id": "au",
+      "name": "Australiană",
+      "region": "Oceania"
+    },
+    {
+      "id": "global",
+      "name": "Internațională",
+      "region": "Global"
+    }
+  ],
+  "stores": [
+    "Lidl",
+    "Kaufland",
+    "Penny",
+    "Profi",
+    "Carrefour",
+    "Auchan",
+    "Mega Image",
+    "Selgros",
+    "METRO",
+    "Supeco"
+  ],
+  "recipes": [
+    {
+      "id": "r001",
+      "title": "Ciorbă de perișoare",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 55,
+      "steps": "Fierbe legumele tocate în apă. Amestecă tocătura cu orez și ou, formează perișoare. Adaugă în supă și fierbe până la gătirea completă a cărnii și orezului. Acrește cu borș fiert și adaugă leuștean.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i060",
+          "quantity": 250
+        },
+        {
+          "id": "i087",
+          "quantity": 35
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i004",
+          "quantity": 60
+        },
+        {
+          "id": "i137",
+          "quantity": 150
+        },
+        {
+          "id": "i149",
+          "quantity": 200
+        },
+        {
+          "id": "i150",
+          "quantity": 800
+        },
+        {
+          "id": "i118",
+          "quantity": 5
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r002",
+      "title": "Pui cu cartofi la cuptor",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 55,
+      "steps": "Taie cartofii, asezonează împreună cu pulpele și așază într-o tavă. Coace la 200°C până când cartofii sunt moi și puiul atinge 74°C în interior.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 500
+        },
+        {
+          "id": "i001",
+          "quantity": 500
+        },
+        {
+          "id": "i145",
+          "quantity": 20
+        },
+        {
+          "id": "i013",
+          "quantity": 10
+        },
+        {
+          "id": "i112",
+          "quantity": 4
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r003",
+      "title": "Paste cu sos bolognese",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Călește ceapa și usturoiul, rumenește și gătește complet carnea, adaugă roșiile. Fierbe sosul și amestecă-l cu pastele fierte.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i089",
+          "quantity": 180
+        },
+        {
+          "id": "i059",
+          "quantity": 250
+        },
+        {
+          "id": "i137",
+          "quantity": 300
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r004",
+      "title": "Omletă cu ardei și cașcaval",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Înmoaie ardeiul în tigaie. Adaugă ouăle bătute și cașcavalul ras; gătește până când oul este închegat.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i006",
+          "quantity": 100
+        },
+        {
+          "id": "i082",
+          "quantity": 50
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r005",
+      "title": "Terci de ovăz cu banane",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 12,
+      "steps": "Fierbe fulgii în lapte la foc mic, amestecând. Adaugă banana feliată și scorțișoara.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i092",
+          "quantity": 100
+        },
+        {
+          "id": "i144",
+          "quantity": 350
+        },
+        {
+          "id": "i035",
+          "quantity": 200
+        },
+        {
+          "id": "i120",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r006",
+      "title": "Iaurt cu fructe și nuci",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Spală și taie merele. Distribuie iaurtul în boluri și adaugă mere, nuci și miere.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i077",
+          "quantity": 350
+        },
+        {
+          "id": "i033",
+          "quantity": 200
+        },
+        {
+          "id": "i130",
+          "quantity": 30
+        },
+        {
+          "id": "i127",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r007",
+      "title": "Mămăligă cu brânză și smântână",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Toarnă mălaiul treptat în apă fierbinte, amestecă și fierbe după indicațiile ambalajului. Servește cu brânză și smântână.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i091",
+          "quantity": 160
+        },
+        {
+          "id": "i150",
+          "quantity": 650
+        },
+        {
+          "id": "i080",
+          "quantity": 150
+        },
+        {
+          "id": "i079",
+          "quantity": 100
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r008",
+      "title": "Tocăniță de cartofi",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Călește ceapa și morcovul, adaugă cartofii, pasta de tomate și apa. Fierbe acoperit până se înmoaie cartofii.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 600
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i138",
+          "quantity": 40
+        },
+        {
+          "id": "i145",
+          "quantity": 20
+        },
+        {
+          "id": "i150",
+          "quantity": 300
+        },
+        {
+          "id": "i112",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r009",
+      "title": "Supă de legume",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Taie legumele cuburi, fierbe mai întâi rădăcinoasele și adaugă dovlecelul spre final. Presară pătrunjel.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 200
+        },
+        {
+          "id": "i003",
+          "quantity": 120
+        },
+        {
+          "id": "i004",
+          "quantity": 80
+        },
+        {
+          "id": "i002",
+          "quantity": 70
+        },
+        {
+          "id": "i011",
+          "quantity": 150
+        },
+        {
+          "id": "i150",
+          "quantity": 800
+        },
+        {
+          "id": "i117",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r010",
+      "title": "Ciorbă de fasole",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Clătește fasolea. Călește legumele tocate, adaugă apa și roșiile, apoi fasolea și cimbrul. Fierbe până când legumele sunt moi.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i106",
+          "quantity": 450
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i006",
+          "quantity": 100
+        },
+        {
+          "id": "i137",
+          "quantity": 150
+        },
+        {
+          "id": "i150",
+          "quantity": 600
+        },
+        {
+          "id": "i113",
+          "quantity": 2
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r011",
+      "title": "Pilaf cu pui",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Călește legumele, gătește puiul tăiat și adaugă orezul și apa. Fierbe acoperit până când orezul e fraged și puiul atinge 74°C.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 160
+        },
+        {
+          "id": "i054",
+          "quantity": 300
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 450
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r012",
+      "title": "Salată grecească",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Spală și taie legumele. Adaugă telemeaua, măslinele, uleiul și oregano.",
+      "review": "draft",
+      "cuisine": "gr",
+      "ingredients": [
+        {
+          "id": "i007",
+          "quantity": 300
+        },
+        {
+          "id": "i008",
+          "quantity": 250
+        },
+        {
+          "id": "i080",
+          "quantity": 150
+        },
+        {
+          "id": "i141",
+          "quantity": 50
+        },
+        {
+          "id": "i002",
+          "quantity": 40
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i114",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r013",
+      "title": "Salată de năut",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Clătește năutul, taie legumele și amestecă. Asezonează cu suc de lămâie, ulei și pătrunjel.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i104",
+          "quantity": 350
+        },
+        {
+          "id": "i007",
+          "quantity": 200
+        },
+        {
+          "id": "i008",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 40
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i117",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r014",
+      "title": "Supă cremă de dovleac",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe dovleacul, cartofii și ceapa în apă. Pasează și adaugă smântâna, apoi încălzește ușor.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i026",
+          "quantity": 500
+        },
+        {
+          "id": "i001",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i150",
+          "quantity": 500
+        },
+        {
+          "id": "i151",
+          "quantity": 100
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r015",
+      "title": "Supă cremă de linte",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Clătește lintea, fierbe cu legume și roșii până este moale. Pasează, asezonează și servește.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i103",
+          "quantity": 180
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i137",
+          "quantity": 120
+        },
+        {
+          "id": "i150",
+          "quantity": 750
+        },
+        {
+          "id": "i121",
+          "quantity": 2
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r016",
+      "title": "Cartofi țărănești",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe cartofii până sunt aproape moi. Rumenește baconul și ceapa, adaugă cartofii și boiaua și gătește până devin aurii.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 600
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i069",
+          "quantity": 100
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i112",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r017",
+      "title": "Pește la cuptor cu legume",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Așază legumele feliate și peștele asezonat într-o tavă. Coace la 190°C până când legumele sunt fragede și peștele atinge 63°C.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i071",
+          "quantity": 350
+        },
+        {
+          "id": "i011",
+          "quantity": 200
+        },
+        {
+          "id": "i003",
+          "quantity": 150
+        },
+        {
+          "id": "i037",
+          "quantity": 70
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r018",
+      "title": "Somon cu orez și broccoli",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe orezul și broccoli separat. Gătește somonul până la 63°C în interior și servește cu lămâie.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i070",
+          "quantity": 300
+        },
+        {
+          "id": "i087",
+          "quantity": 140
+        },
+        {
+          "id": "i015",
+          "quantity": 300
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r019",
+      "title": "Chiftele la cuptor",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Amestecă ingredientele și formează chiftele. Coace la 200°C până când carnea tocată atinge 71°C în interior.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i060",
+          "quantity": 400
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i094",
+          "quantity": 40
+        },
+        {
+          "id": "i002",
+          "quantity": 60
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i117",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r020",
+      "title": "Varză călită",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Taie varza subțire, călește ceapa, adaugă varza și roșiile. Gătește acoperit până se înmoaie, amestecând periodic.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i009",
+          "quantity": 650
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i137",
+          "quantity": 150
+        },
+        {
+          "id": "i145",
+          "quantity": 20
+        },
+        {
+          "id": "i113",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r021",
+      "title": "Mâncare de mazăre cu pui",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Gătește puiul cuburi cu ceapă și morcov, adaugă mazărea, roșiile și apa. Fierbe până când puiul atinge 74°C și mazărea este fragedă.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i020",
+          "quantity": 400
+        },
+        {
+          "id": "i054",
+          "quantity": 300
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i137",
+          "quantity": 150
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 200
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r022",
+      "title": "Orez cu legume",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Călește legumele, adaugă orezul și apa. Fierbe acoperit până ce orezul este gătit.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 160
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i020",
+          "quantity": 100
+        },
+        {
+          "id": "i006",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 400
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r023",
+      "title": "Paste cu ton",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Fierbe pastele. Încălzește roșiile cu usturoiul și oregano, adaugă tonul scurs și pastele.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i088",
+          "quantity": 180
+        },
+        {
+          "id": "i073",
+          "quantity": 180
+        },
+        {
+          "id": "i137",
+          "quantity": 250
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i114",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r024",
+      "title": "Paste cu ciuperci",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Fierbe pastele. Rumenește ciupercile feliate, adaugă usturoi și smântână, apoi amestecă cu pastele.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i088",
+          "quantity": 180
+        },
+        {
+          "id": "i019",
+          "quantity": 300
+        },
+        {
+          "id": "i151",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r025",
+      "title": "Tortilla cu pui",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Gătește puiul fâșii până atinge 74°C. Umple tortilla cu salată, roșii, pui și iaurt.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i099",
+          "quantity": 140
+        },
+        {
+          "id": "i054",
+          "quantity": 300
+        },
+        {
+          "id": "i018",
+          "quantity": 80
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i077",
+          "quantity": 80
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r026",
+      "title": "Sandviș cald cu mozzarella",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 12,
+      "steps": "Pune mozzarella și roșiile între felii de pâine. Prăjește în aparat sau tigaie până se topește brânza.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i093",
+          "quantity": 160
+        },
+        {
+          "id": "i083",
+          "quantity": 120
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i115",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "r027",
+      "title": "Clătite simple",
+      "meal": "desert",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Amestecă ouăle, făina, laptele și zahărul într-un aluat fluid. Coace clătitele pe ambele părți în tigaie unsă.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i090",
+          "quantity": 140
+        },
+        {
+          "id": "i144",
+          "quantity": 300
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i126",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r028",
+      "title": "Orez cu lapte",
+      "meal": "desert",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe orezul în lapte la foc mic, amestecând des. Îndulcește și adaugă scorțișoară.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 120
+        },
+        {
+          "id": "i144",
+          "quantity": 550
+        },
+        {
+          "id": "i126",
+          "quantity": 25
+        },
+        {
+          "id": "i120",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r029",
+      "title": "Mere coapte",
+      "meal": "desert",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Scoate cotoarele, umple merele cu nucă și scorțișoară, coace la 180°C până sunt moi. Adaugă mierea la servire.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i033",
+          "quantity": 400
+        },
+        {
+          "id": "i130",
+          "quantity": 30
+        },
+        {
+          "id": "i127",
+          "quantity": 20
+        },
+        {
+          "id": "i120",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r030",
+      "title": "Salată de fructe",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 10,
+      "steps": "Spală și curăță fructele, taie-le și amestecă cu puțin suc de lămâie.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i033",
+          "quantity": 150
+        },
+        {
+          "id": "i035",
+          "quantity": 150
+        },
+        {
+          "id": "i036",
+          "quantity": 200
+        },
+        {
+          "id": "i039",
+          "quantity": 100
+        },
+        {
+          "id": "i037",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r031",
+      "title": "Dovlecei la cuptor cu brânză",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Taie dovleceii și pune-i în tavă. Adaugă ouăle bătute cu brânză și mărar. Coace la 190°C până se încheagă complet.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i011",
+          "quantity": 500
+        },
+        {
+          "id": "i080",
+          "quantity": 120
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i116",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r032",
+      "title": "Tocană de porc",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 65,
+      "steps": "Rumenește carnea cuburi, adaugă ceapa, ardeiul, roșiile și apa. Fierbe lent până când carnea este bine gătită și fragedă.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i063",
+          "quantity": 400
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i137",
+          "quantity": 200
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 300
+        },
+        {
+          "id": "i112",
+          "quantity": 4
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r033",
+      "title": "Hummus simplu",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 10,
+      "steps": "Scurge și clătește năutul. Mixează-l cu restul ingredientelor; adaugă puțină apă dacă e necesar.",
+      "review": "draft",
+      "cuisine": "lb",
+      "ingredients": [
+        {
+          "id": "i104",
+          "quantity": 300
+        },
+        {
+          "id": "i146",
+          "quantity": 20
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        },
+        {
+          "id": "i013",
+          "quantity": 5
+        },
+        {
+          "id": "i129",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r034",
+      "title": "Salată de cartofi cu ouă",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe cartofii și ouăle tari, răcește-le, taie-le și amestecă-le cu ceapă, murături și dressing.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i152",
+          "quantity": 3
+        },
+        {
+          "id": "i002",
+          "quantity": 60
+        },
+        {
+          "id": "i140",
+          "quantity": 100
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i147",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r035",
+      "title": "Mâncare de linte cu roșii",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Călește legumele, adaugă lintea clătită, roșiile și apa. Fierbe până când lintea este complet moale.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i103",
+          "quantity": 180
+        },
+        {
+          "id": "i137",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 450
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r036",
+      "title": "Broccoli cu sos de iaurt",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Fierbe broccoli la abur până devine fraged. Amestecă iaurtul cu usturoi, suc de lămâie și ulei și servește.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i015",
+          "quantity": 450
+        },
+        {
+          "id": "i078",
+          "quantity": 200
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i037",
+          "quantity": 50
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r037",
+      "title": "Ouă cu roșii în tigaie",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Călește legumele și fierbe sosul până se îngroașă. Sparge ouăle în sos și gătește acoperit până se încheagă complet.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i137",
+          "quantity": 300
+        },
+        {
+          "id": "i006",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i112",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r038",
+      "title": "Bruschete cu roșii",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Prăjește pâinea, freac-o cu usturoi și pune deasupra roșii cuburi, busuioc și ulei.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i093",
+          "quantity": 160
+        },
+        {
+          "id": "i007",
+          "quantity": 250
+        },
+        {
+          "id": "i013",
+          "quantity": 5
+        },
+        {
+          "id": "i115",
+          "quantity": 5
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r039",
+      "title": "Fasole verde cu usturoi",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Fierbe fasolea verde până este fragedă, scurge-o și amestecă cu usturoi călit, ulei și lămâie.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i021",
+          "quantity": 500
+        },
+        {
+          "id": "i013",
+          "quantity": 10
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i037",
+          "quantity": 50
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r040",
+      "title": "Griș cu lapte",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Încălzește laptele, presară grișul amestecând continuu și fierbe până se îngroașă. Îndulcește și servește.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i098",
+          "quantity": 80
+        },
+        {
+          "id": "i144",
+          "quantity": 500
+        },
+        {
+          "id": "i126",
+          "quantity": 20
+        },
+        {
+          "id": "i120",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r041",
+      "title": "Curcan cu legume",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Taie carnea și legumele fâșii. Gătește la tigaie până când legumele sunt fragede și curcanul atinge 74°C.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i064",
+          "quantity": 350
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i011",
+          "quantity": 200
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r042",
+      "title": "Salată cu ton și porumb",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 10,
+      "steps": "Scurge conservele, spală legumele și amestecă toate ingredientele cu lămâie și ulei.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i073",
+          "quantity": 200
+        },
+        {
+          "id": "i143",
+          "quantity": 150
+        },
+        {
+          "id": "i018",
+          "quantity": 100
+        },
+        {
+          "id": "i008",
+          "quantity": 150
+        },
+        {
+          "id": "i037",
+          "quantity": 50
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r043",
+      "title": "Frittata cu spanac",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Înmoaie spanacul în tigaie. Bate ouăle cu parmezanul, toarnă peste spanac și gătește acoperit până se încheagă complet.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i017",
+          "quantity": 100
+        },
+        {
+          "id": "i084",
+          "quantity": 30
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r044",
+      "title": "Risotto cu ciuperci",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Rumenește ciupercile separat. Călește ceapa în unt și adaugă orezul. Toarnă treptat apa fierbinte sărată, amestecând până devine cremos. Încorporează ciupercile și parmezanul.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i153",
+          "quantity": 180
+        },
+        {
+          "id": "i019",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i085",
+          "quantity": 25
+        },
+        {
+          "id": "i084",
+          "quantity": 40
+        },
+        {
+          "id": "i150",
+          "quantity": 700
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r045",
+      "title": "Pizza Margherita rapidă",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Frământă făina cu apa, praful de copt, uleiul și sarea. Întinde blatul, adaugă sosul și mozzarella. Coace la 220°C până se rumenește și adaugă busuioc. Variantă fără dospire.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i090",
+          "quantity": 250
+        },
+        {
+          "id": "i150",
+          "quantity": 140
+        },
+        {
+          "id": "i136",
+          "quantity": 6
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i137",
+          "quantity": 150
+        },
+        {
+          "id": "i083",
+          "quantity": 160
+        },
+        {
+          "id": "i115",
+          "quantity": 5
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r046",
+      "title": "Penne arrabbiata",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Fierbe pastele. Călește usturoiul și ardeiul în ulei, adaugă roșiile și fierbe sosul 12 minute. Amestecă pastele scurse cu sosul.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i088",
+          "quantity": 200
+        },
+        {
+          "id": "i137",
+          "quantity": 350
+        },
+        {
+          "id": "i013",
+          "quantity": 10
+        },
+        {
+          "id": "i029",
+          "quantity": 5
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r047",
+      "title": "Huevos rancheros simplificate",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Călește ceapa, roșiile și ardeiul pentru sos. Încălzește fasolea scursă și tortilla. Gătește ouăle complet și servește-le pe tortilla cu sos și fasole.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i158",
+          "quantity": 120
+        },
+        {
+          "id": "i007",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 70
+        },
+        {
+          "id": "i160",
+          "quantity": 150
+        },
+        {
+          "id": "i029",
+          "quantity": 5
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r048",
+      "title": "Tacos cu pui",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Taie puiul și gătește-l cu ulei și chimion până atinge 74°C. Încălzește tortilla. Umple cu pui, roșii, ceapă și avocado, apoi adaugă lime și coriandru.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i158",
+          "quantity": 160
+        },
+        {
+          "id": "i054",
+          "quantity": 320
+        },
+        {
+          "id": "i049",
+          "quantity": 120
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 60
+        },
+        {
+          "id": "i182",
+          "quantity": 50
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i167",
+          "quantity": 8
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r049",
+      "title": "Quesadilla cu fasole și cheddar",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Călește ceapa și ardeiul. Adaugă fasolea scursă. Distribuie umplutura și cheddarul între tortilla, apoi rumenește pe ambele părți.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i099",
+          "quantity": 160
+        },
+        {
+          "id": "i161",
+          "quantity": 200
+        },
+        {
+          "id": "i162",
+          "quantity": 100
+        },
+        {
+          "id": "i006",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 60
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r050",
+      "title": "Guacamole cu tortilla",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Zdrobește avocado cu lime și sare. Adaugă roșii, ceapă și coriandru. Taie tortilla și rumenește la cuptor până devine crocantă.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i049",
+          "quantity": 250
+        },
+        {
+          "id": "i182",
+          "quantity": 60
+        },
+        {
+          "id": "i007",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 40
+        },
+        {
+          "id": "i167",
+          "quantity": 8
+        },
+        {
+          "id": "i158",
+          "quantity": 100
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r051",
+      "title": "Burrito cu vită și orez",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe orezul. Gătește complet carnea cu chimion până atinge 71°C, adaugă fasolea scursă. Umple tortilla cu orez, carne și roșii, apoi rulează.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i099",
+          "quantity": 180
+        },
+        {
+          "id": "i059",
+          "quantity": 250
+        },
+        {
+          "id": "i087",
+          "quantity": 100
+        },
+        {
+          "id": "i160",
+          "quantity": 150
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r052",
+      "title": "Pancakes americane",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Amestecă făina cu praful de copt, laptele și oul. Coace porții mici în unt până se gătesc pe ambele părți. Servește cu sirop de arțar.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i090",
+          "quantity": 160
+        },
+        {
+          "id": "i144",
+          "quantity": 200
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i136",
+          "quantity": 6
+        },
+        {
+          "id": "i085",
+          "quantity": 15
+        },
+        {
+          "id": "i171",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r053",
+      "title": "Cheeseburger de casă",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Formează două chiftele și gătește-le până la 71°C în centru. Adaugă cheddarul, prăjește chiflele și asamblează cu legume și muștar.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i155",
+          "quantity": 160
+        },
+        {
+          "id": "i059",
+          "quantity": 300
+        },
+        {
+          "id": "i162",
+          "quantity": 60
+        },
+        {
+          "id": "i018",
+          "quantity": 40
+        },
+        {
+          "id": "i007",
+          "quantity": 100
+        },
+        {
+          "id": "i140",
+          "quantity": 60
+        },
+        {
+          "id": "i128",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r054",
+      "title": "Mac and cheese",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe pastele. Topește untul, amestecă făina și adaugă treptat laptele. Fierbe sosul până se îngroașă, adaugă cheddarul și pastele.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i088",
+          "quantity": 200
+        },
+        {
+          "id": "i162",
+          "quantity": 160
+        },
+        {
+          "id": "i144",
+          "quantity": 300
+        },
+        {
+          "id": "i085",
+          "quantity": 25
+        },
+        {
+          "id": "i090",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r055",
+      "title": "Brownies cu cacao",
+      "meal": "desert",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Topește untul și amestecă zahărul, ouăle, cacaua și făina. Coace în tavă mică la 175°C până aluatul este închegat și răcește înainte de tăiere.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i090",
+          "quantity": 70
+        },
+        {
+          "id": "i135",
+          "quantity": 35
+        },
+        {
+          "id": "i085",
+          "quantity": 80
+        },
+        {
+          "id": "i126",
+          "quantity": 90
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r056",
+      "title": "Croque monsieur simplificat",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Prepară un sos din unt, făină și lapte. Umple sandvișurile cu șuncă și brânză, acoperă cu sos și rumenește la cuptor.",
+      "review": "draft",
+      "cuisine": "fr",
+      "ingredients": [
+        {
+          "id": "i093",
+          "quantity": 160
+        },
+        {
+          "id": "i068",
+          "quantity": 100
+        },
+        {
+          "id": "i082",
+          "quantity": 80
+        },
+        {
+          "id": "i144",
+          "quantity": 150
+        },
+        {
+          "id": "i085",
+          "quantity": 15
+        },
+        {
+          "id": "i090",
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "id": "r057",
+      "title": "Ratatouille",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Taie legumele cuburi. Călește ceapa și ardeiul, adaugă vinetele și dovleceii, apoi roșiile și cimbrul. Fierbe lent până sunt fragede.",
+      "review": "draft",
+      "cuisine": "fr",
+      "ingredients": [
+        {
+          "id": "i012",
+          "quantity": 250
+        },
+        {
+          "id": "i011",
+          "quantity": 250
+        },
+        {
+          "id": "i007",
+          "quantity": 300
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 20
+        },
+        {
+          "id": "i113",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r058",
+      "title": "Quiche cu praz",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 50,
+      "steps": "Călește prazul în unt. Tapetează tava cu foietaj, adaugă prazul și amestecul de ouă, smântână și brânză. Coace la 190°C până se încheagă complet.",
+      "review": "draft",
+      "cuisine": "fr",
+      "ingredients": [
+        {
+          "id": "i102",
+          "quantity": 200
+        },
+        {
+          "id": "i014",
+          "quantity": 200
+        },
+        {
+          "id": "i152",
+          "quantity": 3
+        },
+        {
+          "id": "i151",
+          "quantity": 150
+        },
+        {
+          "id": "i082",
+          "quantity": 80
+        },
+        {
+          "id": "i085",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r059",
+      "title": "Tostada cu roșii",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 10,
+      "steps": "Prăjește pâinea, freac-o cu usturoi și acoperă cu roșii rase, ulei și sare.",
+      "review": "draft",
+      "cuisine": "es",
+      "ingredients": [
+        {
+          "id": "i093",
+          "quantity": 160
+        },
+        {
+          "id": "i007",
+          "quantity": 250
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i013",
+          "quantity": 5
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r060",
+      "title": "Paella cu pui, variantă simplă",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Rumenește puiul dezosat, adaugă legumele și orezul. Toarnă apa cu paprika și gătește fără a amesteca excesiv până orezul este fraged și puiul atinge 74°C.",
+      "review": "draft",
+      "cuisine": "es",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 180
+        },
+        {
+          "id": "i055",
+          "quantity": 350
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i020",
+          "quantity": 100
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i150",
+          "quantity": 450
+        },
+        {
+          "id": "i169",
+          "quantity": 4
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r061",
+      "title": "Tortilla de patatas",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Gătește felii subțiri de cartofi și ceapă la foc mic. Scurge excesul de ulei, amestecă cu ouăle și coace omleta pe ambele părți până se încheagă.",
+      "review": "draft",
+      "cuisine": "es",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r062",
+      "title": "Pâine prăjită cu unt și brânză",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 10,
+      "steps": "Prăjește pâinea, unge cu unt și servește cu brânză. Mic dejun simplu inspirat de cafenelele portugheze.",
+      "review": "draft",
+      "cuisine": "pt",
+      "ingredients": [
+        {
+          "id": "i093",
+          "quantity": 160
+        },
+        {
+          "id": "i085",
+          "quantity": 20
+        },
+        {
+          "id": "i082",
+          "quantity": 60
+        }
+      ]
+    },
+    {
+      "id": "r063",
+      "title": "Caldo verde adaptat",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe cartofii și ceapa, pasează. Adaugă varza fin tăiată și cârnații gătiți complet, apoi fierbe până se înmoaie varza.",
+      "review": "draft",
+      "cuisine": "pt",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 400
+        },
+        {
+          "id": "i009",
+          "quantity": 200
+        },
+        {
+          "id": "i067",
+          "quantity": 120
+        },
+        {
+          "id": "i002",
+          "quantity": 70
+        },
+        {
+          "id": "i150",
+          "quantity": 800
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r064",
+      "title": "Cod la cuptor cu cartofi",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Coace cartofii și ceapa 20 minute la 200°C. Adaugă codul, usturoiul și măslinele; continuă până peștele ajunge la 63°C și cartofii sunt moi.",
+      "review": "draft",
+      "cuisine": "pt",
+      "ingredients": [
+        {
+          "id": "i071",
+          "quantity": 350
+        },
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 20
+        },
+        {
+          "id": "i141",
+          "quantity": 50
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r065",
+      "title": "Iaurt grecesc cu miere",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Distribuie iaurtul în boluri și adaugă miere și nuci tocate.",
+      "review": "draft",
+      "cuisine": "gr",
+      "ingredients": [
+        {
+          "id": "i078",
+          "quantity": 400
+        },
+        {
+          "id": "i127",
+          "quantity": 25
+        },
+        {
+          "id": "i130",
+          "quantity": 40
+        }
+      ]
+    },
+    {
+      "id": "r066",
+      "title": "Souvlaki de pui cu tzatziki",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Marinează puiul cu lămâie, oregano și ulei la frigider. Gătește la tigaie sau grătar până la 74°C. Amestecă iaurtul cu castravetele ras și usturoiul, servește cu lipie.",
+      "review": "draft",
+      "cuisine": "gr",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 350
+        },
+        {
+          "id": "i100",
+          "quantity": 160
+        },
+        {
+          "id": "i078",
+          "quantity": 150
+        },
+        {
+          "id": "i008",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i037",
+          "quantity": 50
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i114",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r067",
+      "title": "Musaca grecească simplificată",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 65,
+      "steps": "Coace vinetele feliate. Gătește carnea cu ceapă și roșii până la 71°C. Prepară sos alb din unt, făină și lapte. Așază straturi și coace la 190°C până se rumenesc.",
+      "review": "draft",
+      "cuisine": "gr",
+      "ingredients": [
+        {
+          "id": "i012",
+          "quantity": 450
+        },
+        {
+          "id": "i059",
+          "quantity": 300
+        },
+        {
+          "id": "i137",
+          "quantity": 200
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i144",
+          "quantity": 250
+        },
+        {
+          "id": "i090",
+          "quantity": 20
+        },
+        {
+          "id": "i085",
+          "quantity": 20
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r068",
+      "title": "Ouă cu pâine și brânză",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Fierbe ouăle tari, curăță-le și servește cu pâine, brânză și castraveți.",
+      "review": "draft",
+      "cuisine": "de",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 3
+        },
+        {
+          "id": "i093",
+          "quantity": 160
+        },
+        {
+          "id": "i082",
+          "quantity": 80
+        },
+        {
+          "id": "i008",
+          "quantity": 100
+        }
+      ]
+    },
+    {
+      "id": "r069",
+      "title": "Șnițel cu salată de cartofi",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Fierbe cartofii și amestecă cu oțet și sare. Bate cotletele, trece prin făină, ou și pesmet, prăjește până la 63°C în centru și lasă 3 minute la odihnă.",
+      "review": "draft",
+      "cuisine": "de",
+      "ingredients": [
+        {
+          "id": "i061",
+          "quantity": 320
+        },
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i094",
+          "quantity": 70
+        },
+        {
+          "id": "i090",
+          "quantity": 35
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i145",
+          "quantity": 30
+        },
+        {
+          "id": "i147",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r070",
+      "title": "Cârnați cu varză murată",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe cartofii. Călește ceapa și varza scursă. Gătește cârnații complet conform etichetei și servește.",
+      "review": "draft",
+      "cuisine": "de",
+      "ingredients": [
+        {
+          "id": "i067",
+          "quantity": 300
+        },
+        {
+          "id": "i142",
+          "quantity": 400
+        },
+        {
+          "id": "i001",
+          "quantity": 350
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r071",
+      "title": "English breakfast adaptat",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Gătește baconul, roșiile și ouăle complet. Încălzește fasolea și servește cu pâine prăjită.",
+      "review": "draft",
+      "cuisine": "gb",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i069",
+          "quantity": 100
+        },
+        {
+          "id": "i106",
+          "quantity": 200
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i093",
+          "quantity": 120
+        }
+      ]
+    },
+    {
+      "id": "r072",
+      "title": "Fish and chips la cuptor",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Coace cartofii tăiați la 220°C cu ulei. Trece codul prin făină, ou și pesmet, coace separat până atinge 63°C și servește.",
+      "review": "draft",
+      "cuisine": "gb",
+      "ingredients": [
+        {
+          "id": "i071",
+          "quantity": 350
+        },
+        {
+          "id": "i001",
+          "quantity": 500
+        },
+        {
+          "id": "i094",
+          "quantity": 70
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i090",
+          "quantity": 25
+        },
+        {
+          "id": "i145",
+          "quantity": 25
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r073",
+      "title": "Cottage pie",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 55,
+      "steps": "Fierbe cartofii și pasează cu lapte și unt. Gătește carnea până la 71°C cu legumele și pasta de tomate. Acoperă cu piure și rumenește la cuptor.",
+      "review": "draft",
+      "cuisine": "gb",
+      "ingredients": [
+        {
+          "id": "i059",
+          "quantity": 300
+        },
+        {
+          "id": "i001",
+          "quantity": 500
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i020",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i144",
+          "quantity": 100
+        },
+        {
+          "id": "i085",
+          "quantity": 20
+        },
+        {
+          "id": "i138",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r074",
+      "title": "Gulaș de vită",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 100,
+      "steps": "Călește ceapa, ia tigaia de pe foc și adaugă boiaua. Adaugă carnea și apa, fierbe lent până se frăgezește, apoi adaugă cartofii și ardeiul.",
+      "review": "draft",
+      "cuisine": "hu",
+      "ingredients": [
+        {
+          "id": "i065",
+          "quantity": 400
+        },
+        {
+          "id": "i001",
+          "quantity": 300
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i112",
+          "quantity": 10
+        },
+        {
+          "id": "i150",
+          "quantity": 600
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r075",
+      "title": "Papricaș de pui",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Călește ceapa, adaugă boiaua în afara focului și puiul. Fierbe cu apă până puiul ajunge la 74°C. Adaugă smântâna amestecată cu făină și fierbe ușor.",
+      "review": "draft",
+      "cuisine": "hu",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 500
+        },
+        {
+          "id": "i002",
+          "quantity": 120
+        },
+        {
+          "id": "i112",
+          "quantity": 8
+        },
+        {
+          "id": "i079",
+          "quantity": 120
+        },
+        {
+          "id": "i090",
+          "quantity": 12
+        },
+        {
+          "id": "i150",
+          "quantity": 200
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r076",
+      "title": "Pierogi cu cartofi și brânză",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 60,
+      "steps": "Frământă făina cu apă și sare. Fierbe și pasează cartofii, amestecă cu brânza. Întinde aluatul, decupează cercuri, umple, sigilează și fierbe până aluatul este făcut. Servește cu ceapă călită.",
+      "review": "draft",
+      "cuisine": "pl",
+      "ingredients": [
+        {
+          "id": "i090",
+          "quantity": 240
+        },
+        {
+          "id": "i150",
+          "quantity": 130
+        },
+        {
+          "id": "i001",
+          "quantity": 300
+        },
+        {
+          "id": "i081",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i085",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r077",
+      "title": "Supă de sfeclă",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Fierbe legumele tocate până sunt moi. Adaugă oțetul și usturoiul la final, potrivește de sare.",
+      "review": "draft",
+      "cuisine": "pl",
+      "ingredients": [
+        {
+          "id": "i022",
+          "quantity": 400
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i150",
+          "quantity": 800
+        },
+        {
+          "id": "i147",
+          "quantity": 15
+        },
+        {
+          "id": "i013",
+          "quantity": 5
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r078",
+      "title": "Chiftele suedeze cu piure",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Fierbe cartofii și pasează cu lapte și unt. Amestecă tocătura cu pesmet și ou, formează chiftele și gătește până la 71°C. Fierbe smântâna în tigaie pentru sos.",
+      "review": "draft",
+      "cuisine": "se",
+      "ingredients": [
+        {
+          "id": "i060",
+          "quantity": 300
+        },
+        {
+          "id": "i094",
+          "quantity": 40
+        },
+        {
+          "id": "i144",
+          "quantity": 120
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i151",
+          "quantity": 100
+        },
+        {
+          "id": "i085",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r079",
+      "title": "Somon cu cartofi și mărar",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe cartofii. Coace somonul la 190°C până ajunge la 63°C. Servește cu unt, lămâie și mărar.",
+      "review": "draft",
+      "cuisine": "se",
+      "ingredients": [
+        {
+          "id": "i070",
+          "quantity": 350
+        },
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i116",
+          "quantity": 10
+        },
+        {
+          "id": "i037",
+          "quantity": 50
+        },
+        {
+          "id": "i085",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r080",
+      "title": "Menemen",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Călește ardeiul, adaugă roșiile și lasă să scadă. Adaugă ouăle și gătește complet.",
+      "review": "draft",
+      "cuisine": "tr",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i007",
+          "quantity": 300
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r081",
+      "title": "Köfte cu bulgur",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe bulgurul conform ambalajului. Amestecă tocătura cu ceapă, pătrunjel și chimion, formează chiftele și gătește la 71°C în interior.",
+      "review": "draft",
+      "cuisine": "tr",
+      "ingredients": [
+        {
+          "id": "i059",
+          "quantity": 320
+        },
+        {
+          "id": "i096",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i117",
+          "quantity": 10
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r082",
+      "title": "Imam bayildi simplificat",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 50,
+      "steps": "Taie vinetele în jumătăți și coace 15 minute. Umple cu ceapă, usturoi și roșii călite, continuă coacerea până sunt moi.",
+      "review": "draft",
+      "cuisine": "tr",
+      "ingredients": [
+        {
+          "id": "i012",
+          "quantity": 500
+        },
+        {
+          "id": "i007",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 10
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i117",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r083",
+      "title": "Clătite cu sirop de arțar",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Amestecă făina, laptele și ouăle, coace clătitele în unt până sunt complet făcute. Servește cu sirop.",
+      "review": "draft",
+      "cuisine": "ca",
+      "ingredients": [
+        {
+          "id": "i090",
+          "quantity": 150
+        },
+        {
+          "id": "i144",
+          "quantity": 220
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i085",
+          "quantity": 15
+        },
+        {
+          "id": "i171",
+          "quantity": 40
+        }
+      ]
+    },
+    {
+      "id": "r084",
+      "title": "Poutine adaptată",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Coace cartofii felii la 220°C până se rumenesc. Rumenește făina în unt, adaugă apa și fierbe sosul. Pune brânza și sosul fierbinte peste cartofi. Variantă fără cheese curds.",
+      "review": "draft",
+      "cuisine": "ca",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 600
+        },
+        {
+          "id": "i082",
+          "quantity": 120
+        },
+        {
+          "id": "i085",
+          "quantity": 25
+        },
+        {
+          "id": "i090",
+          "quantity": 20
+        },
+        {
+          "id": "i150",
+          "quantity": 250
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r085",
+      "title": "Feijoada rapidă",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Gătește carnea cuburi și cârnații complet cu ceapă și usturoi. Adaugă fasolea scursă și apa, fierbe 20 minute. Servește cu orez fiert.",
+      "review": "draft",
+      "cuisine": "br",
+      "ingredients": [
+        {
+          "id": "i160",
+          "quantity": 400
+        },
+        {
+          "id": "i067",
+          "quantity": 180
+        },
+        {
+          "id": "i063",
+          "quantity": 200
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i013",
+          "quantity": 10
+        },
+        {
+          "id": "i087",
+          "quantity": 140
+        },
+        {
+          "id": "i150",
+          "quantity": 200
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r086",
+      "title": "Moqueca de pește adaptată",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Călește ceapa și ardeiul, adaugă roșiile și laptele de cocos. Pune peștele și fierbe ușor până ajunge la 63°C. Adaugă lime și coriandru.",
+      "review": "draft",
+      "cuisine": "br",
+      "ingredients": [
+        {
+          "id": "i071",
+          "quantity": 350
+        },
+        {
+          "id": "i176",
+          "quantity": 250
+        },
+        {
+          "id": "i007",
+          "quantity": 200
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i182",
+          "quantity": 50
+        },
+        {
+          "id": "i167",
+          "quantity": 10
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r087",
+      "title": "Empanadas cu vită",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 50,
+      "steps": "Gătește carnea și ceapa până la 71°C, răcește. Taie aluatul în cercuri, umple, sigilează, unge cu ou și coace la 200°C până se rumenește.",
+      "review": "draft",
+      "cuisine": "ar",
+      "ingredients": [
+        {
+          "id": "i102",
+          "quantity": 250
+        },
+        {
+          "id": "i059",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i169",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r088",
+      "title": "Friptură cu chimichurri",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Amestecă verdeața cu usturoiul, oțetul și uleiul. Gătește friptura la 63°C și odihnește 3 minute; servește cu sos.",
+      "review": "draft",
+      "cuisine": "ar",
+      "ingredients": [
+        {
+          "id": "i065",
+          "quantity": 350
+        },
+        {
+          "id": "i117",
+          "quantity": 30
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 25
+        },
+        {
+          "id": "i147",
+          "quantity": 15
+        },
+        {
+          "id": "i114",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r089",
+      "title": "Lomo saltado adaptat",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Coace cartofii și fierbe orezul. Rumenește fâșiile de vită, adaugă ceapa, roșiile, soia și oțetul, gătește complet și servește.",
+      "review": "draft",
+      "cuisine": "pe",
+      "ingredients": [
+        {
+          "id": "i065",
+          "quantity": 300
+        },
+        {
+          "id": "i001",
+          "quantity": 350
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i148",
+          "quantity": 20
+        },
+        {
+          "id": "i147",
+          "quantity": 10
+        },
+        {
+          "id": "i087",
+          "quantity": 120
+        },
+        {
+          "id": "i145",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "r090",
+      "title": "Pui cu sos verde de coriandru",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Coace puiul la 200°C până atinge 74°C. Fierbe orezul, mixează iaurtul cu lime, coriandru și usturoi. Servește împreună.",
+      "review": "draft",
+      "cuisine": "pe",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 500
+        },
+        {
+          "id": "i167",
+          "quantity": 25
+        },
+        {
+          "id": "i182",
+          "quantity": 50
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i077",
+          "quantity": 100
+        },
+        {
+          "id": "i087",
+          "quantity": 140
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r091",
+      "title": "Orez cu somon și miso",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe orezul. Coace somonul până la 63°C. Dizolvă miso în apă fierbinte și adaugă ceapa verde; servește separat.",
+      "review": "draft",
+      "cuisine": "jp",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 150
+        },
+        {
+          "id": "i070",
+          "quantity": 250
+        },
+        {
+          "id": "i181",
+          "quantity": 20
+        },
+        {
+          "id": "i150",
+          "quantity": 400
+        },
+        {
+          "id": "i028",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "r092",
+      "title": "Pui teriyaki",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe orezul. Rumenește puiul, adaugă sosul de soia, mierea, ghimbirul și usturoiul. Fierbe până sosul se îngroașă și puiul atinge 74°C.",
+      "review": "draft",
+      "cuisine": "jp",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 350
+        },
+        {
+          "id": "i087",
+          "quantity": 160
+        },
+        {
+          "id": "i148",
+          "quantity": 30
+        },
+        {
+          "id": "i127",
+          "quantity": 20
+        },
+        {
+          "id": "i125",
+          "quantity": 8
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r093",
+      "title": "Tăiței cu legume și tofu",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Fierbe tăițeii. Rumenește tofu și legumele, adaugă tăițeii și sosul de soia, amestecă la foc mare.",
+      "review": "draft",
+      "cuisine": "jp",
+      "ingredients": [
+        {
+          "id": "i101",
+          "quantity": 180
+        },
+        {
+          "id": "i109",
+          "quantity": 200
+        },
+        {
+          "id": "i009",
+          "quantity": 150
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i148",
+          "quantity": 25
+        },
+        {
+          "id": "i178",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r094",
+      "title": "Congee cu pui",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 55,
+      "steps": "Fierbe orezul cu ghimbir în apă până devine terci. Adaugă puiul cuburi și gătește la 74°C. Servește cu ceapă verde.",
+      "review": "draft",
+      "cuisine": "cn",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 100
+        },
+        {
+          "id": "i054",
+          "quantity": 200
+        },
+        {
+          "id": "i150",
+          "quantity": 1000
+        },
+        {
+          "id": "i125",
+          "quantity": 10
+        },
+        {
+          "id": "i028",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r095",
+      "title": "Orez prăjit cu ou",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Fierbe orezul și scurge-l bine. Gătește ouăle complet în tigaie, adaugă legumele, orezul și sosul de soia. Servește imediat.",
+      "review": "draft",
+      "cuisine": "cn",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 160
+        },
+        {
+          "id": "i152",
+          "quantity": 3
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i020",
+          "quantity": 100
+        },
+        {
+          "id": "i148",
+          "quantity": 20
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r096",
+      "title": "Pui cu arahide",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Fierbe orezul. Gătește puiul cuburi cu ardeiul până la 74°C, adaugă arahide, soia, oțet și ceapă verde.",
+      "review": "draft",
+      "cuisine": "cn",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 350
+        },
+        {
+          "id": "i132",
+          "quantity": 50
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i028",
+          "quantity": 30
+        },
+        {
+          "id": "i148",
+          "quantity": 25
+        },
+        {
+          "id": "i147",
+          "quantity": 10
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i087",
+          "quantity": 140
+        }
+      ]
+    },
+    {
+      "id": "r097",
+      "title": "Bibimbap adaptat",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe orezul. Gătește separat legumele, carnea la 71°C și ouăle complet. Așază peste orez și adaugă gochujang.",
+      "review": "draft",
+      "cuisine": "kr",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 160
+        },
+        {
+          "id": "i059",
+          "quantity": 250
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i017",
+          "quantity": 100
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i173",
+          "quantity": 20
+        },
+        {
+          "id": "i178",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r098",
+      "title": "Orez cu kimchi și ou",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Fierbe orezul. Călește kimchi și ceapa, adaugă orezul, gătește bine. Servește cu ouă gătite complet.",
+      "review": "draft",
+      "cuisine": "kr",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 160
+        },
+        {
+          "id": "i180",
+          "quantity": 200
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i028",
+          "quantity": 30
+        },
+        {
+          "id": "i178",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r099",
+      "title": "Clătite din făină de năut",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Amestecă făina, apa, condimentele și legumele tocate. Coace clătite subțiri pe ambele părți până sunt complet gătite.",
+      "review": "draft",
+      "cuisine": "in",
+      "ingredients": [
+        {
+          "id": "i157",
+          "quantity": 160
+        },
+        {
+          "id": "i150",
+          "quantity": 220
+        },
+        {
+          "id": "i002",
+          "quantity": 60
+        },
+        {
+          "id": "i007",
+          "quantity": 100
+        },
+        {
+          "id": "i123",
+          "quantity": 2
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r100",
+      "title": "Chana masala",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe orezul. Călește ceapa, usturoiul, ghimbirul și condimentele, adaugă roșiile și năutul scurs. Fierbe 20 minute.",
+      "review": "draft",
+      "cuisine": "in",
+      "ingredients": [
+        {
+          "id": "i104",
+          "quantity": 400
+        },
+        {
+          "id": "i137",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i170",
+          "quantity": 6
+        },
+        {
+          "id": "i125",
+          "quantity": 10
+        },
+        {
+          "id": "i154",
+          "quantity": 140
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r101",
+      "title": "Butter chicken adaptat",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Fierbe orezul. Gătește puiul în unt cu condimente, adaugă roșiile și smântâna, fierbe până puiul atinge 74°C.",
+      "review": "draft",
+      "cuisine": "in",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 350
+        },
+        {
+          "id": "i137",
+          "quantity": 300
+        },
+        {
+          "id": "i151",
+          "quantity": 150
+        },
+        {
+          "id": "i085",
+          "quantity": 25
+        },
+        {
+          "id": "i170",
+          "quantity": 6
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i125",
+          "quantity": 8
+        },
+        {
+          "id": "i154",
+          "quantity": 140
+        }
+      ]
+    },
+    {
+      "id": "r102",
+      "title": "Curry roșu cu pui",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Fierbe orezul. Încălzește pasta de curry, adaugă laptele de cocos și puiul, apoi legumele. Fierbe până puiul atinge 74°C.",
+      "review": "draft",
+      "cuisine": "th",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 350
+        },
+        {
+          "id": "i176",
+          "quantity": 300
+        },
+        {
+          "id": "i172",
+          "quantity": 25
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i011",
+          "quantity": 150
+        },
+        {
+          "id": "i087",
+          "quantity": 140
+        }
+      ]
+    },
+    {
+      "id": "r103",
+      "title": "Pad Thai adaptat",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Hidratează tăițeii conform ambalajului. Gătește creveții până devin opaci și fermi, apoi ouăle complet. Adaugă tăițeii, sosul, zahărul și lime; servește cu arahide.",
+      "review": "draft",
+      "cuisine": "th",
+      "ingredients": [
+        {
+          "id": "i156",
+          "quantity": 180
+        },
+        {
+          "id": "i076",
+          "quantity": 250
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i132",
+          "quantity": 35
+        },
+        {
+          "id": "i182",
+          "quantity": 60
+        },
+        {
+          "id": "i177",
+          "quantity": 15
+        },
+        {
+          "id": "i126",
+          "quantity": 15
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r104",
+      "title": "Supă de tăiței cu pui inspirată de pho",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 55,
+      "steps": "Fierbe ceapa, ghimbirul și puiul până la 74°C. Scoate puiul și taie-l. Pregătește tăițeii conform etichetei, adaugă supa și puiul, lime și coriandru.",
+      "review": "draft",
+      "cuisine": "vn",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 350
+        },
+        {
+          "id": "i156",
+          "quantity": 160
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i125",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 1000
+        },
+        {
+          "id": "i177",
+          "quantity": 15
+        },
+        {
+          "id": "i182",
+          "quantity": 50
+        },
+        {
+          "id": "i167",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r105",
+      "title": "Salată de tăiței cu tofu",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Pregătește tăițeii conform ambalajului și gătește tofu. Amestecă cu legume tăiate, lime, soia și arahide.",
+      "review": "draft",
+      "cuisine": "vn",
+      "ingredients": [
+        {
+          "id": "i156",
+          "quantity": 160
+        },
+        {
+          "id": "i109",
+          "quantity": 220
+        },
+        {
+          "id": "i008",
+          "quantity": 150
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i182",
+          "quantity": 50
+        },
+        {
+          "id": "i148",
+          "quantity": 20
+        },
+        {
+          "id": "i132",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r106",
+      "title": "Fatteh cu năut",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Rumenește lipia în cuptor. Încălzește năutul scurs. Amestecă iaurtul cu tahini, usturoi și lămâie, apoi așază în straturi.",
+      "review": "draft",
+      "cuisine": "lb",
+      "ingredients": [
+        {
+          "id": "i104",
+          "quantity": 300
+        },
+        {
+          "id": "i078",
+          "quantity": 250
+        },
+        {
+          "id": "i100",
+          "quantity": 120
+        },
+        {
+          "id": "i174",
+          "quantity": 25
+        },
+        {
+          "id": "i013",
+          "quantity": 5
+        },
+        {
+          "id": "i037",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "id": "r107",
+      "title": "Tabbouleh cu bulgur",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 25,
+      "steps": "Pregătește bulgurul conform ambalajului și răcește. Toacă legumele și pătrunjelul, amestecă cu bulgur, lămâie și ulei.",
+      "review": "draft",
+      "cuisine": "lb",
+      "ingredients": [
+        {
+          "id": "i096",
+          "quantity": 100
+        },
+        {
+          "id": "i117",
+          "quantity": 100
+        },
+        {
+          "id": "i007",
+          "quantity": 250
+        },
+        {
+          "id": "i028",
+          "quantity": 50
+        },
+        {
+          "id": "i037",
+          "quantity": 80
+        },
+        {
+          "id": "i146",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r108",
+      "title": "Mujadara",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 40,
+      "steps": "Fierbe lintea până aproape moale, adaugă orezul și apa necesară. Caramelizează ceapa în ulei și servește deasupra.",
+      "review": "draft",
+      "cuisine": "lb",
+      "ingredients": [
+        {
+          "id": "i103",
+          "quantity": 150
+        },
+        {
+          "id": "i087",
+          "quantity": 120
+        },
+        {
+          "id": "i002",
+          "quantity": 220
+        },
+        {
+          "id": "i146",
+          "quantity": 25
+        },
+        {
+          "id": "i150",
+          "quantity": 500
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r109",
+      "title": "Couscous cu legume și năut",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Călește legumele cu condimente, adaugă apă și năut, fierbe până sunt moi. Pregătește couscous conform ambalajului și servește.",
+      "review": "draft",
+      "cuisine": "ma",
+      "ingredients": [
+        {
+          "id": "i095",
+          "quantity": 160
+        },
+        {
+          "id": "i104",
+          "quantity": 250
+        },
+        {
+          "id": "i003",
+          "quantity": 150
+        },
+        {
+          "id": "i011",
+          "quantity": 200
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i123",
+          "quantity": 2
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 400
+        }
+      ]
+    },
+    {
+      "id": "r110",
+      "title": "Tajine de pui adaptat",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 55,
+      "steps": "Rumenește puiul, adaugă ceapa, morcovii, condimentele și apa. Acoperă și fierbe lent până puiul ajunge la 74°C. Adaugă măsline și lămâie.",
+      "review": "draft",
+      "cuisine": "ma",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 500
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i003",
+          "quantity": 150
+        },
+        {
+          "id": "i141",
+          "quantity": 70
+        },
+        {
+          "id": "i037",
+          "quantity": 80
+        },
+        {
+          "id": "i125",
+          "quantity": 8
+        },
+        {
+          "id": "i123",
+          "quantity": 3
+        },
+        {
+          "id": "i146",
+          "quantity": 20
+        },
+        {
+          "id": "i150",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "id": "r111",
+      "title": "Ful medames adaptat",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 20,
+      "steps": "Încălzește fasolea scursă și zdrobește parțial cu chimion. Adaugă roșii, lămâie și ulei, servește cu lipie. Variantă cu fasole comună, nu bob.",
+      "review": "draft",
+      "cuisine": "eg",
+      "ingredients": [
+        {
+          "id": "i106",
+          "quantity": 400
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i146",
+          "quantity": 20
+        },
+        {
+          "id": "i100",
+          "quantity": 120
+        }
+      ]
+    },
+    {
+      "id": "r112",
+      "title": "Koshari",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Fierbe separat orezul, lintea și pastele. Încălzește năutul. Prepară sos din roșii, usturoi și oțet. Rumenește ceapa și servește în straturi.",
+      "review": "draft",
+      "cuisine": "eg",
+      "ingredients": [
+        {
+          "id": "i087",
+          "quantity": 100
+        },
+        {
+          "id": "i103",
+          "quantity": 100
+        },
+        {
+          "id": "i088",
+          "quantity": 100
+        },
+        {
+          "id": "i104",
+          "quantity": 150
+        },
+        {
+          "id": "i137",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i145",
+          "quantity": 25
+        },
+        {
+          "id": "i147",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r113",
+      "title": "Avocado toast",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 10,
+      "steps": "Prăjește pâinea și zdrobește avocado cu lămâie. Gătește ouăle complet și așază peste pâine.",
+      "review": "draft",
+      "cuisine": "au",
+      "ingredients": [
+        {
+          "id": "i093",
+          "quantity": 160
+        },
+        {
+          "id": "i049",
+          "quantity": 220
+        },
+        {
+          "id": "i037",
+          "quantity": 50
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r114",
+      "title": "Meat pie adaptată",
+      "meal": "pranz",
+      "servings": 2,
+      "minutes": 50,
+      "steps": "Gătește carnea cu ceapă până la 71°C, adaugă făină, apă și sos. Răcește umplutura, pune în forme căptușite cu aluat, acoperă, unge cu ou și coace la 200°C până se rumenește.",
+      "review": "draft",
+      "cuisine": "au",
+      "ingredients": [
+        {
+          "id": "i102",
+          "quantity": 250
+        },
+        {
+          "id": "i059",
+          "quantity": 300
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i090",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 150
+        },
+        {
+          "id": "i175",
+          "quantity": 10
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}
