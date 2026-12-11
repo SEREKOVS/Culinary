@@ -2164,6 +2164,97 @@
       "category": "cereale",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i310",
+      "name": "condiment lămâie și piper fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i311",
+      "name": "piper cayenne",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i312",
+      "name": "varză de Bruxelles",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i313",
+      "name": "cotlet de porc cu os",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i314",
+      "name": "zahăr brun",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i315",
+      "name": "muștar pudră",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "muștar"
+    },
+    {
+      "id": "i316",
+      "name": "ovăz tăiat (steel-cut)",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten posibil"
+    },
+    {
+      "id": "i317",
+      "name": "fasole pasată conservată, fără grăsimi adăugate",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i318",
+      "name": "fusilli fierte fără sare",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i319",
+      "name": "amestec de ierburi italiene fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i320",
+      "name": "dressing italian cu grăsimi reduse",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "muștar posibil"
+    },
+    {
+      "id": "i321",
+      "name": "măsline verzi umplute cu ardei",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i322",
+      "name": "carne de vită pentru friptură, dezosată",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -10539,6 +10630,422 @@
         {
           "id": "i162",
           "quantity": 56
+        }
+      ]
+    },
+    {
+      "id": "r195",
+      "title": "Aripioare cu lămâie și piper la air fryer",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i056",
+          "quantity": 454
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        },
+        {
+          "id": "i197",
+          "quantity": 6
+        },
+        {
+          "id": "i310",
+          "quantity": 12
+        },
+        {
+          "id": "i169",
+          "quantity": 0.5
+        }
+      ]
+    },
+    {
+      "id": "r196",
+      "title": "Cartofi dulci cu scorțișoară la air fryer",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 40,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i025",
+          "quantity": 500
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i120",
+          "quantity": 2.6
+        },
+        {
+          "id": "i226",
+          "quantity": 1.1
+        },
+        {
+          "id": "i311",
+          "quantity": 0.5
+        }
+      ]
+    },
+    {
+      "id": "r197",
+      "title": "Varză de Bruxelles cu parmezan la air fryer",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 25,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i312",
+          "quantity": 454
+        },
+        {
+          "id": "i111",
+          "quantity": 2
+        },
+        {
+          "id": "i197",
+          "quantity": 3
+        },
+        {
+          "id": "i084",
+          "quantity": 45
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r198",
+      "title": "Cotlet de porc condimentat la air fryer",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 30,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i313",
+          "quantity": 500
+        },
+        {
+          "id": "i314",
+          "quantity": 20
+        },
+        {
+          "id": "i112",
+          "quantity": 7
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        },
+        {
+          "id": "i111",
+          "quantity": 2
+        },
+        {
+          "id": "i315",
+          "quantity": 2
+        },
+        {
+          "id": "i219",
+          "quantity": 1
+        },
+        {
+          "id": "i197",
+          "quantity": 0.8
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r199",
+      "title": "Cod în crustă de mălai la air fryer",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i071",
+          "quantity": 454
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i091",
+          "quantity": 80
+        },
+        {
+          "id": "i112",
+          "quantity": 4
+        },
+        {
+          "id": "i197",
+          "quantity": 2
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i190",
+          "quantity": 3
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        },
+        {
+          "id": "i117",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r200",
+      "title": "Frigărui de vită cu ardei și iaurt la grătar",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 55,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i322",
+          "quantity": 454
+        },
+        {
+          "id": "i078",
+          "quantity": 80
+        },
+        {
+          "id": "i193",
+          "quantity": 30
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 120
+        },
+        {
+          "id": "i007",
+          "quantity": 120
+        }
+      ]
+    },
+    {
+      "id": "r201",
+      "title": "Ovăz sărat cu roșii și cheddar",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i240",
+          "quantity": 120
+        },
+        {
+          "id": "i191",
+          "quantity": 360
+        },
+        {
+          "id": "i316",
+          "quantity": 80
+        },
+        {
+          "id": "i259",
+          "quantity": 38
+        },
+        {
+          "id": "i028",
+          "quantity": 25
+        },
+        {
+          "id": "i007",
+          "quantity": 90
+        }
+      ]
+    },
+    {
+      "id": "r202",
+      "title": "Burrito de mic dejun cu ouă, fasole și cheddar",
+      "meal": "mic_dejun",
+      "servings": 4,
+      "minutes": 25,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i240",
+          "quantity": 60
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        },
+        {
+          "id": "i111",
+          "quantity": 0.5
+        },
+        {
+          "id": "i206",
+          "quantity": 1
+        },
+        {
+          "id": "i145",
+          "quantity": 5
+        },
+        {
+          "id": "i099",
+          "quantity": 280
+        },
+        {
+          "id": "i317",
+          "quantity": 240
+        },
+        {
+          "id": "i162",
+          "quantity": 57
+        },
+        {
+          "id": "i007",
+          "quantity": 120
+        }
+      ]
+    },
+    {
+      "id": "r203",
+      "title": "Salată de fusilli cu broccoli, roșii și măsline",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 15,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i318",
+          "quantity": 560
+        },
+        {
+          "id": "i007",
+          "quantity": 360
+        },
+        {
+          "id": "i015",
+          "quantity": 90
+        },
+        {
+          "id": "i202",
+          "quantity": 35
+        },
+        {
+          "id": "i319",
+          "quantity": 3
+        },
+        {
+          "id": "i084",
+          "quantity": 10
+        },
+        {
+          "id": "i320",
+          "quantity": 240
+        }
+      ]
+    },
+    {
+      "id": "r204",
+      "title": "Salată de linte și orez brun cu măsline verzi",
+      "meal": "pranz",
+      "servings": 3,
+      "minutes": 35,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i103",
+          "quantity": 96
+        },
+        {
+          "id": "i150",
+          "quantity": 360
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i244",
+          "quantity": 195
+        },
+        {
+          "id": "i320",
+          "quantity": 120
+        },
+        {
+          "id": "i007",
+          "quantity": 90
+        },
+        {
+          "id": "i266",
+          "quantity": 40
+        },
+        {
+          "id": "i002",
+          "quantity": 30
+        },
+        {
+          "id": "i031",
+          "quantity": 15
+        },
+        {
+          "id": "i321",
+          "quantity": 24
+        },
+        {
+          "id": "i117",
+          "quantity": 2
         }
       ]
     }
