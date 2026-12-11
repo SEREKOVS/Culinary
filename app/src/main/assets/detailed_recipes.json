@@ -817,7 +817,7 @@
     "r115": {
       "steps": [
         "Spală {i042} și scurge-le.",
-        "Împarte {i077} în două boluri.",
+        "Împarte {i077} în boluri, în funcție de numărul de porții.",
         "Presară {i092} și afinele; amestecă și servește."
       ]
     },
@@ -866,7 +866,7 @@
     "r122": {
       "steps": [
         "Spală {i041}, îndepărtează codițele și taie bucăți.",
-        "Toarnă {i086} în două boluri sau pahare.",
+        "Toarnă {i086} în pahare, în funcție de numărul de porții.",
         "Adaugă căpșunile și servește rece."
       ]
     },
