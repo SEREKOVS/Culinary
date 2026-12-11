@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.23.1-dev
+## v0.23.2-dev
 - 267 rețete în revizuire, 384 ingrediente, 29 bucătării, 2118 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile, 3 sau 4 mese pe zi la alegere, listă agregată și bifabilă.
@@ -111,3 +111,6 @@ Remediere raportată pe telefon: ecran negru la deschidere și «Culinary nu ră
 
 ## Regulă de livrare APK
 După compilare reușită, extrage `app-debug.apk` din artifactul `Culinary-debug` și livrează utilizatorului direct fișierul `.apk`, fără ZIP. Verifică rezultatul compilării și existența fișierului înainte de a oferi linkul.
+
+## v0.23.2 — ecran de pregătire a meniului
+Ecran dedicat crem-verde cu logo, pictogramă, sumar zile/persoane/mese, trei etape raportate de generator și bară animată. Durată vizuală minimă 5 secunde doar pentru generarea meniului solicitată de utilizator; dacă procesarea durează mai mult, rămâne vizibil până la final. Pornirea normală nu este întârziată artificial. Calculele rămân pe executorul separat, fără sleep pe UI; erorile au buton de reîncercare, iar animațiile și callbackurile sunt curățate la distrugerea activității. 267 rețete și 384 ingrediente, fără schimbări de catalog. Compilarea și aspectul pe dispozitiv necesită confirmare.
