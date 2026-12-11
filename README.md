@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.14.0-dev
+## v0.15.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -78,3 +78,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.14 — pește, fructe de mare și preparate mediteraneene
 176 rețete, 287 ingrediente, 1242 asocieri, 50 rețete cu proveniență documentată. 13 adaptări din pagini Nutrition.gov și MedlinePlus consultate direct, inclusiv variante de macrou, ton, cod, somon și creveți, Caprese, orzo și salate. 21 ingrediente noi; variantele de pește conservat nu sunt tratate ca fără sare adăugată. Filtru separat de fructe de mare; extinderea excluderilor la variante de ingrediente. 34 fotografii configurate (4 noi cu licențe și autori verificați în Commons); nu sunt imagini ale preparatelor gătite de Culinary. 12 mapări nutriționale candidate USDA. Cantitățile convertite și porțiile adaptate nu sunt verificate prin gătire; sursele publice nu certifică adaptările sau aprobarea comercială a tuturor materialelor. Numărul de fotografii efectiv descărcate și importul USDA depind de compilare. Nu se modifică abonamentul.
+
+## v0.15 — preparate românești de familie
+186 rețete, 299 ingrediente, 1370 asocieri, 60 rețete cu proveniență documentată (21 românești în total). Zece preparate românești noi cu referințe culinare JamilaCuisine; instrucțiuni redactate independent, pe baza ingredientelor și tehnicii culinare, fără preluarea fotografiilor, videoclipurilor sau textelor autorului. Nu se pretinde permisiune comercială pentru materialele originale ori testare a adaptărilor. Gramajele legumelor și condimentelor nespecificate sunt aproximative. 37 fotografii configurate, inclusiv 3 noi din Commons cu licențe și credite separate. Filtrul surselor a fost redenumit pentru a distinge referințele private de cele instituționale. Excluderile de ingrediente acoperă și variantele asociate. Patru mapări USDA candidate noi. Compilarea și descărcarea fotografiilor depind de CI; fără modificări la abonament.
