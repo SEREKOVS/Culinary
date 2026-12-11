@@ -2010,6 +2010,90 @@
       "category": "lichide",
       "unit": "ml",
       "allergens": "lapte;ouă posibile;muștar posibil"
+    },
+    {
+      "id": "i288",
+      "name": "gălbenuș de ou",
+      "category": "oua",
+      "unit": "buc",
+      "allergens": "ouă"
+    },
+    {
+      "id": "i289",
+      "name": "ardei kapia roșu",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i290",
+      "name": "rădăcină de pătrunjel",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i291",
+      "name": "fidea uscată de grâu",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten;ouă posibile"
+    },
+    {
+      "id": "i292",
+      "name": "carne tocată de pui",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i293",
+      "name": "suc de roșii",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i294",
+      "name": "ciocănele de pui cu os",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i295",
+      "name": "smântână fermentată 20%",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i296",
+      "name": "piper negru boabe",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i297",
+      "name": "ardei gras galben",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i298",
+      "name": "mix condimente pentru sarmale fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i299",
+      "name": "foi de varză murată",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -9249,6 +9333,638 @@
         {
           "id": "i145",
           "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r177",
+      "title": "Ciorbă rădăuțeană de pui",
+      "meal": "pranz",
+      "servings": 8,
+      "minutes": 80,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 700
+        },
+        {
+          "id": "i295",
+          "quantity": 300
+        },
+        {
+          "id": "i288",
+          "quantity": 4
+        },
+        {
+          "id": "i147",
+          "quantity": 40
+        },
+        {
+          "id": "i005",
+          "quantity": 140
+        },
+        {
+          "id": "i002",
+          "quantity": 200
+        },
+        {
+          "id": "i006",
+          "quantity": 120
+        },
+        {
+          "id": "i003",
+          "quantity": 120
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i004",
+          "quantity": 200
+        },
+        {
+          "id": "i013",
+          "quantity": 20
+        },
+        {
+          "id": "i119",
+          "quantity": 0.4
+        },
+        {
+          "id": "i110",
+          "quantity": 5
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i150",
+          "quantity": 2400
+        }
+      ]
+    },
+    {
+      "id": "r178",
+      "title": "Ciorbă de pui a la grec",
+      "meal": "pranz",
+      "servings": 10,
+      "minutes": 80,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 1000
+        },
+        {
+          "id": "i295",
+          "quantity": 300
+        },
+        {
+          "id": "i087",
+          "quantity": 80
+        },
+        {
+          "id": "i288",
+          "quantity": 4
+        },
+        {
+          "id": "i002",
+          "quantity": 200
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i006",
+          "quantity": 120
+        },
+        {
+          "id": "i004",
+          "quantity": 100
+        },
+        {
+          "id": "i005",
+          "quantity": 100
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i116",
+          "quantity": 20
+        },
+        {
+          "id": "i188",
+          "quantity": 60
+        },
+        {
+          "id": "i110",
+          "quantity": 6
+        },
+        {
+          "id": "i150",
+          "quantity": 3000
+        }
+      ]
+    },
+    {
+      "id": "r179",
+      "title": "Ciorbă oltenească de pui cu dovlecel și fidea",
+      "meal": "pranz",
+      "servings": 10,
+      "minutes": 90,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 1000
+        },
+        {
+          "id": "i007",
+          "quantity": 360
+        },
+        {
+          "id": "i001",
+          "quantity": 300
+        },
+        {
+          "id": "i291",
+          "quantity": 40
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i118",
+          "quantity": 15
+        },
+        {
+          "id": "i011",
+          "quantity": 220
+        },
+        {
+          "id": "i002",
+          "quantity": 200
+        },
+        {
+          "id": "i005",
+          "quantity": 100
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i004",
+          "quantity": 100
+        },
+        {
+          "id": "i006",
+          "quantity": 120
+        },
+        {
+          "id": "i290",
+          "quantity": 80
+        },
+        {
+          "id": "i110",
+          "quantity": 6
+        },
+        {
+          "id": "i150",
+          "quantity": 3000
+        }
+      ]
+    },
+    {
+      "id": "r180",
+      "title": "Ciorbă cu perișoare de pui și borș",
+      "meal": "pranz",
+      "servings": 10,
+      "minutes": 65,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i292",
+          "quantity": 500
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i002",
+          "quantity": 250
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i110",
+          "quantity": 6
+        },
+        {
+          "id": "i145",
+          "quantity": 60
+        },
+        {
+          "id": "i289",
+          "quantity": 200
+        },
+        {
+          "id": "i149",
+          "quantity": 500
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i005",
+          "quantity": 100
+        },
+        {
+          "id": "i137",
+          "quantity": 400
+        },
+        {
+          "id": "i004",
+          "quantity": 100
+        },
+        {
+          "id": "i118",
+          "quantity": 15
+        },
+        {
+          "id": "i150",
+          "quantity": 2400
+        }
+      ]
+    },
+    {
+      "id": "r181",
+      "title": "Ostropel de pui cu usturoi",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 60,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 700
+        },
+        {
+          "id": "i145",
+          "quantity": 50
+        },
+        {
+          "id": "i013",
+          "quantity": 32
+        },
+        {
+          "id": "i293",
+          "quantity": 1000
+        },
+        {
+          "id": "i113",
+          "quantity": 3
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r182",
+      "title": "Tocăniță de ceapă cu ciocănele de pui",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 75,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i294",
+          "quantity": 1000
+        },
+        {
+          "id": "i186",
+          "quantity": 500
+        },
+        {
+          "id": "i002",
+          "quantity": 500
+        },
+        {
+          "id": "i013",
+          "quantity": 22
+        },
+        {
+          "id": "i145",
+          "quantity": 60
+        },
+        {
+          "id": "i139",
+          "quantity": 800
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i112",
+          "quantity": 2.5
+        },
+        {
+          "id": "i113",
+          "quantity": 1
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r183",
+      "title": "Ciulama de pui cu ciuperci champignon",
+      "meal": "pranz",
+      "servings": 6,
+      "minutes": 110,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i055",
+          "quantity": 1000
+        },
+        {
+          "id": "i019",
+          "quantity": 500
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i004",
+          "quantity": 100
+        },
+        {
+          "id": "i090",
+          "quantity": 50
+        },
+        {
+          "id": "i144",
+          "quantity": 100
+        },
+        {
+          "id": "i295",
+          "quantity": 30
+        },
+        {
+          "id": "i085",
+          "quantity": 50
+        },
+        {
+          "id": "i119",
+          "quantity": 0.4
+        },
+        {
+          "id": "i296",
+          "quantity": 1
+        },
+        {
+          "id": "i145",
+          "quantity": 45
+        },
+        {
+          "id": "i110",
+          "quantity": 4
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i150",
+          "quantity": 1800
+        }
+      ]
+    },
+    {
+      "id": "r184",
+      "title": "Ardei galbeni umpluți cu vită și orez",
+      "meal": "pranz",
+      "servings": 6,
+      "minutes": 140,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i137",
+          "quantity": 700
+        },
+        {
+          "id": "i087",
+          "quantity": 150
+        },
+        {
+          "id": "i297",
+          "quantity": 1440
+        },
+        {
+          "id": "i145",
+          "quantity": 60
+        },
+        {
+          "id": "i002",
+          "quantity": 300
+        },
+        {
+          "id": "i138",
+          "quantity": 30
+        },
+        {
+          "id": "i119",
+          "quantity": 0.4
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i116",
+          "quantity": 20
+        },
+        {
+          "id": "i059",
+          "quantity": 1000
+        },
+        {
+          "id": "i113",
+          "quantity": 1
+        },
+        {
+          "id": "i112",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 5
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i150",
+          "quantity": 500
+        }
+      ]
+    },
+    {
+      "id": "r185",
+      "title": "Salată de vinete coapte cu ardei kapia",
+      "meal": "gustare",
+      "servings": 8,
+      "minutes": 70,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i012",
+          "quantity": 1800
+        },
+        {
+          "id": "i289",
+          "quantity": 480
+        },
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i145",
+          "quantity": 70
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r186",
+      "title": "Sarmale de post cu ciuperci și orez",
+      "meal": "cina",
+      "servings": 7,
+      "minutes": 165,
+      "steps": "Instrucțiuni Culinary, redactate independent pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i299",
+          "quantity": 1400
+        },
+        {
+          "id": "i019",
+          "quantity": 1000
+        },
+        {
+          "id": "i293",
+          "quantity": 500
+        },
+        {
+          "id": "i002",
+          "quantity": 200
+        },
+        {
+          "id": "i138",
+          "quantity": 100
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i298",
+          "quantity": 8
+        },
+        {
+          "id": "i087",
+          "quantity": 200
+        },
+        {
+          "id": "i113",
+          "quantity": 1
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i145",
+          "quantity": 50
+        },
+        {
+          "id": "i119",
+          "quantity": 0.6
+        },
+        {
+          "id": "i296",
+          "quantity": 1
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        },
+        {
+          "id": "i150",
+          "quantity": 700
         }
       ]
     }
