@@ -755,6 +755,94 @@
       "publisher": "Food Hero / MedlinePlus",
       "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 6 porții mici; Culinary definește 3 porții. Orezul se cântărește fiert.",
       "reference_nutrition": null
+    },
+    "r205": {
+      "url": "https://medlineplus.gov/recipes/pasta-ratatouille/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 9 porții de 224 g; Culinary împarte cantitatea în 4 porții de prânz. Brânza și masele legumelor sunt aproximative.",
+      "reference_nutrition": {
+        "kcal": 220,
+        "protein": 9,
+        "carbs": 32,
+        "fat": 7,
+        "sodium_mg": 280,
+        "fiber": 2
+      }
+    },
+    "r206": {
+      "url": "https://medlineplus.gov/recipes/salmon-pasta-skillet/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 6 porții; Culinary 3. Masa conservelor este aproximativă și se cântărește după scurgere.",
+      "reference_nutrition": {
+        "kcal": 150,
+        "protein": 10,
+        "carbs": 22,
+        "fat": 3.5,
+        "sodium_mg": 210,
+        "fiber": 2
+      }
+    },
+    "r207": {
+      "url": "https://medlineplus.gov/recipes/spinach-and-chicken-italian/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 7 porții de 132 g; Culinary definește 3 porții. Valorile publicate sunt pentru original.",
+      "reference_nutrition": {
+        "kcal": 140,
+        "protein": 18,
+        "carbs": 4,
+        "fat": 5,
+        "sodium_mg": 370,
+        "fiber": 0
+      }
+    },
+    "r208": {
+      "url": "https://foodhero.org/recipes/stir-fry-noodles-with-peanut-sauce",
+      "publisher": "Oregon State University / Food Hero",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa produce 10 căni. Porțiile și greutatea pieptului sunt adaptate; conține arahide.",
+      "reference_nutrition": null
+    },
+    "r209": {
+      "url": "https://foodhero.org/recipes/sesame-noodles-broccoli-and-chicken",
+      "publisher": "Oregon State University / Food Hero",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa produce 8 căni. Uleiul, porțiile și masele sunt conversii aproximative.",
+      "reference_nutrition": null
+    },
+    "r210": {
+      "url": "https://medlineplus.gov/recipes/tofu-scramble/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 5 porții, Culinary 3. Conține lapte; nu este vegană.",
+      "reference_nutrition": null
+    },
+    "r211": {
+      "url": "https://www.bbcgoodfood.com/recipes/asparagus-risotto",
+      "publisher": "Good Food / Barney Desmazery",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Variantă fără vin, ingredient opțional în sursă. Parmezanul convențional poate conține cheag animal; nu este garantat vegetarian.",
+      "reference_nutrition": null
+    },
+    "r212": {
+      "url": "https://foodhero.org/recipes/one-pan-spaghetti",
+      "publisher": "Oregon State University / Food Hero",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa indică explicit creveți gătiți ca înlocuitor al cărnii tocate. Adaptarea și porțiile nu au fost testate.",
+      "reference_nutrition": null
+    },
+    "r213": {
+      "url": "https://medlineplus.gov/recipes/vegetables-and-turkey-stir-fry/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Legumele au fost selectate dintre variantele sursei; sursa are 8 porții mici, Culinary 3.",
+      "reference_nutrition": null
+    },
+    "r214": {
+      "url": "https://medlineplus.gov/recipes/chicken-cabbage-stir-fry/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 6 porții de 125 g; Culinary 3. Gramajul puiului și varzei este aproximativ.",
+      "reference_nutrition": {
+        "kcal": 100,
+        "protein": 14,
+        "carbs": 4,
+        "fat": 2.5,
+        "sodium_mg": 320,
+        "fiber": 1
+      }
     }
   }
 }
