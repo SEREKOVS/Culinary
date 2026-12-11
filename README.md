@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.23.2-dev
+## v0.23.3-dev
 - 267 rețete în revizuire, 384 ingrediente, 29 bucătării, 2118 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile, 3 sau 4 mese pe zi la alegere, listă agregată și bifabilă.
@@ -114,3 +114,6 @@ După compilare reușită, extrage `app-debug.apk` din artifactul `Culinary-debu
 
 ## v0.23.2 — ecran de pregătire a meniului
 Ecran dedicat crem-verde cu logo, pictogramă, sumar zile/persoane/mese, trei etape raportate de generator și bară animată. Durată vizuală minimă 5 secunde doar pentru generarea meniului solicitată de utilizator; dacă procesarea durează mai mult, rămâne vizibil până la final. Pornirea normală nu este întârziată artificial. Calculele rămân pe executorul separat, fără sleep pe UI; erorile au buton de reîncercare, iar animațiile și callbackurile sunt curățate la distrugerea activității. 267 rețete și 384 ingrediente, fără schimbări de catalog. Compilarea și aspectul pe dispozitiv necesită confirmare.
+
+## v0.23.3 — pornire animată și progres legat de procesare
+Ecran crem-verde comun cu pictograma reală a aplicației, logotip centrat, efect discret și patru etape de inițializare (catalog, magazine și sigle, preferințe/date locale, restaurare meniu sau configurare). Atât pornirea Activity, cât și generarea explicită a meniului au minimum 5 secunde; reluarea unei Activity existente nu este întârziată. Progresul este limitat de etapele terminate efectiv și timpul minim; nu este estimare procentuală a CPU. Finalizarea necesită succesul procesării reale; dacă durează peste 5 secunde, ecranul rămâne activ. Meniul calculează și păstrează agregarea ingredientelor în cache (invalidată logic prin schimbarea planului/porțiilor). Nicio afirmație privind prețuri live. Erorile permit reîncercare, iar animațiile se opresc la final/distrugere. 267 rețete, 384 ingrediente, fără schimbări de catalog. Compilarea și testarea pe telefon trebuie confirmate.
