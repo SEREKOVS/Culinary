@@ -48,6 +48,11 @@ jobs:
           mkdir -p /tmp/culinary-store-tests
           javac -d /tmp/culinary-store-tests app/src/main/java/ro/culinary/app/StoreComparison.java tests/java/StoreComparisonTest.java
           java -cp /tmp/culinary-store-tests ro.culinary.app.StoreComparisonTest
+      - name: Test shopping transfer calculations
+        run: |
+          mkdir -p /tmp/culinary-shopping-tests
+          javac -d /tmp/culinary-shopping-tests app/src/main/java/ro/culinary/app/BasketMath.java app/src/main/java/ro/culinary/app/ShoppingMath.java tests/java/ShoppingMathTest.java
+          java -cp /tmp/culinary-shopping-tests ro.culinary.app.ShoppingMathTest
       - name: Prepare preinstalled Android SDK
         shell: bash
         run: |
