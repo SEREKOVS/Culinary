@@ -31,5 +31,5 @@ class CatalogTest(unittest.TestCase):
             self.assertEqual(counts['price_observations'],0)
             with self.assertRaises(FileExistsError): build(p)
             with sqlite3.connect(p) as c:
-                self.assertEqual(c.execute("SELECT COUNT(*) FROM recipes WHERE cuisine='mx'").fetchone()[0],5)
+                self.assertEqual(c.execute("SELECT COUNT(*) FROM recipes WHERE cuisine='mx'").fetchone()[0],6)
 if __name__=='__main__': unittest.main()
