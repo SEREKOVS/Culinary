@@ -8,6 +8,13 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i333':(['Raisins, seedless'],1),
+'i334':(['Blackberries, raw'],1),
+'i335':(['Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)'],1),
+'i337':(['Orange juice, raw'],1.04),
+'i338':(['Applesauce, canned, unsweetened, without added ascorbic acid'],1),
+'i339':(['Blackberries, frozen, unsweetened'],1),
+
 'i323':(['Pasta, dry, enriched'],1),
 'i324':(['Pasta, whole-wheat, dry'],1),
 'i326':(['Peanut butter, smooth style, without salt'],1),
