@@ -843,6 +843,73 @@
         "sodium_mg": 320,
         "fiber": 1
       }
+    },
+    "r215": {
+      "url": "https://foodhero.org/recipes/banana-oatmeal-cookies",
+      "publisher": "Oregon State University / Food Hero",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa produce 14 biscuiți; Culinary definește 7 porții de câte doi. Masele și conversiile sunt aproximative.",
+      "reference_nutrition": null
+    },
+    "r216": {
+      "url": "https://medlineplus.gov/recipes/baked-berry-oatmeal/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Fructele sunt împărțite între zmeură și mure; nucile opționale nu sunt incluse. Valorile sunt din rețeta originală.",
+      "reference_nutrition": {
+        "kcal": 280,
+        "protein": 9,
+        "carbs": 46,
+        "fat": 7,
+        "sodium_mg": 270,
+        "fiber": 4
+      }
+    },
+    "r217": {
+      "url": "https://medlineplus.gov/recipes/blueberry-tofu-smoothie/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Gramajele fructelor sunt aproximative; băutura de soia cu vanilie poate avea zahăr adăugat.",
+      "reference_nutrition": null
+    },
+    "r218": {
+      "url": "https://medlineplus.gov/recipes/baked-apple-chips/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Masa a două mere mari și cantitatea de scorțișoară opțională sunt aproximative.",
+      "reference_nutrition": null
+    },
+    "r219": {
+      "url": "https://medlineplus.gov/recipes/veggie-omelet-in-a-mug/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Ardeiul și cheddarul sunt variantele alese din opțiunile sursei. Puterea cuptorului influențează durata.",
+      "reference_nutrition": null
+    },
+    "r220": {
+      "url": "https://medlineplus.gov/recipes/tofu-banana-pudding/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Masa bananelor este aproximativă; timpul de răcire nu este inclus în cele 15 minute de preparare.",
+      "reference_nutrition": null
+    },
+    "r221": {
+      "url": "https://medlineplus.gov/recipes/any-berry-sauce/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Fructele sunt cântărite congelate; cantitățile volumetrice sunt aproximative. Culinary încălzește și a doua tranșă de fructe.",
+      "reference_nutrition": null
+    },
+    "r222": {
+      "url": "https://medlineplus.gov/recipes/whole-wheat-blueberry-muffins/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa produce 12 brioșe. Greutățile făinii și fructelor sunt conversii aproximative.",
+      "reference_nutrition": null
+    },
+    "r223": {
+      "url": "https://medlineplus.gov/recipes/banana-oatmeal-bread/",
+      "publisher": "Oregon State University / Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Masa bananelor și dimensiunea formei sunt aproximative; porția este o felie din 12.",
+      "reference_nutrition": null
+    },
+    "r224": {
+      "url": "https://foodhero.org/recipes/very-berry-muesli-mew-slee",
+      "publisher": "Oregon State University / Food Hero",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa folosește iaurt cu fructe; Culinary a ales iaurt cu vanilie. Timpul include minimum 6 ore de refrigerare.",
+      "reference_nutrition": null
     }
   }
 }
