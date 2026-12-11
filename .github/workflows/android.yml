@@ -18,6 +18,8 @@ jobs:
       - name: Import generic USDA nutrition records
         run: |
           python tools/import_usda.py || echo '::warning::USDA import unavailable; nutrition stays unknown'
+      - name: Verify photo importer Python syntax
+        run: python -m py_compile tools/prepare_photos.py
       - name: Restore verified recipe photographs
         uses: actions/cache/restore@v4
         with:

@@ -89,7 +89,7 @@ def metadata(page):
     ext=info.get('extmetadata',{})
     def val(k):return clean(ext.get(k,{}).get('value',''))
     license_url=val('LicenseUrl')
-    license_url=re.sub(r'/deed\.[A-Za-z-]+/?
+    license_url=re.sub(r'/deed\.[A-Za-z-]+/?$', '/', license_url)
     if license_url.startswith('http://'):
         license_url='https://'+license_url[7:]
     # Do not assume a historical hardcoded attribution is accurate.
