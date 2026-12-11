@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.11.0-dev
+## v0.12.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -69,3 +69,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.11 — rețete documentate și garnituri
 147 rețete, 234 ingrediente, 975 legături; 21 rețete cu surse oficiale (13 noi adaptate din NHLBI). 5 garnituri separate, neincluse automat ca mese principale. Căutare după ingredient sau titlu, filtre garnituri/deserturi/fotografii, afișare cantități cu până la 3 zecimale. 26 fotografii configurate pentru descărcare, dintre care 4 noi cu licență și autor verificate pe Commons; imaginile sunt ilustrative, nu fotografii ale adaptărilor. 15 mapări USDA suplimentare propuse prin descrieri exacte, nu toate garantat disponibile. Valorile de referință sunt ale surselor, nu ale adaptărilor; gramajele sunt aproximări și necesită testare practică. Se păstrează separarea prețurilor și nutriției incomplete. Fără modificări de abonament. Ținta de 500 de rețete și fotografierea integrală rămân neatinse.
+
+## v0.12 — mic dejun, cereale integrale și leguminoase
+157 rețete, 255 ingrediente, 1061 legături; 31 rețete cu surse documentate (10 noi din NHLBI, USDA Standardized Recipes Project și Nutrition.gov). Sursele publicate au porții diferite: valorile originale sunt separate și nu reprezintă analiza adaptării. Rețetele necesită verificare practică; conversiile sunt aproximative. Explorarea catalogului nu mai modifică preferințele meniului, afișează numărul rezultatelor și încarcă câte 30 de carduri. 29 fotografii configurate (3 noi din Commons, licențe și autori verificați), importul poate eșua; imaginile sunt ilustrative. 15 mapări USDA suplimentare, acoperirea efectivă depinde de import. Obiectivul de 500 de rețete și fotografierea integrală nu sunt atinse. Nu se modifică abonamentul.
