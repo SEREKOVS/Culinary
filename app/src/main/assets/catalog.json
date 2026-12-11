@@ -1457,6 +1457,188 @@
       "category": "legume",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i209",
+      "name": "sos chili cu conținut redus de sodiu",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i210",
+      "name": "fasole roz uscată",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i211",
+      "name": "banane plantain",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i212",
+      "name": "stafide aurii",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i213",
+      "name": "merișoare uscate",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i214",
+      "name": "mix salată verde",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i215",
+      "name": "dressing de zmeură cu grăsimi reduse",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "muștar posibil"
+    },
+    {
+      "id": "i216",
+      "name": "lapte bătut degresat",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i217",
+      "name": "sos iute",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i218",
+      "name": "piper alb",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i219",
+      "name": "ceapă pudră",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i220",
+      "name": "maioneză cu grăsimi reduse",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": "ouă;muștar posibil"
+    },
+    {
+      "id": "i221",
+      "name": "pătrunjel uscat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i222",
+      "name": "piept de pui gătit fără sare",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i223",
+      "name": "pastă de tomate fără sare adăugată",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i224",
+      "name": "fasole roșie conservată cu sodiu redus",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i225",
+      "name": "semințe de pin",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "fructe cu coajă"
+    },
+    {
+      "id": "i226",
+      "name": "nucșoară măcinată",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i227",
+      "name": "sos de roșii fără sare adăugată",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i228",
+      "name": "capere în saramură",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i229",
+      "name": "ardei verde chili copt, fără sare",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i230",
+      "name": "iaurt de vanilie degresat fără zahăr adăugat",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i231",
+      "name": "biscuiți graham",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i232",
+      "name": "busuioc uscat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i233",
+      "name": "semințe de floarea-soarelui nesărate",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i234",
+      "name": "amestec de roșii conservate întregi cu suc",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -6664,6 +6846,622 @@
         {
           "id": "i202",
           "quantity": 35
+        }
+      ]
+    },
+    {
+      "id": "r135",
+      "title": "Pui creol cu sos de roșii și ardei",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 35,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 340
+        },
+        {
+          "id": "i234",
+          "quantity": 240
+        },
+        {
+          "id": "i209",
+          "quantity": 240
+        },
+        {
+          "id": "i006",
+          "quantity": 225
+        },
+        {
+          "id": "i031",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 40
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i115",
+          "quantity": 3
+        },
+        {
+          "id": "i117",
+          "quantity": 4
+        },
+        {
+          "id": "i187",
+          "quantity": 0.5
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i190",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r136",
+      "title": "Fasole roz cu plantain",
+      "meal": "garnitura",
+      "servings": 16,
+      "minutes": 75,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i210",
+          "quantity": 454
+        },
+        {
+          "id": "i211",
+          "quantity": 360
+        },
+        {
+          "id": "i007",
+          "quantity": 180
+        },
+        {
+          "id": "i006",
+          "quantity": 75
+        },
+        {
+          "id": "i002",
+          "quantity": 110
+        },
+        {
+          "id": "i013",
+          "quantity": 13.5
+        },
+        {
+          "id": "i110",
+          "quantity": 9
+        },
+        {
+          "id": "i150",
+          "quantity": 2400
+        }
+      ]
+    },
+    {
+      "id": "r137",
+      "title": "Fasole verde cu usturoi și ierburi",
+      "meal": "garnitura",
+      "servings": 7,
+      "minutes": 50,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i021",
+          "quantity": 907
+        },
+        {
+          "id": "i150",
+          "quantity": 120
+        },
+        {
+          "id": "i190",
+          "quantity": 3
+        },
+        {
+          "id": "i002",
+          "quantity": 53
+        },
+        {
+          "id": "i013",
+          "quantity": 12
+        },
+        {
+          "id": "i111",
+          "quantity": 1.15
+        },
+        {
+          "id": "i232",
+          "quantity": 0.35
+        },
+        {
+          "id": "i114",
+          "quantity": 0.5
+        }
+      ]
+    },
+    {
+      "id": "r138",
+      "title": "Couscous cu morcovi, nuci și stafide",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 22,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i095",
+          "quantity": 173
+        },
+        {
+          "id": "i146",
+          "quantity": 5
+        },
+        {
+          "id": "i130",
+          "quantity": 15
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        },
+        {
+          "id": "i120",
+          "quantity": 1.3
+        },
+        {
+          "id": "i150",
+          "quantity": 315
+        },
+        {
+          "id": "i212",
+          "quantity": 20
+        },
+        {
+          "id": "i003",
+          "quantity": 55
+        }
+      ]
+    },
+    {
+      "id": "r139",
+      "title": "Cod la cuptor în crustă crocantă",
+      "meal": "cina",
+      "servings": 6,
+      "minutes": 35,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i071",
+          "quantity": 907
+        },
+        {
+          "id": "i188",
+          "quantity": 15
+        },
+        {
+          "id": "i216",
+          "quantity": 60
+        },
+        {
+          "id": "i217",
+          "quantity": 0.1
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i218",
+          "quantity": 0.6
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i219",
+          "quantity": 0.6
+        },
+        {
+          "id": "i159",
+          "quantity": 15
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        }
+      ]
+    },
+    {
+      "id": "r140",
+      "title": "Salată cu mere, merișoare și nuci",
+      "meal": "gustare",
+      "servings": 6,
+      "minutes": 10,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i033",
+          "quantity": 180
+        },
+        {
+          "id": "i188",
+          "quantity": 30
+        },
+        {
+          "id": "i214",
+          "quantity": 150
+        },
+        {
+          "id": "i213",
+          "quantity": 60
+        },
+        {
+          "id": "i130",
+          "quantity": 30
+        },
+        {
+          "id": "i233",
+          "quantity": 35
+        },
+        {
+          "id": "i215",
+          "quantity": 80
+        }
+      ]
+    },
+    {
+      "id": "r141",
+      "title": "Sparanghel la abur cu sos de lămâie",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 15,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i027",
+          "quantity": 320
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        },
+        {
+          "id": "i220",
+          "quantity": 30
+        },
+        {
+          "id": "i221",
+          "quantity": 2
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        },
+        {
+          "id": "i110",
+          "quantity": 0.4
+        }
+      ]
+    },
+    {
+      "id": "r142",
+      "title": "Salată de pui cu țelină și lămâie",
+      "meal": "pranz",
+      "servings": 5,
+      "minutes": 15,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i222",
+          "quantity": 455
+        },
+        {
+          "id": "i031",
+          "quantity": 25
+        },
+        {
+          "id": "i188",
+          "quantity": 15
+        },
+        {
+          "id": "i219",
+          "quantity": 1.2
+        },
+        {
+          "id": "i110",
+          "quantity": 0.75
+        },
+        {
+          "id": "i220",
+          "quantity": 45
+        }
+      ]
+    },
+    {
+      "id": "r143",
+      "title": "Supă minestrone cu fasole și spaghete",
+      "meal": "pranz",
+      "servings": 16,
+      "minutes": 75,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i146",
+          "quantity": 60
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i002",
+          "quantity": 213
+        },
+        {
+          "id": "i031",
+          "quantity": 150
+        },
+        {
+          "id": "i223",
+          "quantity": 170
+        },
+        {
+          "id": "i117",
+          "quantity": 4
+        },
+        {
+          "id": "i003",
+          "quantity": 128
+        },
+        {
+          "id": "i009",
+          "quantity": 333
+        },
+        {
+          "id": "i207",
+          "quantity": 454
+        },
+        {
+          "id": "i224",
+          "quantity": 255
+        },
+        {
+          "id": "i020",
+          "quantity": 216
+        },
+        {
+          "id": "i021",
+          "quantity": 150
+        },
+        {
+          "id": "i217",
+          "quantity": 0.5
+        },
+        {
+          "id": "i150",
+          "quantity": 2600
+        },
+        {
+          "id": "i089",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "id": "r144",
+      "title": "Spanac cu stafide aurii și semințe de pin",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 15,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i225",
+          "quantity": 34
+        },
+        {
+          "id": "i017",
+          "quantity": 567
+        },
+        {
+          "id": "i212",
+          "quantity": 100
+        },
+        {
+          "id": "i226",
+          "quantity": 0.3
+        },
+        {
+          "id": "i110",
+          "quantity": 0.75
+        },
+        {
+          "id": "i150",
+          "quantity": 120
+        }
+      ]
+    },
+    {
+      "id": "r145",
+      "title": "Pui picadillo cu ardei și stafide",
+      "meal": "cina",
+      "servings": 6,
+      "minutes": 40,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i006",
+          "quantity": 240
+        },
+        {
+          "id": "i013",
+          "quantity": 13.5
+        },
+        {
+          "id": "i054",
+          "quantity": 340
+        },
+        {
+          "id": "i227",
+          "quantity": 80
+        },
+        {
+          "id": "i191",
+          "quantity": 80
+        },
+        {
+          "id": "i188",
+          "quantity": 80
+        },
+        {
+          "id": "i166",
+          "quantity": 0.5
+        },
+        {
+          "id": "i119",
+          "quantity": 0.4
+        },
+        {
+          "id": "i150",
+          "quantity": 80
+        },
+        {
+          "id": "i212",
+          "quantity": 40
+        },
+        {
+          "id": "i167",
+          "quantity": 4
+        },
+        {
+          "id": "i228",
+          "quantity": 9
+        },
+        {
+          "id": "i141",
+          "quantity": 17
+        }
+      ]
+    },
+    {
+      "id": "r146",
+      "title": "Tocăniță de pui cu ardei chili verde",
+      "meal": "cina",
+      "servings": 10,
+      "minutes": 125,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i190",
+          "quantity": 5
+        },
+        {
+          "id": "i054",
+          "quantity": 1361
+        },
+        {
+          "id": "i031",
+          "quantity": 120
+        },
+        {
+          "id": "i007",
+          "quantity": 123
+        },
+        {
+          "id": "i229",
+          "quantity": 280
+        },
+        {
+          "id": "i013",
+          "quantity": 12
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i150",
+          "quantity": 700
+        }
+      ]
+    },
+    {
+      "id": "r147",
+      "title": "Parfait de iaurt cu banane și căpșuni",
+      "meal": "gustare",
+      "servings": 8,
+      "minutes": 10,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i230",
+          "quantity": 980
+        },
+        {
+          "id": "i035",
+          "quantity": 272
+        },
+        {
+          "id": "i041",
+          "quantity": 332
+        },
+        {
+          "id": "i231",
+          "quantity": 170
         }
       ]
     }
