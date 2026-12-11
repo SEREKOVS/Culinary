@@ -1639,6 +1639,153 @@
       "category": "conserve",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i235",
+      "name": "orez brun instant, uscat",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i236",
+      "name": "supă de legume cu conținut redus de sodiu",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "țelină posibilă;gluten posibil"
+    },
+    {
+      "id": "i237",
+      "name": "roșii cherry",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i238",
+      "name": "oțet balsamic",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "sulfiți posibili"
+    },
+    {
+      "id": "i239",
+      "name": "salată romaine",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i240",
+      "name": "lapte 1% grăsime",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i241",
+      "name": "ananas conservat în suc propriu",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i242",
+      "name": "extract de vanilie",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i243",
+      "name": "castane de apă conservate",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i244",
+      "name": "orez brun fiert fără sare",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i245",
+      "name": "amestec de legume gătite fără sare",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i246",
+      "name": "lipie integrală pita",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i247",
+      "name": "broccoli gătit fără sare",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i248",
+      "name": "sos de roșii cu bucăți",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i249",
+      "name": "făină integrală de grâu",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i250",
+      "name": "bicarbonat de sodiu alimentar",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i251",
+      "name": "făină pentru pâine",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i252",
+      "name": "afine congelate",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i253",
+      "name": "cuburi de gheață din apă potabilă",
+      "category": "lichide",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i254",
+      "name": "roșii zdrobite conservate",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i255",
+      "name": "supă de legume",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "țelină posibilă;gluten posibil"
     }
   ],
   "cuisines": [
@@ -7462,6 +7609,398 @@
         {
           "id": "i231",
           "quantity": 170
+        }
+      ]
+    },
+    {
+      "id": "r148",
+      "title": "Supă de linte cu morcovi și țelină",
+      "meal": "pranz",
+      "servings": 11,
+      "minutes": 105,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i003",
+          "quantity": 120
+        },
+        {
+          "id": "i031",
+          "quantity": 80
+        },
+        {
+          "id": "i002",
+          "quantity": 70
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i114",
+          "quantity": 1
+        },
+        {
+          "id": "i232",
+          "quantity": 0.7
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i103",
+          "quantity": 384
+        },
+        {
+          "id": "i254",
+          "quantity": 411
+        },
+        {
+          "id": "i255",
+          "quantity": 480
+        },
+        {
+          "id": "i150",
+          "quantity": 1560
+        }
+      ]
+    },
+    {
+      "id": "r149",
+      "title": "Fasole roșie cu orez brun, stil cajun",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i002",
+          "quantity": 160
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i114",
+          "quantity": 1.5
+        },
+        {
+          "id": "i236",
+          "quantity": 430
+        },
+        {
+          "id": "i235",
+          "quantity": 90
+        },
+        {
+          "id": "i224",
+          "quantity": 510
+        }
+      ]
+    },
+    {
+      "id": "r150",
+      "title": "Salată toscană de năut cu roșii cherry",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 15,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i201",
+          "quantity": 255
+        },
+        {
+          "id": "i237",
+          "quantity": 300
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i238",
+          "quantity": 5
+        },
+        {
+          "id": "i114",
+          "quantity": 1
+        },
+        {
+          "id": "i111",
+          "quantity": 0.25
+        },
+        {
+          "id": "i203",
+          "quantity": 1
+        },
+        {
+          "id": "i239",
+          "quantity": 60
+        }
+      ]
+    },
+    {
+      "id": "r151",
+      "title": "Shake de mango și banană",
+      "meal": "gustare",
+      "servings": 4,
+      "minutes": 5,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i240",
+          "quantity": 480
+        },
+        {
+          "id": "i051",
+          "quantity": 200
+        },
+        {
+          "id": "i035",
+          "quantity": 100
+        },
+        {
+          "id": "i253",
+          "quantity": 40
+        }
+      ]
+    },
+    {
+      "id": "r152",
+      "title": "Smoothie de căpșuni, ananas și iaurt",
+      "meal": "gustare",
+      "servings": 3,
+      "minutes": 5,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i199",
+          "quantity": 245
+        },
+        {
+          "id": "i041",
+          "quantity": 90
+        },
+        {
+          "id": "i241",
+          "quantity": 245
+        },
+        {
+          "id": "i035",
+          "quantity": 118
+        },
+        {
+          "id": "i242",
+          "quantity": 5
+        },
+        {
+          "id": "i253",
+          "quantity": 80
+        }
+      ]
+    },
+    {
+      "id": "r153",
+      "title": "Orez brun cu legume și castane de apă",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 25,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i125",
+          "quantity": 2
+        },
+        {
+          "id": "i028",
+          "quantity": 6
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i243",
+          "quantity": 60
+        },
+        {
+          "id": "i245",
+          "quantity": 300
+        },
+        {
+          "id": "i244",
+          "quantity": 390
+        },
+        {
+          "id": "i193",
+          "quantity": 15
+        },
+        {
+          "id": "i178",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r154",
+      "title": "Mini pizza pe lipie integrală cu pui și broccoli",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 18,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i248",
+          "quantity": 245
+        },
+        {
+          "id": "i222",
+          "quantity": 140
+        },
+        {
+          "id": "i247",
+          "quantity": 156
+        },
+        {
+          "id": "i084",
+          "quantity": 10
+        },
+        {
+          "id": "i115",
+          "quantity": 3
+        },
+        {
+          "id": "i246",
+          "quantity": 240
+        }
+      ]
+    },
+    {
+      "id": "r155",
+      "title": "Pancakes integrale cu lapte bătut și scorțișoară",
+      "meal": "mic_dejun",
+      "servings": 3,
+      "minutes": 35,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i249",
+          "quantity": 113
+        },
+        {
+          "id": "i126",
+          "quantity": 25
+        },
+        {
+          "id": "i136",
+          "quantity": 6
+        },
+        {
+          "id": "i250",
+          "quantity": 1.2
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i120",
+          "quantity": 0.65
+        },
+        {
+          "id": "i226",
+          "quantity": 0.55
+        },
+        {
+          "id": "i216",
+          "quantity": 148
+        },
+        {
+          "id": "i145",
+          "quantity": 59
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i242",
+          "quantity": 2.5
+        },
+        {
+          "id": "i190",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r156",
+      "title": "Ovăz cu iaurt, mere și afine, pregătit de seara",
+      "meal": "mic_dejun",
+      "servings": 4,
+      "minutes": 375,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i092",
+          "quantity": 80
+        },
+        {
+          "id": "i199",
+          "quantity": 245
+        },
+        {
+          "id": "i240",
+          "quantity": 240
+        },
+        {
+          "id": "i042",
+          "quantity": 148
+        },
+        {
+          "id": "i033",
+          "quantity": 125
         }
       ]
     }
