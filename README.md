@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.18.0-dev
+## v0.19.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -90,3 +90,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.18 — preparate italiene și de inspirație asiatică
 214 rețete, 332 ingrediente, 1637 asocieri, 88 referințe culinare documentate. Zece adaptări noi după pagini Food Hero/MedlinePlus și Good Food consultate direct, inclusiv risotto fără vin, penne cu ratatouille, ramen, tofu și paste cu creveți. Instrucțiuni redactate independent; conversii și porții aproximative, fără testare practică. Șase mapări USDA candidate; ultimele date CI v0.17 confirmă 148 ingrediente cu valori de bază și numai 4 fotografii acceptate din 42 candidate. Două fotografii candidate noi cu pagini Commons identificate, supuse verificării la compilare (44 candidate, nu imagini garantate). Nu sunt copiate fotografiile autorilor rețetelor. Nu se modifică abonamentul. Acoperirea foto, drepturile comerciale și verificarea rețetelor necesită muncă suplimentară.
+
+## v0.19 — mic dejun, gustări, deserturi și sosuri
+224 rețete, 339 ingrediente, 1703 asocieri, 98 rețete cu referințe. Zece adaptări noi din paginile Food Hero/MedlinePlus consultate direct, inclusiv biscuiți banane-ovăz fără zahăr adăugat, chipsuri de mere, omletă la microunde, smoothie cu tofu, brioșe și muesli. Instrucțiuni redactate independent, cantități aproximative; adaptările nu sunt testate practic. Sosurile sunt categorie separată și nu pot ocupa un loc de masă în generator. Șase mapări USDA candidate și două fotografii Commons candidate (46 în total), acceptate numai la verificarea metadatelor. Nu există acoperire foto completă. Fără modificări la abonament.
