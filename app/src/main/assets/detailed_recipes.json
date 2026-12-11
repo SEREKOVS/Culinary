@@ -1532,6 +1532,77 @@
         "Amestecă separat {i309}, {i329}, {i197}, {i150} rece și {i193}, fără cocoloașe.",
         "Toarnă sosul în tigaie, amestecă și fierbe scurt până se îngroașă. Împarte în porții egale și servește cald."
       ]
+    },
+    "r215": {
+      "steps": [
+        "Încălzește cuptorul la 175°C și tapetează o tavă cu hârtie de copt. Zdrobește {i035} cu furculița.",
+        "Încorporează {i092}, {i120}, {i242} și {i333}. Lasă amestecul câteva minute să se hidrateze.",
+        "Pentru cantitatea de bază formează 14 biscuiți mici, aplatizează-i și coace-i 10–15 minute. Lasă-i să se răcească; distribuie în porții egale."
+      ]
+    },
+    "r216": {
+      "steps": [
+        "Încălzește cuptorul la 190°C. Combină {i092}, {i136}, {i120} și {i110} într-un bol.",
+        "Bate {i152}, adaugă {i314}, {i242}, {i240} și {i332} topit. Amestecă lichidul cu ovăzul.",
+        "Spală {i043} și {i334}, încorporează delicat în amestec. Toarnă într-un vas de cuptor și coace 20–30 minute, până centrul este închegat și atinge cel puțin 71°C."
+      ]
+    },
+    "r217": {
+      "steps": [
+        "Pregătește {i252}, respectând instrucțiunile de pe ambalaj privind consumul fructelor congelate. Curăță și taie {i035}.",
+        "Adaugă în blender fructele, {i336}, {i335}, {i337} și {i189}.",
+        "Mixează până devine omogen, împarte în pahare și servește imediat. Păstrează eventualele resturi la frigider în cel mult două ore."
+      ]
+    },
+    "r218": {
+      "steps": [
+        "Spală {i033}, scoate cotorul și feliază foarte subțire, uniform. Încălzește cuptorul la 95°C.",
+        "Așază feliile fără suprapunere pe tăvi cu hârtie de copt, presară {i120}. Coace aproximativ o oră.",
+        "Întoarce și continuă circa o oră sau mai mult, până sunt uscate în centru. Lasă să se răcească înainte de servire. Nu păstra pe termen lung dacă feliile rămân umede."
+      ]
+    },
+    "r219": {
+      "steps": [
+        "Unge o cană mare, potrivită pentru microunde, cu {i145}. Bate {i152} cu {i240}, {i110} și {i111}.",
+        "Toacă {i006} fin, rade {i162} și amestecă în cană cu ouăle.",
+        "Gătește la putere mare 45 secunde, amestecă, apoi încă 60–90 secunde. Continuă în intervale scurte până ouăle sunt închegate și ating 71°C. Lasă să stea un minut."
+      ]
+    },
+    "r220": {
+      "steps": [
+        "Păstrează o treime din {i035} pentru decor, zdrobește restul.",
+        "Mixează banana zdrobită cu {i335}, {i126} și {i242} până obții o cremă.",
+        "Distribuie în recipiente, acoperă și răcește la frigider. Feliază banana rezervată chiar înainte de servire."
+      ]
+    },
+    "r221": {
+      "steps": [
+        "Amestecă {i150} rece cu {i309} și {i126}, până dispar cocoloașele.",
+        "Adaugă jumătate din {i252} și {i339}. Fierbe la foc moderat amestecând până sosul se îngroașă.",
+        "Încorporează fructele rămase și încălzește conform instrucțiunilor de siguranță de pe ambalaj. Servește alături de un preparat, nu drept masă. Răcește și păstrează resturile la frigider."
+      ]
+    },
+    "r222": {
+      "steps": [
+        "Încălzește cuptorul la 205°C. Pregătește formele de brioșe cu hârtie de copt.",
+        "Amestecă {i249}, {i126}, {i110} și {i136}. Separat, bate {i152} cu {i145}, {i240} și {i338}.",
+        "Combină cele două amestecuri fără a bate excesiv. Încorporează {i252}, distribuie în forme și coace aproximativ 20 minute, până o scobitoare introdusă în centru iese curată."
+      ]
+    },
+    "r223": {
+      "steps": [
+        "Încălzește cuptorul la 175°C și tapetează o formă de chec. Zdrobește {i035}.",
+        "Combină {i092}, {i240}, {i152}, {i145}, {i126} și banana. Lasă 10 minute să se hidrateze.",
+        "Amestecă separat {i249}, {i136}, {i250} și {i110}. Încorporează amestecul umed fără a bate excesiv.",
+        "Coace aproximativ 45–50 minute, până centrul ajunge la circa 88°C și scobitoarea iese curată. Lasă să se răcească înainte de feliere."
+      ]
+    },
+    "r224": {
+      "steps": [
+        "Combină {i230}, {i092} și {i240}. Acoperă și lasă la frigider cel puțin 6 ore.",
+        "Spală și taie {i033}. Adaugă {i333}, mărul și {i252} pregătite conform instrucțiunilor de pe ambalaj.",
+        "Distribuie în porții și presară {i130} tocate. Păstrează resturile la frigider."
+      ]
     }
   }
 }
