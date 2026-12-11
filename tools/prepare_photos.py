@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Package illustrative, individually attributed Commons photographs for the APK."""
-import io, json, time, urllib.parse, urllib.request, re, os
+import io, json, time, urllib.parse, urllib.request, re, os, hashlib, unicodedata
 from html.parser import HTMLParser
 from pathlib import Path
 from PIL import Image, ImageOps
@@ -89,6 +89,7 @@ def metadata(page):
     ext=info.get('extmetadata',{})
     def val(k):return clean(ext.get(k,{}).get('value',''))
     license_url=val('LicenseUrl')
+    license_url=re.sub(r'/deed\.[A-Za-z-]+/?
     if license_url.startswith('http://'):
         license_url='https://'+license_url[7:]
     # Do not assume a historical hardcoded attribution is accurate.
@@ -97,7 +98,7 @@ def metadata(page):
     author=val('Artist')
     license_name=val('LicenseShortName')
     if not author or not license_name:return None
-    if val('Restrictions'):return None
+    if val('Restrictions').casefold() not in ('','none','no restrictions'):return None
     title=page.get('title','')
     if not title.startswith('File:'):return None
     url=info.get('thumburl') or info.get('url','')
@@ -105,7 +106,7 @@ def metadata(page):
     return {'title':title[5:],'author':author,'license':license_name,'license_url':license_url,
             'source':'https://commons.wikimedia.org/wiki/'+urllib.parse.quote(title.replace(' ','_'),safe=':'),
             'attribution':val('Attribution'),'credit':val('Credit'),
-            'changes':'Redimensionată și recomprimată. Fotografie ilustrativă, nu a adaptării Culinary.','url':url}
+            'description':val('ImageDescription'), 'changes':'Redimensionată și recomprimată. Fotografie ilustrativă, nu a adaptării Culinary.','url':url}
 def norm(value):
     return ' '.join(value.replace('_',' ').split()).casefold()
 
@@ -156,43 +157,94 @@ def collect(candidates):
         time.sleep(.25)
     return result
 
+def words(value):
+    value=unicodedata.normalize('NFKD',value.casefold())
+    value=''.join(c for c in value if not unicodedata.combining(c))
+    return set(re.findall(r'[a-z0-9]+',value))
+
+# Require meaningful dish/ingredient evidence, not merely a keyword in a category.
+def matching(query, info):
+    required=words(query)
+    if not required:return False
+    actual=words(info.get('title','')+' '+info.get('description',''))
+    synonyms={'omelette':{'omelet','omelett'},'yogurt':{'yoghurt','yogourt'},'chickpeas':{'chickpea','garbanzo','garbanzos'},'chickpea':{'chickpeas','garbanzo','garbanzos'},'potatoes':{'potato'},'potato':{'potatoes'},'beans':{'bean'},'bean':{'beans'},'noodles':{'noodle'},'mushrooms':{'mushroom'},'mushroom':{'mushrooms'},'pancakes':{'pancake'},'pepper':{'peppers','capsicum'},'peppers':{'pepper','capsicum'},'tomato':{'tomatoes'},'tomatoes':{'tomato'},'egg':{'eggs'},'eggs':{'egg'},'koftesi':{'koftesi','kofte'},'ciorba':{'ciorba'},'dhal':{'dal','daal'},'dal':{'dhal','daal'},'tacos':{'taco'},'taco':{'tacos'},'crepes':{'crepe'},'rice':{'rice','pilaf','pilav'},'cheese':{'cheese','branza','cheddar','parmesan','mozzarella'},'salad':{'salad','salata'},'cream':{'cream','smantana'},'baked':{'baked','roasted','oven'}}
+    return all(token in actual or bool(synonyms.get(token,set()) & actual) for token in required)
+
+def search_dish(query):
+    # No automatic broadening: skip if the file title/description does not support all terms.
+    try:
+        q=api('commons.wikimedia.org',{'action':'query','format':'json','formatversion':'2','generator':'search','gsrnamespace':'6','gsrlimit':'10','gsrsearch':query+' filetype:bitmap','prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':'800'}).get('query',{})
+        pages=sorted(q.get('pages',[]),key=lambda page:page.get('index',999))
+        for page in pages:
+            m=metadata(page)
+            if m and matching(query,m):yield m
+    except Exception as exc:print('::warning::Dish search unavailable:',query,exc)
+    time.sleep(.25)
+
+def save_image(key,m,credits,used,recipes,kind):
+    if m['source'] in used:return False
+    dest=OUT/(key+'.jpg')
+    try:
+        raw=get(m['url'])
+        if len(raw)>25_000_000:raise ValueError('image too large')
+        with Image.open(io.BytesIO(raw)) as im:
+            img=ImageOps.exif_transpose(im).convert('RGB')
+            if min(img.size)<220:raise ValueError('resolution too low')
+            img.thumbnail((800,800))
+            img.save(dest,'JPEG',quality=82,optimize=True)
+        credits[key]={k:v for k,v in m.items() if k not in ('url','description')}
+        credits[key].update({'recipe_title':recipes[key],'selection':kind,'sha256':hashlib.sha256(dest.read_bytes()).hexdigest()})
+        used.add(m['source'])
+        print('Packaged',key,recipes[key],m['title'])
+        return True
+    except Exception as exc:
+        if dest.exists():dest.unlink()
+        print('::warning::Image unavailable',key,str(exc))
+        return False
+
+def cached(recipes):
+    credits={};used=set()
+    try:
+        old=json.loads((OUT/'credits.json').read_text(encoding='utf-8'))
+    except Exception:return credits,used
+    for key,m in old.items():
+        dest=OUT/(key+'.jpg')
+        try:
+            if key not in recipes or m.get('recipe_title')!=recipes[key] or m.get('source') in used:continue
+            if not m.get('author') or not m.get('license') or not m.get('source','').startswith('https://commons.wikimedia.org/wiki/File:'):continue
+            if not re.fullmatch(r'https://creativecommons\.org/(?:licenses/(?:by|by-sa)/(?:2\.0|2\.5|3\.0|4\.0)(?:/[a-z-]+)?|publicdomain/zero/1\.0|publicdomain/mark/1\.0)/?',m.get('license_url','')):continue
+            if hashlib.sha256(dest.read_bytes()).hexdigest()!=m.get('sha256'):continue
+            with Image.open(dest) as im:im.verify()
+            credits[key]=m;used.add(m['source'])
+        except Exception:continue
+    return credits,used
+
 def main():
     catalog=json.loads((ROOT/'app/src/main/assets/catalog.json').read_text(encoding='utf-8'))
     recipes={r['id']:r['title'] for r in catalog['recipes']}
-    candidates={key:[name] for key,(name,*_) in FILES.items() if key in recipes}
+    queries=json.loads((ROOT/'tools/photo_queries.json').read_text(encoding='utf-8'))
+    exact=json.loads((ROOT/'tools/photo_exact.json').read_text(encoding='utf-8'))
+    credits,used=cached(recipes)
+    candidates={key:[name] for key,(name,*_) in FILES.items() if key in recipes and key not in credits}
+    for key,names in exact.items():
+        if key in recipes and key not in credits:candidates.setdefault(key,[]).extend(n for n in names if n not in candidates.get(key,[]))
     for key,name in article_files().items():
-        if key in recipes and name not in candidates.setdefault(key,[]):candidates[key].append(name)
+        if key in recipes and key not in credits and name not in candidates.setdefault(key,[]):candidates[key].append(name)
     verified=collect(candidates)
-    credits={}
-    used=set()
-    for key,choices in candidates.items():
-        dest=OUT/(key+'.jpg')
-        if dest.exists():dest.unlink()
-        for name in choices:
+    for key in recipes:
+        if key in credits:continue
+        for name in candidates.get(key,[]):
             m=verified.get(name)
-            if not m or m['source'] in used:continue
-            try:
-                raw=get(m['url'])
-                if len(raw)>25_000_000:raise ValueError('image too large')
-                with Image.open(io.BytesIO(raw)) as im:
-                    img=ImageOps.exif_transpose(im).convert('RGB')
-                    if min(img.size)<220:raise ValueError('resolution too low')
-                    img.thumbnail((800,800))
-                    img.save(dest,'JPEG',quality=82,optimize=True)
-                credits[key]={k:v for k,v in m.items() if k!='url'}
-                credits[key]['recipe_title']=recipes[key]
-                used.add(m['source'])
-                print('Packaged',key,recipes[key],m['title'])
-                break
-            except Exception as exc:
-                if dest.exists():dest.unlink()
-                print('::warning::Image unavailable',key,str(exc))
-            time.sleep(.25)
+            if m and save_image(key,m,credits,used,recipes,'named-file-or-article'):break
+        if key in credits:continue
+        if key in queries:
+            for m in search_dish(queries[key]):
+                if save_image(key,m,credits,used,recipes,'title-description-match'):break
         if key not in credits:print('::warning::No verified photo',key,recipes[key])
     for path in OUT.glob('r*.jpg'):
         if path.stem not in credits:path.unlink()
     (OUT/'credits.json').write_text(json.dumps(credits,ensure_ascii=False,indent=2),encoding='utf-8')
-    report={'total':len(recipes),'packaged':len(credits),'candidate_recipes':len(candidates),'missing':[{'id':k,'title':v} for k,v in recipes.items() if k not in credits]}
+    report={'total':len(recipes),'packaged':len(credits),'candidate_recipes':len(set(candidates)|set(queries)|set(credits)),'missing':[{'id':k,'title':v} for k,v in recipes.items() if k not in credits]}
     (ROOT/'photo_coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print(f"Packaged {len(credits)}/{len(recipes)} recipe photos (verified attribution and downloaded files)")
     if os.environ.get('GITHUB_STEP_SUMMARY'):

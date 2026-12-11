@@ -156,3 +156,6 @@ Widget redimensionabil 4×3, design crem-verde, data locală, 3/4 mese din plan,
 
 ## Photo coverage batch 1
 Named-dish image candidates for existing recipes; Commons licensing and downloads checked per file, unique source per recipe. CI emits actual photo coverage; no recipe or UI changes. Candidate mappings do not guarantee photo availability.
+
+## Photo coverage batch 2
+All 267 existing recipe IDs now have a named image, article or specific dish query candidate. Search fallback requires all meaningful query terms supported by file name/description, verified reusable license and author, successfully decoded photo, unique source, SHA-256 integrity and validated build cache. This is illustrative selection, not human visual review of all files. Unknown/missing or mismatching images remain placeholders. No changes to recipe data or app UI. Coverage report records actual downloaded photographs.

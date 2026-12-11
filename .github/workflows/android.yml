@@ -18,10 +18,22 @@ jobs:
       - name: Import generic USDA nutrition records
         run: |
           python tools/import_usda.py || echo '::warning::USDA import unavailable; nutrition stays unknown'
+      - name: Restore verified recipe photographs
+        uses: actions/cache/restore@v4
+        with:
+          path: app/src/main/assets/photos
+          key: culinary-photos-v2-${{ github.run_id }}
+          restore-keys: |
+            culinary-photos-v2-
       - name: Package licensed food photographs
         run: |
           python -m pip install Pillow==11.3.0 CairoSVG==2.8.2
           python tools/prepare_photos.py
+      - name: Save verified recipe photographs
+        uses: actions/cache/save@v4
+        with:
+          path: app/src/main/assets/photos
+          key: culinary-photos-v2-${{ github.run_id }}
       - name: Upload photo coverage
         uses: actions/upload-artifact@v4
         with:
