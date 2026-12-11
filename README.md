@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.6.0-dev
+## v0.7.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -54,3 +54,6 @@ Aliniere grile la marginea superioară, surse logo explicite fără fallback arb
 
 ## v0.6 — profil și bucătărie
 Profil opțional pentru un singur adult (19–78 ani), local în SharedPreferences: vârstă, înălțime, greutate, sex pentru calcul, activitate. Estimare orientativă Mifflin–St Jeor (https://doi.org/10.1093/ajcn/51.2.241), multiplicatori de activitate aproximativi 1.2/1.55/1.725. Nu se calculează deficit automat, nu se recomandă dietă medicală. Ținte manuale opționale de energie/proteine sunt salvate pentru panoul v0.7, nu garantează atingerea lor și nu modifică porțiile familiei. Profilul se poate șterge prin dezactivarea lui. Echipamente vizuale și metadate editoriale pentru 114 rețete; filtre în generare, înlocuire și restaurare, inclusiv rețete fără gătit. Air fryer și microunde sunt opțiuni pentru extindere, fără rețete dedicate. Ingrediente preferate cu scor pozitiv și excluse strict pe ID; nu echivalează cu siguranța pentru alergii. Prețurile reale, acoperirea nutriției și fotografiile complete rămân neintegrate/incomplete. Datele personale nu sunt trimise pe server în acest prototip.
+
+## v0.7 — nutriție zilnică
+Panou per zi cu energie și macronutrienți pe porție, progres către reperele opționale de calorii și proteine, detalii pe mese și marcarea datelor incomplete. Totalul zilei este afișat numai dacă toate cele patru mese au date complete. Optimizare euristică în două treceri a combinațiilor zilnice, cu filtre de ingrediente, dietă, timp, echipamente, preferințe culinare și limită de buget în simulare. Țintele personale sunt repere, nu garanții, nu prescripții medicale și nu modifică porțiile individuale ale familiei. Prețurile reale rămân neintegrate; importul USDA poate eșua sau avea mapări lipsă. Testele Java pentru scor și totaluri rulează în CI. Testarea interfeței pe dispozitiv și validarea culinară sunt încă necesare.
