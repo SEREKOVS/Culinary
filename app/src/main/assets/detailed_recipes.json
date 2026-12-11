@@ -1738,6 +1738,62 @@
         "Amestecă {i144}, {i242} și {i188}; toarnă în bol și adună aluatul fără frământare excesivă.",
         "Întinde aluatul la aproximativ 4 cm și decupează discuri. Bate {i152}, unge suprafața discurilor și coace 10–12 minute, până devin aurii. Servește cu {i359} și {i360}."
       ]
+    },
+    "r244": {
+      "steps": [
+        "Spală {i366}, {i001}, {i367}, {i312} și {i003}; curăță rădăcinoasele și taie-le în bucăți egale. Fierbe separat {i152} până sunt tari.",
+        "Încălzește {i150} într-o oală mare. Pune întâi cartofii, napii și morcovii, apoi varza și varza de Bruxelles. Când rădăcinoasele sunt aproape moi, adaugă {i365} și gătește la foc mic până peștele ajunge la 63°C în centru.",
+        "Scurge legumele și peștele. Curăță ouăle, taie {i028} și {i117}. Așază pe platou cu {i141}, stropește cu {i146} și distribuie în porții egale."
+      ]
+    },
+    "r245": {
+      "steps": [
+        "Fierbe {i001} până se înmoaie, scurge și pasează. Fierbe separat {i365} până atinge 63°C; scurge, verifică oasele și mărunțește.",
+        "Amestecă peștele și cartofii cu {i002} tocată fin, {i117}, {i152}, {i111} și {i226}. Încălzește cuptorul la 200°C.",
+        "Unge o tavă cu {i145}. Distribuie compoziția în porții mici, în forme de brioșe sau chiftele pe tavă. Coace circa 20–25 minute, până se încheagă, se rumenesc și centrul atinge 71°C."
+      ]
+    },
+    "r246": {
+      "steps": [
+        "Încălzește {i150} cu {i332}, coaja spălată și curățată subțire de la {i037}, {i369} și {i110}. Adaugă {i368} și gătește până absoarbe aproape toată apa.",
+        "Încălzește separat {i144}. Adaugă laptele în tranșe peste orez, amestecând des până devine fraged și cremos. Încorporează {i126}.",
+        "Bate {i370} într-un bol, temperează cu câteva linguri de orez fierbinte, apoi toarnă în oală. Amestecă la foc mic până la 82–85°C, fără clocot puternic. Îndepărtează coaja și batonul. Distribuie în porții, presară {i120}, răcește rapid și păstrează la frigider."
+      ]
+    },
+    "r247": {
+      "steps": [
+        "Toacă {i002} și {i013}, taie {i065} cuburi mici. Încinge {i371} și călește ceapa și usturoiul; adaugă carnea și rumenește ușor.",
+        "Adaugă {i121}, {i169}, {i139} și {i352}; fierbe acoperit la foc mic aproximativ 30 minute.",
+        "Curăță și taie {i025} și {i266} cuburi, adaugă în supă. Continuă 20–30 minute, până carnea și legumele sunt fragede. Servește cu {i077} și {i117} tocat."
+      ]
+    },
+    "r248": {
+      "steps": [
+        "Spală {i008}, curăță coaja dacă dorești și feliază foarte subțire.",
+        "Presară {i110}, lasă feliile 10 minute, apoi scurge lichidul format.",
+        "Încorporează {i295}, {i116} tocat, {i188} și {i111}. Servește rece și păstrează resturile la frigider."
+      ]
+    },
+    "r249": {
+      "steps": [
+        "Hidratează {i372} într-o parte din {i150}, apoi fierbe conform instrucțiunilor ambalajului. Taie ciupercile în bucăți, păstrează zeama strecurată.",
+        "Taie {i009} fin și pune în oală cu restul apei, {i119}, {i296}, {i376} și {i110}. După ce se înmoaie, adaugă {i142}; continuă la foc mic.",
+        "Într-o tigaie, rumenește {i375} feliate și {i002} tocată în {i332}. Adaugă în oală cu hribii și zeama strecurată, apoi încorporează {i138}. Fierbe până varza este fragedă, aproximativ o oră. Îndepărtează foile de dafin."
+      ]
+    },
+    "r250": {
+      "steps": [
+        "Rade {i011}, stoarce zeama. Amestecă cu {i373}, {i002} rasă, jumătate din {i116} și {i013}, {i152} și {i111}. Formează chiftele mici.",
+        "Gătește chiftelele în {i371}, în tranșe, până centrul atinge 71°C. Adaugă usturoiul rămas, {i307} și {i236}, apoi încălzește sosul și încorporează {i194} și mărarul rămas.",
+        "Taie {i033}, {i186}, {i374}; amestecă cu {i117}, {i228} și {i188}. Servește salata lângă chiftelele cu sos."
+      ]
+    },
+    "r251": {
+      "steps": [
+        "Încălzește cuptorul la 200°C. Spală {i001}, alege cartofi de mărime apropiată. Așază fiecare cartof între două linguri de lemn și fă felii la câțiva milimetri distanță, fără să tai până la bază.",
+        "Pune cartofii într-o tavă și distribuie {i371} între felii. Adaugă {i013} ușor zdrobit și {i306}.",
+        "Coace 50–60 minute, ungând cartofii cu uleiul din tavă la jumătatea timpului. Verifică dacă sunt moi în interior și rumeni la suprafață."
+      ]
     }
   }
 }
