@@ -375,6 +375,70 @@
         "sodium_mg": 156,
         "fiber": 3
       }
+    },
+    "r158": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/zucchini-medley",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, ingredientul ales și unele cantități standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 52,
+        "protein": 3,
+        "carbs": 6,
+        "fat": 1,
+        "sodium_mg": 93,
+        "fiber": 2
+      }
+    },
+    "r159": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/cold-fusilli-pasta-summer",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, ingredientul ales și unele cantități standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 418,
+        "protein": 21,
+        "carbs": 63,
+        "fat": 11,
+        "sodium_mg": 455,
+        "fiber": 13
+      }
+    },
+    "r160": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/vegetable-stew",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, ingredientul ales și unele cantități standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 119,
+        "protein": 4,
+        "carbs": 27,
+        "fat": 1,
+        "sodium_mg": 196,
+        "fiber": 4
+      }
+    },
+    "r161": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/creamy-squash-soup-shredded-apples",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, ingredientul ales și unele cantități standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 334,
+        "protein": 18,
+        "carbs": 62,
+        "fat": 4,
+        "sodium_mg": 370,
+        "fiber": 5
+      }
+    },
+    "r162": {
+      "url": "https://www.nutrition.gov/recipes/shredded-zucchini-and-pasta",
+      "publisher": "USDA Team Nutrition CACFP Easy Recipe Project",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, ingredientul ales și unele cantități standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": null
+    },
+    "r163": {
+      "url": "https://www.nutrition.gov/recipes/5-day-salad",
+      "publisher": "USDA MyPlate / Nutrition.gov",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, ingredientul ales și unele cantități standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": null
     }
   }
 }
