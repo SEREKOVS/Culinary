@@ -95,7 +95,7 @@ public class MainActivity extends Activity {
   ScrollView sc=new ScrollView(this);sc.setFillViewport(true);sc.setVerticalScrollBarEnabled(false);
   LinearLayout screen=col();screen.setGravity(Gravity.CENTER);screen.setPadding(dp(24),dp(18),dp(24),dp(18));sc.addView(screen,new ScrollView.LayoutParams(-1,-1));outer.addView(sc,new LinearLayout.LayoutParams(-1,-1));
   LinearLayout layout=col();layout.setGravity(Gravity.CENTER_HORIZONTAL);screen.addView(layout,new LinearLayout.LayoutParams(-1,-2));
-  FrameLayout emblem=new FrameLayout(this);emblem.setBackground(bg(SOFT,50,false));ImageView icon=new ImageView(this);icon.setImageResource(R.drawable.ic_culinary);icon.setScaleType(ImageView.ScaleType.FIT_CENTER);emblem.addView(icon,new FrameLayout.LayoutParams(dp(64),dp(64),Gravity.CENTER));layout.addView(emblem,new LinearLayout.LayoutParams(dp(94),dp(94)));gap(layout,14);
+  FrameLayout emblem=new FrameLayout(this);emblem.setBackground(bg(SOFT,50,false));ImageView icon=new ImageView(this);icon.setImageResource(R.drawable.ic_culinary);icon.setScaleType(ImageView.ScaleType.FIT_CENTER);emblem.addView(icon,new FrameLayout.LayoutParams(dp(82),dp(82),Gravity.CENTER));layout.addView(emblem,new LinearLayout.LayoutParams(dp(94),dp(94)));gap(layout,14);
   TextView brand=centered("culinary.",40,GREEN,true);brand.setLetterSpacing(-0.045f);layout.addView(brand,new LinearLayout.LayoutParams(-1,-2));gap(layout,24);
   TextView headline=centered(startup?"Bine ai venit":"Îți pregătim meniul",27,DARK,true);headline.setLetterSpacing(-0.035f);layout.addView(headline,new LinearLayout.LayoutParams(-1,-2));gap(layout,8);
   layout.addView(centered(startup?"Pregătim totul pentru următoarea ta masă.":"Rețete alese pentru tine, în funcție de preferințele tale.",14,MUTED,false));gap(layout,22);
@@ -181,6 +181,11 @@ public class MainActivity extends Activity {
  LinearLayout card(LinearLayout parent){LinearLayout l=col();l.setBackground(bg(WHITE,19,true));l.setPadding(dp(15),dp(15),dp(15),dp(15));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2);p.bottomMargin=dp(10);parent.addView(l,p);return l;}
  TextView action(String label,boolean primary,Runnable cb){TextView v=text(label,15,primary?Color.WHITE:GREEN,true);v.setGravity(Gravity.CENTER);v.setPadding(dp(12),dp(13),dp(12),dp(13));v.setBackground(bg(primary?GREEN:SOFT,14,false));v.setOnClickListener(w->cb.run());return v;}
  void button(LinearLayout l,String s,boolean main,Runnable cb){l.addView(action(s,main,cb),new LinearLayout.LayoutParams(-1,-2));gap(l,10);}
+ LinearLayout brandHeader(int fontSize,int iconSize){
+  LinearLayout brand=row();brand.setGravity(Gravity.CENTER_VERTICAL);
+  ImageView symbol=new ImageView(this);symbol.setImageResource(R.drawable.ic_culinary);symbol.setScaleType(ImageView.ScaleType.FIT_CENTER);symbol.setContentDescription("Culinary");brand.addView(symbol,new LinearLayout.LayoutParams(dp(iconSize),dp(iconSize)));gapHorizontal(brand,8);
+  TextView word=text("culinary.",fontSize,GREEN,true);word.setLetterSpacing(-0.045f);word.setSingleLine(true);brand.addView(word,new LinearLayout.LayoutParams(-2,-2));return brand;
+ }
  void switchTab(int n){tab=n;render();}
  void render(){
   activeRecipe=null;cooking=false;
@@ -190,7 +195,7 @@ public class MainActivity extends Activity {
   applyInsets(root);
   setContentView(root);root.requestApplyInsets();
   LinearLayout header=row();header.setPadding(dp(18),dp(13),dp(18),dp(12));
-  TextView brand=text("culinary.",30,GREEN,true);header.addView(brand,new LinearLayout.LayoutParams(0,-2,1));
+  LinearLayout brand=brandHeader(30,34);header.addView(brand,new LinearLayout.LayoutParams(0,-2,1));
   TextView tag=text("Meniul tău",12,MUTED,true);header.addView(tag);root.addView(header);
   ScrollView scroll=new ScrollView(this);scroll.setFillViewport(true);body=col();body.setPadding(dp(16),dp(4),dp(16),dp(18));scroll.addView(body);root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
   if(tab==0)home();else if(tab==1)explore();else if(tab==2)menu();else if(tab==3)shopping();else profile();
@@ -226,7 +231,7 @@ public class MainActivity extends Activity {
   int scrollY=setupScroll!=null&&displayedSetupStep==onboarding?setupScroll.getScrollY():0;displayedSetupStep=onboarding;
   root=col();root.setBackgroundColor(CREAM);applyInsets(root);setContentView(root);root.requestApplyInsets();
   LinearLayout header=row();header.setPadding(dp(22),dp(10),dp(22),dp(14));if(onboarding>0){header.addView(action("‹",false,()->{onboarding--;renderSetup();}),new LinearLayout.LayoutParams(dp(42),dp(42)));gapHorizontal(header,12);}
-  TextView brand=text("culinary.",27,GREEN,true);brand.setLetterSpacing(-0.045f);header.addView(brand,new LinearLayout.LayoutParams(0,-2,1));header.addView(text(String.format(Locale.ROOT,"%02d / 08",onboarding+1),12,MUTED,true));root.addView(header);
+  LinearLayout brand=brandHeader(27,30);header.addView(brand,new LinearLayout.LayoutParams(0,-2,1));header.addView(text(String.format(Locale.ROOT,"%02d / 08",onboarding+1),12,MUTED,true));root.addView(header);
   LinearLayout progress=row();progress.setPadding(dp(22),0,dp(22),dp(4));for(int i=0;i<8;i++){View v=new View(this);v.setBackground(bg(i<=onboarding?GREEN:LINE,4,false));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(4),1);p.setMargins(0,0,i==7?0:dp(5),0);progress.addView(v,p);}root.addView(progress);
   ScrollView sc=new ScrollView(this);setupScroll=sc;sc.setFillViewport(true);sc.setVerticalScrollBarEnabled(false);body=col();body.setPadding(dp(22),dp(22),dp(22),dp(8));sc.addView(body);body.setClipChildren(false);body.setClipToPadding(false);root.addView(sc,new LinearLayout.LayoutParams(-1,0,1));
   if(onboarding==0)setupStore();else if(onboarding==1)setupBudget();else if(onboarding==2)setupGoals();else if(onboarding==3)setupCuisine();else if(onboarding==4)setupDiet();else if(onboarding==5)setupPersonal();else if(onboarding==6)setupEquipment();else setupCooking();sc.post(()->sc.scrollTo(0,scrollY));
