@@ -1333,6 +1333,65 @@
         "Împarte umplutura pe frunze și rulează sarmale mici. Așază într-un vas de cuptor cu frunze rămase, {i119}, {i296}, {i293} și {i150}.",
         "Coace acoperit la 170°C aproximativ 90–120 minute până varza și orezul sunt moi; completează cu apă fierbinte dacă este nevoie. Lasă 15 minute înainte de servire. Distribuie în porții egale."
       ]
+    },
+    "r187": {
+      "steps": [
+        "Curăță {i001}, feliază-i la grosime de 5 mm. Fierbe-i în apă potabilă 6–8 minute, până devin ușor flexibili, apoi scurge-i. Încinge cuptorul la 190°C.",
+        "Toacă {i002} și {i003}; călește în {i145} 5 minute. Adaugă {i059}, desfa carnea cu spatula și gătește până atinge 71°C. Pune {i139}, {i300}, {i112}, {i111} și {i110}; lasă sosul să scadă 10 minute. Adaugă {i117}.",
+        "Așază alternativ cartofii și sosul de carne în vas. Bate {i152} cu {i079}, toarnă deasupra și presară {i082} ras.",
+        "Coace 30–40 minute până cartofii sunt moi, centrul fierbinte, ouăle închegate și suprafața rumenă. Lasă 10 minute înainte de porționare."
+      ]
+    },
+    "r188": {
+      "steps": [
+        "Clătește {i105}. Înmoaie la frigider peste noapte în apă suficientă. Aruncă apa de înmuiere. Pune fasolea în apă proaspătă din {i150}; adu la clocot puternic cel puțin 30 minute, apoi continuă fierberea până boabele sunt complet moi.",
+        "Rezervă două treimi din {i002} pentru topping. Taie restul cepei, {i003}, {i004}, {i290} și {i005}; adaugă la fasole împreună cu {i113} și {i119}, în timpul fierberii. Completează cu apă fierbinte dacă este necesar.",
+        "Scoate dafinul, scurge păstrând puțină zeamă. Pasează fasolea și legumele cu {i128}, {i013}, o treime din {i145}, o parte din {i110} și {i111}. Ajustează consistența cu zeamă.",
+        "Călește ceapa rezervată în restul uleiului 12–15 minute, adaugă {i293} și condimentele rămase; fierbe până sosul se îngroașă. Distribuie peste fasole."
+      ]
+    },
+    "r189": {
+      "steps": [
+        "Hidratează {i301} conform ambalajului și scurge. Curăță și feliază {i001}, fierbe-i în apă 6–8 minute; scurge.",
+        "Toacă {i002}, {i003}, {i289}, {i012} și {i019}. Într-o tigaie mare, călește legumele în {i145}, până încep să se înmoaie. Adaugă soia și {i137}; fierbe până sosul scade. Pune {i117}, {i110} și {i111}.",
+        "Într-un vas de cuptor alternează cartofii și umplutura. Acoperă cu {i302} și {i303} mărunțită. Verifică etichetele produselor vegetale dacă urmărești un preparat de post.",
+        "Coace la 190°C aproximativ 35–45 minute, până cartofii sunt fragezi și preparatul fierbinte în centru. Lasă 10 minute înainte de servire."
+      ]
+    },
+    "r190": {
+      "steps": [
+        "Amestecă {i077}, {i188}, {i013} zdrobit, {i307}, {i306}, {i117}, {i123}, {i166}, {i197}, {i112}, {i168}, {i145}, {i110} și {i111}. Unge {i304} cu o parte din marinadă, păstrează restul separat pentru legume. Lasă carnea la frigider 30 minute.",
+        "Taie {i001}, {i006}, {i003}, {i011}, {i002} și {i015} în bucăți. Așază mielul și cartofii, morcovii și ceapa în tavă; coace la 190°C 35–45 minute.",
+        "Adaugă broccoli, dovlecelul, ardeiul și {i305}, amestecate cu marinada necontaminată. Continuă coacerea până legumele sunt moi și pulpa întreagă de miel atinge minimum 63°C. Lasă carnea 3 minute la odihnă; pentru textură mai fragedă poate necesita gătire suplimentară."
+      ]
+    },
+    "r191": {
+      "steps": [
+        "Toacă {i002}, {i003} și {i006}; călește în {i145} 5–7 minute, fără a le arde.",
+        "Adaugă {i308}, {i137}, {i013} tocat, {i110} și {i111}. Fierbe la foc mic conform ambalajului, până fasolea este fragedă și complet încălzită.",
+        "Amestecă {i309} cu puțină apă rece, toarnă în sos și fierbe încă 1–2 minute. Adaugă {i117} și {i116} tocate."
+      ]
+    },
+    "r192": {
+      "steps": [
+        "Încălzește cuptorul la 200°C. Cu foarfecă de bucătărie, îndepărtează coloana de la {i057} și aplatizează puiul cu pielea în sus. Spală mâinile și dezinfectează ustensilele după contactul cu puiul crud.",
+        "Amestecă {i145}, {i128}, {i219}, {i112}, {i168}, {i307}, {i013} zdrobit, {i124}, {i188}, {i110} și {i111}. Rezervă o parte din amestec pentru cartofi înainte de a unge carnea.",
+        "Taie {i001} în sferturi și amestecă cu partea rezervată. Așază puiul și cartofii în tavă și coace aproximativ 50–70 minute, până carnea atinge 74°C în piept și pulpe, iar cartofii sunt fragezi. Lasă puiul 5–10 minute înainte de tăiere."
+      ]
+    },
+    "r193": {
+      "steps": [
+        "Încălzește cuptorul la 180°C. Curăță {i001} și feliază-i subțire, uniform.",
+        "Amestecă {i151} cu {i013} zdrobit, {i218}, {i113} și {i110}. Așază feliile în vas și toarnă amestecul peste ele.",
+        "Presară {i082} ras și coace aproximativ 50–65 minute, până cartofii sunt moi și crusta aurie. Acoperă lejer cu folie dacă se rumenește prea repede. Lasă 10 minute înainte de servire."
+      ]
+    },
+    "r194": {
+      "steps": [
+        "Spală {i001}, înțeapă fiecare cartof cu furculița de câteva ori. Gătește într-un vas pentru microunde la putere mare 5 minute, întoarce și mai gătește 3–5 minute până cartofii sunt moi.",
+        "Scurge și clătește {i160}, amestecă cu {i286} și {i284}. Încălzește la microunde 2–3 minute, amestecând periodic, până compoziția este fierbinte.",
+        "Taie cartofii pe lungime, presează ușor pulpa și distribuie umplutura. Presară {i162} ras și servește cald. Pune resturile la frigider în maximum două ore."
+      ]
     }
   }
 }
