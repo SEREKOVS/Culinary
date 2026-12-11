@@ -910,6 +910,60 @@
       "publisher": "Oregon State University / Food Hero",
       "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa folosește iaurt cu fructe; Culinary a ales iaurt cu vanilie. Timpul include minimum 6 ore de refrigerare.",
       "reference_nutrition": null
+    },
+    "r225": {
+      "url": "https://www.themediterraneandish.com/turkish-lentil-soup/",
+      "publisher": "The Mediterranean Dish / Suzy Karadsheh",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are șase porții; Culinary definește patru. Greutățile legumelor și sarea sunt aproximative.",
+      "reference_nutrition": null
+    },
+    "r226": {
+      "url": "https://www.themediterraneandish.com/mercimek-koftesi-turkish-lentil-balls/",
+      "publisher": "The Mediterranean Dish / Özlem Warren",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Conversii volumetrice aproximative; melasa opțională omisă. Bulgurul trebuie să fie fin.",
+      "reference_nutrition": null
+    },
+    "r227": {
+      "url": "https://www.themediterraneandish.com/fattoush-salad/",
+      "publisher": "The Mediterranean Dish / Suzy Karadsheh",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Salată de acompaniament; conversii aproximative, lipie integrală și melasă inclusă ca variantă.",
+      "reference_nutrition": null
+    },
+    "r228": {
+      "url": "https://www.themediterraneandish.com/roasted-greek-potatoes/comment-page-3/",
+      "publisher": "The Mediterranean Dish / Suzy Karadsheh",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Gramajele cartofilor și condimentelor sunt aproximative. Parmezanul convențional poate avea cheag animal.",
+      "reference_nutrition": null
+    },
+    "r229": {
+      "url": "https://www.bbcgoodfood.com/recipes/red-lentil-squash-dhal",
+      "publisher": "Good Food / Angela Boggiano",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa folosește supă de pui; Culinary a ales supă de legume. Chutney și naan necesită verificarea etichetei.",
+      "reference_nutrition": null
+    },
+    "r230": {
+      "url": "https://www.bbcgoodfood.com/recipes/tarka-dhal",
+      "publisher": "Good Food",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Ulei vegetal în loc de ghee, opțiune explicită în sursă. Timpul poate varia în funcție de linte.",
+      "reference_nutrition": null
+    },
+    "r231": {
+      "url": "https://foodhero.org/recipes/lentil-taco-filling",
+      "publisher": "Food Hero / Oregon State University",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa documentează umplutura; Culinary a adăugat tortilla și a omis sarea opțională. Supa poate conține sodiu.",
+      "reference_nutrition": null
+    },
+    "r232": {
+      "url": "https://foodhero.org/recipes/pico-de-gallo",
+      "publisher": "Food Hero / Oregon State University",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Masele legumelor sunt estimări; se păstrează ca sos, nu masă.",
+      "reference_nutrition": null
+    },
+    "r233": {
+      "url": "https://medlineplus.gov/recipes/hummus-no-tahini/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 16 porții mici; Culinary definește 8 porții de acompaniament. Conține lapte; năutul conservat poate conține sare.",
+      "reference_nutrition": null
     }
   }
 }
