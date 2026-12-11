@@ -1863,6 +1863,153 @@
       "category": "legume",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i267",
+      "name": "maioneză degresată",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": "ouă;muștar posibil"
+    },
+    {
+      "id": "i268",
+      "name": "smântână fără grăsime",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i269",
+      "name": "amestec de condimente pentru tacos",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i270",
+      "name": "orzo (paste uscate în formă de orez)",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i271",
+      "name": "arpagic verde (chives)",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i272",
+      "name": "mentă proaspătă",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i273",
+      "name": "oțet balsamic alb",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "sulfiți posibili"
+    },
+    {
+      "id": "i274",
+      "name": "chifle englezești (English muffins)",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten;lapte posibil"
+    },
+    {
+      "id": "i275",
+      "name": "chifle englezești integrale",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten;lapte posibil"
+    },
+    {
+      "id": "i276",
+      "name": "ton conservat în apă, scurs",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i277",
+      "name": "somon roz conservat, scurs",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i278",
+      "name": "orez sălbatic fiert fără sare",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i279",
+      "name": "fasole mung fiartă fără sare",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i280",
+      "name": "ulei de porumb",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i281",
+      "name": "spaghete integrale uscate",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i282",
+      "name": "mozzarella parțial degresată",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i283",
+      "name": "oțet de orez",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i284",
+      "name": "porumb boabe congelat",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i285",
+      "name": "macrou conservat în apă, scurs",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i286",
+      "name": "sos salsa de roșii",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i287",
+      "name": "dressing ranch cu grăsimi reduse",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "lapte;ouă posibile;muștar posibil"
     }
   ],
   "cuisines": [
@@ -8450,6 +8597,658 @@
         {
           "id": "i188",
           "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r164",
+      "title": "Tacos cu cod, varză și sos de smântână",
+      "meal": "pranz",
+      "servings": 6,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i268",
+          "quantity": 120
+        },
+        {
+          "id": "i267",
+          "quantity": 60
+        },
+        {
+          "id": "i167",
+          "quantity": 8
+        },
+        {
+          "id": "i269",
+          "quantity": 15
+        },
+        {
+          "id": "i071",
+          "quantity": 454
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i188",
+          "quantity": 30
+        },
+        {
+          "id": "i009",
+          "quantity": 70
+        },
+        {
+          "id": "i010",
+          "quantity": 70
+        },
+        {
+          "id": "i007",
+          "quantity": 360
+        },
+        {
+          "id": "i099",
+          "quantity": 360
+        },
+        {
+          "id": "i182",
+          "quantity": 70
+        }
+      ]
+    },
+    {
+      "id": "r165",
+      "title": "Orzo cremos cu praz, ciuperci și roșii",
+      "meal": "garnitura",
+      "servings": 9,
+      "minutes": 45,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i014",
+          "quantity": 180
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i019",
+          "quantity": 140
+        },
+        {
+          "id": "i270",
+          "quantity": 200
+        },
+        {
+          "id": "i255",
+          "quantity": 480
+        },
+        {
+          "id": "i007",
+          "quantity": 270
+        },
+        {
+          "id": "i165",
+          "quantity": 45
+        },
+        {
+          "id": "i197",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        }
+      ]
+    },
+    {
+      "id": "r166",
+      "title": "Salată de pepene roșu, feta și mentă",
+      "meal": "gustare",
+      "servings": 8,
+      "minutes": 15,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i047",
+          "quantity": 760
+        },
+        {
+          "id": "i163",
+          "quantity": 300
+        },
+        {
+          "id": "i271",
+          "quantity": 3
+        },
+        {
+          "id": "i273",
+          "quantity": 30
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i127",
+          "quantity": 42
+        },
+        {
+          "id": "i110",
+          "quantity": 0.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        },
+        {
+          "id": "i272",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "r167",
+      "title": "Sandvișuri calde cu sparanghel, ciuperci și mozzarella",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i274",
+          "quantity": 228
+        },
+        {
+          "id": "i002",
+          "quantity": 160
+        },
+        {
+          "id": "i019",
+          "quantity": 70
+        },
+        {
+          "id": "i145",
+          "quantity": 5
+        },
+        {
+          "id": "i027",
+          "quantity": 454
+        },
+        {
+          "id": "i113",
+          "quantity": 1
+        },
+        {
+          "id": "i147",
+          "quantity": 5
+        },
+        {
+          "id": "i110",
+          "quantity": 0.3
+        },
+        {
+          "id": "i111",
+          "quantity": 0.2
+        },
+        {
+          "id": "i083",
+          "quantity": 85
+        }
+      ]
+    },
+    {
+      "id": "r168",
+      "title": "Sandvișuri integrale gratinate cu ton și legume",
+      "meal": "pranz",
+      "servings": 3,
+      "minutes": 20,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i276",
+          "quantity": 142
+        },
+        {
+          "id": "i031",
+          "quantity": 25
+        },
+        {
+          "id": "i028",
+          "quantity": 15
+        },
+        {
+          "id": "i003",
+          "quantity": 55
+        },
+        {
+          "id": "i220",
+          "quantity": 15
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        },
+        {
+          "id": "i275",
+          "quantity": 171
+        },
+        {
+          "id": "i162",
+          "quantity": 57
+        }
+      ]
+    },
+    {
+      "id": "r169",
+      "title": "Pilaf de bulgur cu ciuperci și spanac",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 55,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i002",
+          "quantity": 160
+        },
+        {
+          "id": "i145",
+          "quantity": 7.5
+        },
+        {
+          "id": "i019",
+          "quantity": 210
+        },
+        {
+          "id": "i096",
+          "quantity": 105
+        },
+        {
+          "id": "i236",
+          "quantity": 360
+        },
+        {
+          "id": "i197",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        },
+        {
+          "id": "i017",
+          "quantity": 60
+        }
+      ]
+    },
+    {
+      "id": "r170",
+      "title": "Tocăniță de somon cu cartofi dulci și orez sălbatic",
+      "meal": "pranz",
+      "servings": 8,
+      "minutes": 60,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i002",
+          "quantity": 160
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i003",
+          "quantity": 90
+        },
+        {
+          "id": "i031",
+          "quantity": 80
+        },
+        {
+          "id": "i025",
+          "quantity": 266
+        },
+        {
+          "id": "i236",
+          "quantity": 1080
+        },
+        {
+          "id": "i284",
+          "quantity": 115
+        },
+        {
+          "id": "i277",
+          "quantity": 454
+        },
+        {
+          "id": "i111",
+          "quantity": 1.2
+        },
+        {
+          "id": "i195",
+          "quantity": 0.75
+        },
+        {
+          "id": "i188",
+          "quantity": 5
+        },
+        {
+          "id": "i278",
+          "quantity": 410
+        }
+      ]
+    },
+    {
+      "id": "r171",
+      "title": "Fasole mung cu creveți, porc și spanac",
+      "meal": "cina",
+      "servings": 8,
+      "minutes": 80,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i280",
+          "quantity": 15
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i002",
+          "quantity": 160
+        },
+        {
+          "id": "i007",
+          "quantity": 180
+        },
+        {
+          "id": "i063",
+          "quantity": 113
+        },
+        {
+          "id": "i150",
+          "quantity": 960
+        },
+        {
+          "id": "i279",
+          "quantity": 707
+        },
+        {
+          "id": "i110",
+          "quantity": 6
+        },
+        {
+          "id": "i111",
+          "quantity": 2.4
+        },
+        {
+          "id": "i076",
+          "quantity": 145
+        },
+        {
+          "id": "i208",
+          "quantity": 170
+        }
+      ]
+    },
+    {
+      "id": "r172",
+      "title": "Chiftele de somon cu morcov și țelină apio",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i277",
+          "quantity": 418
+        },
+        {
+          "id": "i093",
+          "quantity": 28
+        },
+        {
+          "id": "i220",
+          "quantity": 15
+        },
+        {
+          "id": "i188",
+          "quantity": 15
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i031",
+          "quantity": 50
+        },
+        {
+          "id": "i003",
+          "quantity": 55
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i145",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r173",
+      "title": "Spaghete integrale Caprese cu mozzarella și măsline",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 21,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i281",
+          "quantity": 227
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i007",
+          "quantity": 720
+        },
+        {
+          "id": "i115",
+          "quantity": 6
+        },
+        {
+          "id": "i282",
+          "quantity": 85
+        },
+        {
+          "id": "i202",
+          "quantity": 32
+        }
+      ]
+    },
+    {
+      "id": "r174",
+      "title": "Salată de quinoa cu morcov, ardei și oțet de orez",
+      "meal": "garnitura",
+      "servings": 9,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i097",
+          "quantity": 170
+        },
+        {
+          "id": "i150",
+          "quantity": 510
+        },
+        {
+          "id": "i003",
+          "quantity": 144
+        },
+        {
+          "id": "i031",
+          "quantity": 120
+        },
+        {
+          "id": "i006",
+          "quantity": 164
+        },
+        {
+          "id": "i028",
+          "quantity": 45
+        },
+        {
+          "id": "i117",
+          "quantity": 12
+        },
+        {
+          "id": "i283",
+          "quantity": 120
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "r175",
+      "title": "Salată de cod cu legume și salsa",
+      "meal": "pranz",
+      "servings": 6,
+      "minutes": 50,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i071",
+          "quantity": 907
+        },
+        {
+          "id": "i110",
+          "quantity": 6
+        },
+        {
+          "id": "i111",
+          "quantity": 2.4
+        },
+        {
+          "id": "i009",
+          "quantity": 140
+        },
+        {
+          "id": "i007",
+          "quantity": 180
+        },
+        {
+          "id": "i008",
+          "quantity": 150
+        },
+        {
+          "id": "i003",
+          "quantity": 60
+        },
+        {
+          "id": "i287",
+          "quantity": 120
+        },
+        {
+          "id": "i286",
+          "quantity": 120
+        }
+      ]
+    },
+    {
+      "id": "r176",
+      "title": "Chiftele de macrou cu legume",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i285",
+          "quantity": 418
+        },
+        {
+          "id": "i093",
+          "quantity": 28
+        },
+        {
+          "id": "i220",
+          "quantity": 15
+        },
+        {
+          "id": "i188",
+          "quantity": 15
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i031",
+          "quantity": 50
+        },
+        {
+          "id": "i003",
+          "quantity": 55
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i145",
+          "quantity": 5
         }
       ]
     }
