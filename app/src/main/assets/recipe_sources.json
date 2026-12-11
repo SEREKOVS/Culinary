@@ -674,6 +674,87 @@
         "sodium_mg": 450,
         "fiber": 8
       }
+    },
+    "r195": {
+      "url": "https://extension.msstate.edu/publications/air-fryer-recipes",
+      "publisher": "Mississippi State University Extension — Lemon Pepper Chicken Wings",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sarea redusă față de referință; timpul depinde de grosime.",
+      "reference_nutrition": null
+    },
+    "r196": {
+      "url": "https://extension.msstate.edu/publications/air-fryer-recipes",
+      "publisher": "Mississippi State University Extension — Sweet and Spicy Sweet Potato Fries",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Variantă fără sare adăugată; masa cartofilor este estimată.",
+      "reference_nutrition": null
+    },
+    "r197": {
+      "url": "https://extension.msstate.edu/publications/air-fryer-recipes",
+      "publisher": "Mississippi State University Extension — Brussels Sprouts",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Parmezanul conține sodiu; nu este etichetată fără sare adăugată.",
+      "reference_nutrition": null
+    },
+    "r198": {
+      "url": "https://extension.msstate.edu/publications/air-fryer-recipes",
+      "publisher": "Mississippi State University Extension — Pork Chops for Two",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Masa cotletului include osul; gramajul și sarea sunt adaptate.",
+      "reference_nutrition": null
+    },
+    "r199": {
+      "url": "https://extension.msstate.edu/publications/air-fryer-recipes",
+      "publisher": "Mississippi State University Extension — Crunchy Fish",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Amestec propriu de condimente fără sare, nu mix comercial.",
+      "reference_nutrition": null
+    },
+    "r200": {
+      "url": "https://extension.msstate.edu/publications/air-fryer-recipes",
+      "publisher": "Mississippi State University Extension — Beef Kabobs (variantă Culinary la grătar)",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa folosește air fryer; varianta pe grătar este adaptare proprie, netestată.",
+      "reference_nutrition": null
+    },
+    "r201": {
+      "url": "https://medlineplus.gov/recipes/savory-oatmeal/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa indică 5 porții de 142 g; Culinary împarte cantitatea în 2 porții de mic dejun. Valorile de referință sunt pentru porția originală.",
+      "reference_nutrition": {
+        "kcal": 110,
+        "protein": 5,
+        "carbs": 14,
+        "fat": 3.5,
+        "sodium_mg": 200,
+        "fiber": 2
+      }
+    },
+    "r202": {
+      "url": "https://medlineplus.gov/recipes/breakfast-burritos/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa indică 8 jumătăți de burrito; Culinary definește 4 porții de câte un burrito. Valorile publicate sunt pentru jumătate.",
+      "reference_nutrition": {
+        "kcal": 210,
+        "protein": 9,
+        "carbs": 23,
+        "fat": 8,
+        "sodium_mg": 550,
+        "fiber": 3
+      }
+    },
+    "r203": {
+      "url": "https://medlineplus.gov/recipes/tomato-pasta-salad/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 6 porții, Culinary 4. Pastele sunt cântărite fierte; valorile de referință sunt per porție originală.",
+      "reference_nutrition": {
+        "kcal": 250,
+        "protein": 7,
+        "carbs": 38,
+        "fat": 7,
+        "sodium_mg": 570,
+        "fiber": 1
+      }
+    },
+    "r204": {
+      "url": "https://medlineplus.gov/recipes/lentil-confetti-salad/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 6 porții mici; Culinary definește 3 porții. Orezul se cântărește fiert.",
+      "reference_nutrition": null
     }
   }
 }
