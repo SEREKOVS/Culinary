@@ -6,9 +6,11 @@ android {
   applicationId 'ro.culinary.app'
   minSdk 24
   targetSdk 35
-  versionCode 33
-  versionName '0.29.0-dev'
+  versionCode 34
+  versionName '0.30.0-dev'
  }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
  buildTypes { release { minifyEnabled false } }
 }
+
+dependencies { implementation 'com.journeyapps:zxing-android-embedded:4.3.0' }
