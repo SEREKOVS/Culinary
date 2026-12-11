@@ -11,7 +11,7 @@ class EquipmentTest(unittest.TestCase):
         for rid,required in self.equipment.items():
             self.assertIsInstance(required,list,rid)
             self.assertEqual(len(required),len(set(required)),rid)
-            self.assertLessEqual(set(required),{'stove','oven','blender','stove_or_grill','microwave'},rid)
+            self.assertLessEqual(set(required),{'stove','oven','blender','stove_or_grill','microwave','airfryer','grill'},rid)
     def test_known_recipes(self):
         self.assertEqual(self.equipment['r002'],['oven'])
         self.assertEqual(self.equipment['r005'],['stove'])
@@ -19,4 +19,8 @@ class EquipmentTest(unittest.TestCase):
         self.assertEqual(self.equipment['r033'],['blender'])
         self.assertEqual(set(self.equipment['r018']),{'stove','oven'})
         self.assertEqual(self.equipment['r066'],['stove_or_grill'])
+    def test_air_fryer_and_grill(self):
+        self.assertEqual(self.equipment['r195'],['airfryer'])
+        self.assertEqual(self.equipment['r199'],['airfryer'])
+        self.assertEqual(self.equipment['r200'],['grill'])
 if __name__=='__main__':unittest.main()
