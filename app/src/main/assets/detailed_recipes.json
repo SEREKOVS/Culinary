@@ -1864,6 +1864,48 @@
         "Amestecă {i314}, {i193}, {i309}, {i178}, {i187} și {i150}; toarnă sosul peste carne și gătește 5 minute.",
         "Adaugă {i015} și gătește până devine fraged, dar ferm. Servește pe {i380} deja fiert."
       ]
+    },
+    "r262": {
+      "steps": [
+        "Scurge {i241} și taie {i033} în cuburi.",
+        "Curăță {i035} și {i036}, apoi feliază banana și taie portocala în bucăți.",
+        "Amestecă fructele cu {i199} și servește rece; păstrează restul la frigider."
+      ]
+    },
+    "r263": {
+      "steps": [
+        "Pune {i383} direct congelate în blender.",
+        "Adaugă {i199} și {i126}; mixează până când compoziția devine fină.",
+        "Servește imediat sau pune la congelator într-un recipient închis."
+      ]
+    },
+    "r264": {
+      "steps": [
+        "Curăță {i035}, taie pe lungime și împarte între două boluri.",
+        "Distribuie {i230}, presară {i159} și adaugă {i127}. Mierea nu se oferă copiilor sub un an.",
+        "Scurge {i241}, taie mărunt și pune deasupra; servește imediat."
+      ]
+    },
+    "r265": {
+      "steps": [
+        "Fierbe {i020} până este fragedă, scurge și răcește.",
+        "Spală {i214} și taie {i008}; amestecă împreună cu mazărea.",
+        "Adaugă {i320} înainte de servire și presară {i384} sfărâmată."
+      ]
+    },
+    "r266": {
+      "steps": [
+        "Spală {i331} și taie frunzele și tulpinile în bucăți potrivite.",
+        "Încălzește {i145} și călește scurt {i013} mărunțit, fără să se ardă.",
+        "Adaugă varza, amestecând până frunzele se înmoaie iar tulpinile rămân ușor crocante."
+      ]
+    },
+    "r267": {
+      "steps": [
+        "Taie {i003} în felii și fierbe acoperit cu {i110}, o treime din {i126} și {i191} până aproape se înmoaie.",
+        "Descoperă tigaia și redu lichidul. Adaugă {i085}, zahărul rămas și {i213}; amestecă până glazura se formează.",
+        "Ia de pe foc și încorporează {i188}; servește cald."
+      ]
     }
   }
 }

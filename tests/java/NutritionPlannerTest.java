@@ -12,6 +12,11 @@ public class NutritionPlannerTest {
   check(NutritionPlanner.loss(c,2000,110)>NutritionPlanner.loss(a,2000,110),"prefer complete days");
   check(NutritionPlanner.loss(a,0,0)==0,"optional targets");
   check(NutritionPlanner.loss(day(2000,125),2000,110)==0,"protein target is minimum");
+  NutritionPlanner.Day three=new NutritionPlanner.Day(3);for(int i=0;i<3;i++)three.add(new double[]{600,30,50,10},true);
+  check(three.isComplete()&&three.known[0]==1800,"three known meals");
+  check(NutritionPlanner.loss(three,1800,90)==0,"three meal targets");
+  NutritionPlanner.Day missing=new NutritionPlanner.Day(3);missing.add(new double[]{600,30,50,10},true);missing.add(null,true);
+  check(!missing.isComplete()&&NutritionPlanner.loss(missing,0,0)==1320,"three meal missing data");
   System.out.println("NutritionPlanner: all checks passed");
  }
 }

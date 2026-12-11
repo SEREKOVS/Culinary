@@ -1146,6 +1146,42 @@
       "publisher": "Food Hero / MedlinePlus",
       "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
       "reference_nutrition": null
+    },
+    "r262": {
+      "url": "https://medlineplus.gov/recipes/creamy-fruit-salad/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii și echivalențe aproximative, instrucțiuni proprii, adaptarea nu a fost testată practic. ",
+      "reference_nutrition": null
+    },
+    "r263": {
+      "url": "https://medlineplus.gov/recipes/frozen-strawberry-yogurt/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii și echivalențe aproximative, instrucțiuni proprii, adaptarea nu a fost testată practic. ",
+      "reference_nutrition": null
+    },
+    "r264": {
+      "url": "https://medlineplus.gov/recipes/breakfast-banana-split/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii și echivalențe aproximative, instrucțiuni proprii, adaptarea nu a fost testată practic. ",
+      "reference_nutrition": null
+    },
+    "r265": {
+      "url": "https://medlineplus.gov/recipes/green-salad-with-peas/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii și echivalențe aproximative, instrucțiuni proprii, adaptarea nu a fost testată practic. ",
+      "reference_nutrition": null
+    },
+    "r266": {
+      "url": "https://medlineplus.gov/recipes/garlic-bok-choy/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii și echivalențe aproximative, instrucțiuni proprii, adaptarea nu a fost testată practic. Sarea omisă intenționat.",
+      "reference_nutrition": null
+    },
+    "r267": {
+      "url": "https://medlineplus.gov/recipes/glazed-carrots-and-cranberries/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii și echivalențe aproximative, instrucțiuni proprii, adaptarea nu a fost testată practic. ",
+      "reference_nutrition": null
     }
   }
 }

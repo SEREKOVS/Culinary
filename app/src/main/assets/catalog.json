@@ -2675,6 +2675,20 @@
       "category": "lactate",
       "unit": "g",
       "allergens": "lapte posibil"
+    },
+    {
+      "id": "i383",
+      "name": "căpșuni congelate fără zahăr",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i384",
+      "name": "feta cu grăsimi reduse",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
     }
   ],
   "cuisines": [
@@ -14326,6 +14340,190 @@
         {
           "id": "i380",
           "quantity": 540
+        }
+      ]
+    },
+    {
+      "id": "r262",
+      "title": "Salată cremoasă de fructe cu iaurt",
+      "meal": "gustare",
+      "servings": 8,
+      "minutes": 10,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i241",
+          "quantity": 165
+        },
+        {
+          "id": "i033",
+          "quantity": 220
+        },
+        {
+          "id": "i035",
+          "quantity": 118
+        },
+        {
+          "id": "i036",
+          "quantity": 140
+        },
+        {
+          "id": "i199",
+          "quantity": 180
+        }
+      ]
+    },
+    {
+      "id": "r263",
+      "title": "Desert înghețat din căpșuni și iaurt",
+      "meal": "desert",
+      "servings": 7,
+      "minutes": 10,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i383",
+          "quantity": 600
+        },
+        {
+          "id": "i199",
+          "quantity": 245
+        },
+        {
+          "id": "i126",
+          "quantity": 37
+        }
+      ]
+    },
+    {
+      "id": "r264",
+      "title": "Banana split de mic dejun cu cereale și ananas",
+      "meal": "mic_dejun",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i035",
+          "quantity": 100
+        },
+        {
+          "id": "i159",
+          "quantity": 15
+        },
+        {
+          "id": "i230",
+          "quantity": 120
+        },
+        {
+          "id": "i127",
+          "quantity": 3.5
+        },
+        {
+          "id": "i241",
+          "quantity": 82
+        }
+      ]
+    },
+    {
+      "id": "r265",
+      "title": "Salată verde cu mazăre și feta",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 15,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i020",
+          "quantity": 145
+        },
+        {
+          "id": "i214",
+          "quantity": 180
+        },
+        {
+          "id": "i008",
+          "quantity": 60
+        },
+        {
+          "id": "i320",
+          "quantity": 120
+        },
+        {
+          "id": "i384",
+          "quantity": 75
+        }
+      ]
+    },
+    {
+      "id": "r266",
+      "title": "Bok choy cu usturoi la tigaie, fără sare adăugată",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 20,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "cn",
+      "ingredients": [
+        {
+          "id": "i331",
+          "quantity": 454
+        },
+        {
+          "id": "i013",
+          "quantity": 15
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "r267",
+      "title": "Morcovi glazurați cu merișoare",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 25,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i003",
+          "quantity": 454
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i126",
+          "quantity": 37
+        },
+        {
+          "id": "i191",
+          "quantity": 120
+        },
+        {
+          "id": "i085",
+          "quantity": 14
+        },
+        {
+          "id": "i213",
+          "quantity": 60
+        },
+        {
+          "id": "i188",
+          "quantity": 10
         }
       ]
     }
