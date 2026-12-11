@@ -7,7 +7,7 @@ class RecipeSourcesTest(unittest.TestCase):
     def test_source_links_and_reference_nutrition(self):
         recipes={r['id']:r for r in load('catalog.json')['recipes']}
         sources=load('recipe_sources.json')['recipes']
-        self.assertEqual(len(sources),68)
+        self.assertEqual(len(sources),78)
         for rid,s in sources.items():
             self.assertIn(rid,recipes)
             self.assertTrue(s['url'].startswith('https://'))
@@ -20,6 +20,6 @@ class RecipeSourcesTest(unittest.TestCase):
     def test_side_dishes_are_separate(self):
         recipes=load('catalog.json')['recipes']
         sides=[r for r in recipes if r['meal']=='garnitura']
-        self.assertEqual(len(sides),15)
-        self.assertEqual({r['id'] for r in sides},{'r136','r137','r138','r141','r144','r153','r158','r160','r162','r163','r165','r169','r174','r191','r193'})
+        self.assertEqual(len(sides),17)
+        self.assertEqual({r['id'] for r in sides},{'r136','r137','r138','r141','r144','r153','r158','r160','r162','r163','r165','r169','r174','r191','r193','r196','r197'})
 if __name__=='__main__':unittest.main()
