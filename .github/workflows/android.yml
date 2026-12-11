@@ -53,6 +53,11 @@ jobs:
           mkdir -p /tmp/culinary-shopping-tests
           javac -d /tmp/culinary-shopping-tests app/src/main/java/ro/culinary/app/BasketMath.java app/src/main/java/ro/culinary/app/ShoppingMath.java tests/java/ShoppingMathTest.java
           java -cp /tmp/culinary-shopping-tests ro.culinary.app.ShoppingMathTest
+      - name: Test finance periods and totals
+        run: |
+          mkdir -p /tmp/culinary-finance-tests
+          javac -d /tmp/culinary-finance-tests app/src/main/java/ro/culinary/app/FinanceMath.java tests/java/FinanceMathTest.java
+          java -cp /tmp/culinary-finance-tests ro.culinary.app.FinanceMathTest
       - name: Prepare preinstalled Android SDK
         shell: bash
         run: |

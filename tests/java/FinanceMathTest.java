@@ -1,0 +1,6 @@
+package ro.culinary.app;
+import java.util.*;
+public class FinanceMathTest {
+ static void check(boolean b,String m){if(!b)throw new AssertionError(m);}
+ public static void main(String[] args){TimeZone.setDefault(TimeZone.getTimeZone("Europe/Bucharest"));Calendar c=Calendar.getInstance();c.clear();c.set(2026,Calendar.DECEMBER,11,15,20);long t=c.getTimeInMillis();Calendar week=FinanceMath.start(t,1),month=FinanceMath.start(t,2);check(week.get(Calendar.DAY_OF_MONTH)==7&&week.get(Calendar.DAY_OF_WEEK)==Calendar.MONDAY,"Monday week");check(month.get(Calendar.DAY_OF_MONTH)==1,"month starts first");check(FinanceMath.shift(month,2,1).get(Calendar.MONTH)==Calendar.JANUARY,"year rollover");check(FinanceMath.contains(t,week.getTimeInMillis(),FinanceMath.shift(week,1,1).getTimeInMillis()),"within week");check(!FinanceMath.contains(10,0,10),"exclusive upper boundary");FinanceMath.Total total=new FinanceMath.Total();total.add(-1);total.add(0);total.add(1234);check(total.cents==1234&&total.known==2&&total.unknown==1,"unknown separate from zero");check(FinanceMath.possibleDuplicate("Lidl","Lidl","2026-12-11","2026-12-11",100,100),"duplicate");check(!FinanceMath.possibleDuplicate("Lidl","Penny","2026-12-11","2026-12-11",100,100),"different store");System.out.println("FinanceMath: all checks passed");}
+}
