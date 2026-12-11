@@ -28,6 +28,11 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+      - name: Test nutrition scoring
+        run: |
+          mkdir -p /tmp/culinary-java-tests
+          javac -d /tmp/culinary-java-tests app/src/main/java/ro/culinary/app/NutritionPlanner.java tests/java/NutritionPlannerTest.java
+          java -cp /tmp/culinary-java-tests ro.culinary.app.NutritionPlannerTest
       - name: Prepare preinstalled Android SDK
         shell: bash
         run: |
