@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.13.0-dev
+## v0.14.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -75,3 +75,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.13 — varietăți de legume și măsline
 163 rețete, 266 ingrediente, 1118 asocieri; 37 rețete cu surse documentate. Șase adaptări NIH/USDA: dovlecei cu cheddar, fusilli integrale cu năut, tocăniță de dovlecei galbeni, supă butternut cu mere, farfalle cu dovlecel și salată de zece legume. Dovlecel verde/zucchini și galben, măsline verzi și Kalamata (Kalamata disponibilă în catalog, fără rețetă dedicată), ingrediente de cereale integrale și condimente. Măslinele în saramură nu sunt clasificate fără sare adăugată. Excluderea dovlecelului generic acoperă și galbenul; excluderea măslinelor generice acoperă variantele negre/verzi/Kalamata. Prima rețetă dedicată microundelor. 30 fotografii configurate (una nouă CC BY-SA 3.0), disponibilitatea efectivă depinde de build. Opt mapări USDA candidate suplimentare. Adaptările sunt aproximative și netestate practic. Nu se modifică abonamentul; catalogul și fotografiile rămân incomplete față de obiectiv.
+
+## v0.14 — pește, fructe de mare și preparate mediteraneene
+176 rețete, 287 ingrediente, 1242 asocieri, 50 rețete cu proveniență documentată. 13 adaptări din pagini Nutrition.gov și MedlinePlus consultate direct, inclusiv variante de macrou, ton, cod, somon și creveți, Caprese, orzo și salate. 21 ingrediente noi; variantele de pește conservat nu sunt tratate ca fără sare adăugată. Filtru separat de fructe de mare; extinderea excluderilor la variante de ingrediente. 34 fotografii configurate (4 noi cu licențe și autori verificați în Commons); nu sunt imagini ale preparatelor gătite de Culinary. 12 mapări nutriționale candidate USDA. Cantitățile convertite și porțiile adaptate nu sunt verificate prin gătire; sursele publice nu certifică adaptările sau aprobarea comercială a tuturor materialelor. Numărul de fotografii efectiv descărcate și importul USDA depind de compilare. Nu se modifică abonamentul.
