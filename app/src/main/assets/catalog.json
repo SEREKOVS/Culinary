@@ -5846,6 +5846,286 @@
           "quantity": 1
         }
       ]
+    },
+    {
+      "id": "r115",
+      "title": "Iaurt cu afine și ovăz",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i077",
+          "quantity": 200
+        },
+        {
+          "id": "i042",
+          "quantity": 100
+        },
+        {
+          "id": "i092",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r116",
+      "title": "Mere cu arahide",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i033",
+          "quantity": 300
+        },
+        {
+          "id": "i132",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r117",
+      "title": "Morcovi cu sos de iaurt",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 10,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i003",
+          "quantity": 200
+        },
+        {
+          "id": "i078",
+          "quantity": 120
+        },
+        {
+          "id": "i037",
+          "quantity": 30
+        },
+        {
+          "id": "i116",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r118",
+      "title": "Brânză de vaci cu castraveți",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i081",
+          "quantity": 200
+        },
+        {
+          "id": "i008",
+          "quantity": 150
+        },
+        {
+          "id": "i116",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "r119",
+      "title": "Banane cu migdale",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i035",
+          "quantity": 200
+        },
+        {
+          "id": "i131",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r120",
+      "title": "Năut crocant la cuptor",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i104",
+          "quantity": 250
+        },
+        {
+          "id": "i146",
+          "quantity": 10
+        },
+        {
+          "id": "i112",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r121",
+      "title": "Ou fiert cu pâine și roșii",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 15,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i093",
+          "quantity": 60
+        },
+        {
+          "id": "i007",
+          "quantity": 150
+        }
+      ]
+    },
+    {
+      "id": "r122",
+      "title": "Chefir cu căpșuni",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i086",
+          "quantity": 300
+        },
+        {
+          "id": "i041",
+          "quantity": 160
+        }
+      ]
+    },
+    {
+      "id": "r123",
+      "title": "Pere cu nuci",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i034",
+          "quantity": 300
+        },
+        {
+          "id": "i130",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "id": "r124",
+      "title": "Portocale cu migdale",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 5,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i036",
+          "quantity": 300
+        },
+        {
+          "id": "i131",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "id": "r125",
+      "title": "Roșii cu mozzarella și busuioc",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 8,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i007",
+          "quantity": 200
+        },
+        {
+          "id": "i083",
+          "quantity": 100
+        },
+        {
+          "id": "i115",
+          "quantity": 4
+        },
+        {
+          "id": "i146",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r126",
+      "title": "Cremă de avocado cu pâine",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 8,
+      "steps": "Prepară conform pașilor detaliați din catalog.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i049",
+          "quantity": 140
+        },
+        {
+          "id": "i093",
+          "quantity": 80
+        },
+        {
+          "id": "i037",
+          "quantity": 30
+        }
+      ]
     }
   ]
 }
