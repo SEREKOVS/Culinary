@@ -8,6 +8,22 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i235':(['Rice, brown, long-grain, instant, dry'],1),
+'i238':(['Vinegar, balsamic'],1.06),
+'i239':(['Lettuce, cos or romaine, raw'],1),
+'i240':(['Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D'],1.03),
+'i241':(['Pineapple, canned, juice pack, drained solids'],1),
+'i242':(['Vanilla extract'],0.95),
+'i243':(['Waterchestnuts, chinese, canned, solids and liquids'],1),
+'i244':(['Rice, brown, long-grain, cooked'],1),
+'i246':(['Bread, pita, whole-wheat'],1),
+'i247':(['Broccoli, cooked, boiled, drained, without salt'],1),
+'i249':(['Wheat flour, whole-grain'],1),
+'i250':(['Leavening agents, baking soda'],1),
+'i251':(['Wheat flour, white, bread, enriched'],1),
+'i252':(['Blueberries, frozen, unsweetened'],1),
+'i253':(['Water, tap, drinking'],1),
+
 'i210':(['Beans, pink, mature seeds, raw'],1),
 'i211':(['Plantains, raw'],1),
 'i212':(['Raisins, golden, seedless'],1),
