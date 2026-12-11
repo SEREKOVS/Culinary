@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "review": "editorial_draft_not_kitchen_tested",
   "recipes": {
     "r002": {
@@ -166,6 +166,652 @@
         "Prăjește {i093} până devine crocantă. Curăță {i049} și zdrobește pulpa cu sucul stors din {i037} și {i110}.",
         "Gătește {i152} într-o tigaie antiaderentă până sunt complet închegate.",
         "Întinde avocado pe pâine, adaugă ouăle și servește."
+      ]
+    },
+    "r001": {
+      "steps": [
+        "Toacă {i002}, {i003} și {i004} mărunt. Pune legumele în {i150} și fierbe 10 minute.",
+        "Amestecă {i060} cu {i087} clătit și {i152}. Formează perișoare mici, de 2–3 cm.",
+        "Adaugă perișoarele în supa care fierbe ușor; gătește 20–25 minute, până orezul este fraged și carnea atinge 71°C.",
+        "Pune {i137}, {i149} adus separat la fierbere și {i110}. Mai fierbe 5 minute. Presară {i118} tocat."
+      ]
+    },
+    "r007": {
+      "steps": [
+        "Pune {i150} și {i110} într-o cratiță și adu la fierbere.",
+        "Presară {i091} treptat, amestecând cu telul. Redu focul și fierbe conform ambalajului, amestecând des.",
+        "Împarte mămăliga în boluri și servește cu {i080} mărunțită și {i079}."
+      ]
+    },
+    "r008": {
+      "steps": [
+        "Curăță {i001}, {i002} și {i003}. Taie cartofii cuburi de 2 cm și toacă restul legumelor.",
+        "Încinge {i145}; călește ceapa și morcovul 5 minute. Adaugă {i112}, {i138}, cartofii și {i150}.",
+        "Pune {i110}, acoperă și fierbe la foc mic 20–25 minute, până cartofii sunt moi. Amestecă periodic."
+      ]
+    },
+    "r009": {
+      "steps": [
+        "Taie {i001}, {i003}, {i004}, {i002} și {i011} în cuburi mici.",
+        "Pune cartofii, morcovii, țelina și ceapa în {i150}. Adaugă {i110} și fierbe 15–20 minute.",
+        "Adaugă dovleceii și mai fierbe 5–8 minute, până legumele sunt moi. Presară {i117} tocat."
+      ]
+    },
+    "r010": {
+      "steps": [
+        "Scurge și clătește {i106}. Toacă {i002}, {i003} și {i006}.",
+        "Călește legumele în {i145} timp de 5 minute. Adaugă {i137}, {i150} și {i113}; fierbe 12–15 minute.",
+        "Adaugă fasolea și {i110}, apoi fierbe încă 8–10 minute, până legumele sunt moi."
+      ]
+    },
+    "r013": {
+      "steps": [
+        "Scurge și clătește {i104}; cântărește năutul scurs.",
+        "Taie {i007}, {i008} și {i002} în cuburi și amestecă-le cu năutul.",
+        "Adaugă sucul stors din {i037}, {i146} și {i117} tocat. Amestecă și servește."
+      ]
+    },
+    "r014": {
+      "steps": [
+        "Curăță și taie {i026}, {i001} și {i002} în cuburi mici.",
+        "Încălzește {i146} într-o oală și călește ceapa 3 minute. Adaugă dovleacul, cartofii, {i150} și {i110}; fierbe 20 minute.",
+        "Când legumele sunt moi, pasează cu blenderul conform instrucțiunilor aparatului. Adaugă {i151} și încălzește 2 minute fără clocot puternic."
+      ]
+    },
+    "r015": {
+      "steps": [
+        "Clătește {i103}. Toacă {i003}, {i002} și {i013}.",
+        "Călește legumele în {i146} 5 minute, adaugă {i121}, lintea și {i150}. Fierbe 15–20 minute.",
+        "Pune {i137} și {i110}; continuă până lintea este complet moale. Pasează cu blenderul, respectând instrucțiunile pentru lichide fierbinți."
+      ]
+    },
+    "r016": {
+      "steps": [
+        "Curăță {i001}, taie-i cuburi și fierbe-i în apă 10–12 minute, până sunt aproape moi.",
+        "Taie {i069} și {i002} în bucăți. Rumenește baconul cu {i145}, apoi adaugă ceapa 4 minute.",
+        "Scurge cartofii, adaugă-i în tigaie cu {i112} și {i110}. Gătește 8–10 minute, până se rumenesc."
+      ]
+    },
+    "r017": {
+      "steps": [
+        "Preîncălzește cuptorul la 190°C. Feliază {i011} și {i003} subțire.",
+        "Așază legumele în tavă cu o parte din {i146}; coace 12 minute. Pune deasupra {i071}, restul uleiului și {i110}.",
+        "Adaugă felii din {i037} și coace încă 12–18 minute, până peștele atinge 63°C și legumele sunt moi."
+      ]
+    },
+    "r019": {
+      "steps": [
+        "Încinge cuptorul la 200°C. Toacă {i002}, {i013} și {i117}.",
+        "Amestecă {i060} cu {i152}, {i094}, ceapa, usturoiul, pătrunjelul și {i110}. Formează chiftele de dimensiuni egale.",
+        "Pune-le pe hârtie de copt și coace 20–25 minute, întorcând la jumătate, până centrul atinge 71°C."
+      ]
+    },
+    "r020": {
+      "steps": [
+        "Taie {i009} în fâșii și toacă {i002}.",
+        "Călește ceapa în {i145} 4 minute, apoi adaugă varza treptat și amestecă 5 minute.",
+        "Adaugă {i137}, {i113} și {i110}. Acoperă și gătește la foc mic 25–30 minute, amestecând din când în când."
+      ]
+    },
+    "r021": {
+      "steps": [
+        "Taie {i054} cuburi de 2 cm, apoi toacă {i002} și {i003}.",
+        "Încinge {i145}, gătește legumele 4 minute, apoi puiul 5 minute. Adaugă {i020}, {i137}, {i150} și {i110}.",
+        "Acoperă și fierbe 15–20 minute, până mazărea este fragedă și puiul atinge 74°C."
+      ]
+    },
+    "r022": {
+      "steps": [
+        "Clătește {i087}; toacă {i003}, {i006} și {i002}.",
+        "Călește legumele în {i145} 4 minute, adaugă {i020} și orezul, amestecă un minut.",
+        "Toarnă {i150}, pune {i110}, acoperă și fierbe la foc mic 15–20 minute, până orezul este fraged."
+      ]
+    },
+    "r023": {
+      "steps": [
+        "Fierbe {i088} conform ambalajului și scurge pastele.",
+        "Încălzește {i146}; călește {i013} tocat 30 secunde. Adaugă {i137} și {i114}; fierbe 8–10 minute.",
+        "Scurge {i073}, pune tonul în sos și încălzește 2 minute. Amestecă pastele cu sosul."
+      ]
+    },
+    "r024": {
+      "steps": [
+        "Fierbe {i088} conform ambalajului. Feliază {i019}.",
+        "Încinge {i146} și rumenește ciupercile 6–8 minute. Adaugă {i013} tocat și gătește 30 secunde.",
+        "Toarnă {i151} și {i110}, fierbe ușor 3–4 minute, apoi amestecă pastele scurse cu sosul."
+      ]
+    },
+    "r025": {
+      "steps": [
+        "Taie {i054} fâșii, asezonează cu {i110} și gătește în {i146} 7–10 minute, până atinge 74°C.",
+        "Spală {i018} și {i007}, taie roșiile felii. Încălzește {i099} în tigaia uscată.",
+        "Unge tortilla cu {i077}, adaugă salata, roșiile și puiul. Rulează și servește."
+      ]
+    },
+    "r026": {
+      "steps": [
+        "Taie {i093} felii, scurge și feliază {i083}. Spală și feliază {i007}.",
+        "Pune mozzarella, roșiile și {i115} între feliile de pâine.",
+        "Rumenește sandvișurile într-o tigaie antiaderentă, la foc mediu-mic, 2–4 minute pe fiecare parte, până brânza se topește."
+      ]
+    },
+    "r027": {
+      "steps": [
+        "Bate {i152} cu {i126} și jumătate din {i144}. Adaugă treptat {i090}, apoi restul laptelui, amestecând cu telul.",
+        "Încălzește tigaia antiaderentă la foc mediu și unge-o treptat cu {i145}. Toarnă un polonic mic de aluat și rotește tigaia.",
+        "Coace 1–2 minute pe fiecare parte până clătita este gătită. Repetă cu aluatul rămas."
+      ]
+    },
+    "r028": {
+      "steps": [
+        "Clătește {i087}. Pune {i144} într-o cratiță și încălzește la foc mediu.",
+        "Adaugă orezul și fierbe la foc mic 20–25 minute, amestecând frecvent, până este moale.",
+        "Încorporează {i126} și {i120}. Împarte în boluri; dacă este prea dens, adaugă puțină apă potabilă."
+      ]
+    },
+    "r029": {
+      "steps": [
+        "Încălzește cuptorul la 180°C. Spală {i033} și scoate cotoarele fără să străpungi complet baza.",
+        "Toacă {i130}, amestecă cu {i120} și umple merele. Așază-le în vas termorezistent.",
+        "Coace 20–25 minute până merele sunt moi. Adaugă {i127} la servire."
+      ]
+    },
+    "r031": {
+      "steps": [
+        "Încălzește cuptorul la 190°C. Taie {i011} rondele și așază-le într-un vas uns cu {i146}.",
+        "Bate {i152} cu {i080} sfărâmată și {i116} tocat.",
+        "Toarnă amestecul peste dovlecei și coace 25–30 minute, până ouăle sunt complet închegate și dovleceii moi."
+      ]
+    },
+    "r032": {
+      "steps": [
+        "Taie {i063} cuburi și toacă {i002} și {i006}.",
+        "Rumenește porcul în {i145} 6–8 minute. Adaugă legumele și gătește 5 minute, apoi pune {i112}, {i137}, {i150} și {i110}.",
+        "Acoperă și fierbe la foc mic 40–50 minute, până carnea este fragedă și bine gătită; adaugă apă dacă scade prea mult."
+      ]
+    },
+    "r034": {
+      "steps": [
+        "Fierbe {i001} până se înmoaie, aproximativ 15–20 minute. Fierbe {i152} 10–12 minute; răcește și curăță.",
+        "Taie cartofii, ouăle, {i002} și {i140} în bucăți.",
+        "Amestecă {i146}, {i147} și {i110}, toarnă peste salată și servește; păstrează la rece dacă nu consumi imediat."
+      ]
+    },
+    "r035": {
+      "steps": [
+        "Clătește {i103}, toacă {i002}, {i003} și {i013}.",
+        "Călește legumele în {i146} 5 minute. Adaugă lintea și {i150}; fierbe 15 minute.",
+        "Pune {i137} și {i110}; mai fierbe 10–15 minute, până lintea este complet moale. Completează cu apă dacă este necesar."
+      ]
+    },
+    "r036": {
+      "steps": [
+        "Taie {i015} în buchețele și gătește la abur 6–8 minute, până este fraged.",
+        "Zdrobește {i013} și amestecă-l cu {i078}, sucul din {i037}, {i146} și {i110}.",
+        "Scurge broccoli și servește cu sosul de iaurt rece."
+      ]
+    },
+    "r037": {
+      "steps": [
+        "Toacă {i002} și {i006}; călește-le în {i146} 5 minute.",
+        "Adaugă {i137}, {i112} și {i110}; fierbe sosul 5–7 minute până se îngroașă.",
+        "Fă adâncituri în sos, sparge {i152} în ele, acoperă și gătește la foc mic până ouăle sunt complet închegate."
+      ]
+    },
+    "r039": {
+      "steps": [
+        "Curăță {i021} și fierbe în apă 8–12 minute, până este fragedă; scurge.",
+        "Încălzește {i146} și călește {i013} tocat 30 secunde. Adaugă fasolea și amestecă 2 minute.",
+        "Adaugă {i110} și suc stors din {i037}, apoi servește."
+      ]
+    },
+    "r040": {
+      "steps": [
+        "Încălzește {i144} la foc mediu într-o cratiță.",
+        "Presară {i098} treptat, amestecând cu telul. Fierbe la foc mic 4–6 minute sau conform ambalajului.",
+        "Adaugă {i126} și {i120}, amestecă și distribuie în boluri."
+      ]
+    },
+    "r041": {
+      "steps": [
+        "Taie {i064}, {i006}, {i011} și {i003} fâșii subțiri.",
+        "Încălzește {i146} și gătește curcanul 5–7 minute, amestecând. Adaugă morcovul și ardeiul, apoi dovlecelul.",
+        "Pune {i110} și continuă 5–8 minute, până legumele sunt fragede și curcanul atinge 74°C."
+      ]
+    },
+    "r042": {
+      "steps": [
+        "Scurge {i073} și {i143}. Spală {i018} și {i008}.",
+        "Rupe salata în bucăți, taie castravetele și pune într-un bol cu tonul și porumbul.",
+        "Adaugă sucul din {i037} și {i146}; amestecă și servește."
+      ]
+    },
+    "r044": {
+      "steps": [
+        "Feliază {i019} și toacă {i002}. Încălzește separat {i150} cu {i110}.",
+        "Rumenește ciupercile într-o tigaie antiaderentă. Într-o cratiță, topește {i085}, călește ceapa 3 minute și adaugă {i153}.",
+        "Toarnă apa caldă treptat, câte un polonic, amestecând până orezul o absoarbe, 18–22 minute. Încorporează ciupercile și {i084} ras."
+      ]
+    },
+    "r045": {
+      "steps": [
+        "Încălzește cuptorul la 220°C. Amestecă {i090}, {i136} și {i110}, apoi încorporează {i150} și {i146}. Frământă 3–5 minute.",
+        "Întinde aluatul subțire pe hârtie de copt. Unge cu {i137} și distribuie {i083} scursă și feliată.",
+        "Coace 15–20 minute, până blatul este gătit și brânza rumenită. Adaugă {i115} la final."
+      ]
+    },
+    "r046": {
+      "steps": [
+        "Fierbe {i088} conform ambalajului. Toacă {i013} și {i029}.",
+        "Încălzește {i146} și călește usturoiul și ardeiul iute 30 secunde. Adaugă {i137} și {i110}.",
+        "Fierbe sosul 12 minute la foc mic; amestecă pastele scurse cu sosul și servește."
+      ]
+    },
+    "r047": {
+      "steps": [
+        "Toacă {i002}, {i007} și {i029}; călește în jumătate din {i145} 5 minute. Adaugă {i110} și fierbe sosul încă 5 minute.",
+        "Scurge {i160}, încălzește fasolea și {i158} într-o tigaie uscată.",
+        "Gătește {i152} cu restul uleiului până sunt complet închegate. Așază ouăle, sosul și fasolea peste tortilla."
+      ]
+    },
+    "r049": {
+      "steps": [
+        "Toacă {i002} și {i006}; călește-le în {i145} 4–5 minute. Adaugă {i161} scursă și încălzește 2 minute.",
+        "Distribuie umplutura și {i162} ras între {i099}.",
+        "Rumenește fiecare quesadilla în tigaie, 2–3 minute pe fiecare parte, până brânza se topește."
+      ]
+    },
+    "r051": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului. Scurge {i160} și taie {i007} cuburi.",
+        "Încinge {i145}; gătește {i059} cu {i166} și {i110} până carnea atinge 71°C. Adaugă fasolea și încălzește.",
+        "Încălzește {i099}, distribuie orezul, carnea, fasolea și roșiile, apoi rulează."
+      ]
+    },
+    "r053": {
+      "steps": [
+        "Amestecă {i059} cu {i110}, formează chiftele plate, câte una pentru fiecare porție.",
+        "Gătește chiftelele într-o tigaie antiaderentă la foc mediu, 4–6 minute pe fiecare parte, până ating 71°C. Adaugă {i162} în ultimul minut.",
+        "Taie și prăjește {i155}; spală {i018}, feliază {i007} și {i140}. Asamblează burgerii cu carnea, legumele și {i128}."
+      ]
+    },
+    "r055": {
+      "steps": [
+        "Preîncălzește cuptorul la 175°C și tapetează o tavă mică. Topește {i085}, lasă-l să se răcorească puțin.",
+        "Amestecă untul cu {i126} și {i152}. Încorporează {i135} și {i090} până nu mai rămâne făină uscată.",
+        "Toarnă în tavă și coace 20–25 minute, până centrul este închegat și scobitoarea iese cu firimituri umede, nu aluat crud. Răcește înainte de tăiere."
+      ]
+    },
+    "r056": {
+      "steps": [
+        "Topește {i085} la foc mic, adaugă {i090} și amestecă un minut. Toarnă treptat {i144}, amestecând până sosul se îngroașă.",
+        "Umple {i093} cu {i068} și o parte din {i082}. Așază în tavă, acoperă cu sos și restul brânzei.",
+        "Coace la 200°C 10–15 minute până brânza se rumenește."
+      ]
+    },
+    "r057": {
+      "steps": [
+        "Taie {i012}, {i011}, {i007}, {i006} și {i002} cuburi; toacă {i013}.",
+        "Călește ceapa și ardeiul în {i146} 5 minute, adaugă vinetele și dovleceii și gătește încă 5 minute.",
+        "Pune roșiile, usturoiul, {i113} și {i110}; acoperă și fierbe 20–25 minute, până legumele sunt fragede."
+      ]
+    },
+    "r058": {
+      "steps": [
+        "Încinge cuptorul la 190°C. Feliază și spală bine {i014}, apoi călește-l în {i085} 5–7 minute.",
+        "Tapetează o formă cu {i102}. Bate {i152} cu {i151} și {i082} ras.",
+        "Pune prazul peste aluat, toarnă amestecul și coace 30–40 minute, până aluatul este rumen și umplutura complet închegată."
+      ]
+    },
+    "r059": {
+      "steps": [
+        "Taie {i093} felii și prăjește într-o tigaie uscată.",
+        "Freacă feliile cu {i013} curățat; rade {i007} într-un bol, fără coajă.",
+        "Distribuie roșiile peste pâine, adaugă {i146} și {i110} și servește."
+      ]
+    },
+    "r060": {
+      "steps": [
+        "Dezosează {i055} dacă este necesar și taie carnea bucăți; toacă {i006} și {i007}.",
+        "Rumenește puiul în {i146} 5–7 minute. Adaugă ardeiul, roșiile, {i020}, {i169}, {i087} și {i110}.",
+        "Toarnă {i150}, fierbe ușor 18–22 minute fără a amesteca excesiv, până orezul este fraged și puiul atinge 74°C."
+      ]
+    },
+    "r061": {
+      "steps": [
+        "Curăță {i001} și {i002} și taie felii subțiri. Gătește-le în {i146}, la foc mic, 12–15 minute, până cartofii sunt moi.",
+        "Bate {i152} cu {i110}; amestecă legumele scurse cu ouăle.",
+        "Toarnă în tigaie antiaderentă, gătește 4–6 minute, întoarce atent cu o farfurie și continuă până ouăle sunt complet închegate."
+      ]
+    },
+    "r062": {
+      "steps": [
+        "Taie {i093} felii și rumenește într-o tigaie uscată.",
+        "Unge pâinea caldă cu {i085}. Feliază {i082}.",
+        "Distribuie brânza peste pâine și servește imediat."
+      ]
+    },
+    "r063": {
+      "steps": [
+        "Curăță și taie {i001} și {i002}; fierbe în {i150} cu {i110} 15–20 minute.",
+        "Pasează supa cu blenderul conform instrucțiunilor aparatului. Taie {i009} fin și adaugă în supă.",
+        "Gătește separat {i067} conform etichetei până sunt complet făcuți; feliază și adaugă cu {i146}. Fierbe încă 8–10 minute."
+      ]
+    },
+    "r064": {
+      "steps": [
+        "Încălzește cuptorul la 200°C. Taie {i001} felii subțiri și {i002} rondele; pune în tavă cu o parte din {i146} și {i110}.",
+        "Coace 20 minute. Adaugă {i071}, {i013} tocat, {i141} și restul uleiului.",
+        "Coace încă 12–18 minute, până peștele atinge 63°C și cartofii sunt moi."
+      ]
+    },
+    "r067": {
+      "steps": [
+        "Feliază {i012}, unge cu o parte din {i146} și coace la 200°C 15–20 minute.",
+        "Călește {i002} în restul uleiului; adaugă {i059} și gătește până atinge 71°C. Pune {i137} și fierbe 10 minute.",
+        "Topește {i085}, adaugă {i090} și apoi treptat {i144}, amestecând până se îngroașă. Așază vinetele, carnea și sosul alb în straturi.",
+        "Coace la 190°C încă 20–25 minute până se rumenește."
+      ]
+    },
+    "r068": {
+      "steps": [
+        "Fierbe {i152} 10–12 minute, răcește-le în apă rece și curăță-le.",
+        "Taie {i093}, {i082} și {i008} în felii.",
+        "Distribuie ouăle și celelalte ingrediente pe farfurii."
+      ]
+    },
+    "r069": {
+      "steps": [
+        "Fierbe {i001} până sunt moi. Taie-i și asezonează cu {i147} și o parte din {i110}.",
+        "Bate ușor {i061} până au grosime uniformă; trece prin {i090}, {i152} bătute și {i094}.",
+        "Prăjește în {i145} până carnea atinge 63°C în centru, apoi lasă 3 minute la odihnă. Servește cu salata de cartofi."
+      ]
+    },
+    "r070": {
+      "steps": [
+        "Fierbe {i001} în apă până sunt moi, apoi scurge-i.",
+        "Toacă {i002}, călește în {i145} și adaugă {i142} scursă. Gătește 10–15 minute.",
+        "Gătește separat {i067} complet conform etichetei și servește cu varza și cartofii."
+      ]
+    },
+    "r071": {
+      "steps": [
+        "Gătește {i069} într-o tigaie până este complet făcut. Taie {i007} în jumătăți și rumenește-le în tigaie.",
+        "Încălzește {i106} scursă într-o crăticioară și prăjește {i093}.",
+        "Gătește {i152} până sunt complet închegate; distribuie toate componentele pe farfurii."
+      ]
+    },
+    "r072": {
+      "steps": [
+        "Încălzește cuptorul la 220°C. Taie {i001} bastonașe, amestecă cu {i145} și o parte din {i110}; coace 25–35 minute.",
+        "Trece {i071} prin {i090}, {i152} bătute și {i094}. Așază separat pe hârtie de copt.",
+        "Coace peștele 12–18 minute sau până atinge 63°C. Servește cu cartofii rumeniți."
+      ]
+    },
+    "r073": {
+      "steps": [
+        "Fierbe {i001}, scurge și pasează cu {i144} și {i085}.",
+        "Toacă {i002} și {i003}; gătește cu {i059} într-o tigaie până carnea atinge 71°C. Adaugă {i020} și {i138}; gătește încă 5 minute.",
+        "Pune umplutura într-un vas, acoperă cu piure și coace la 200°C 15–20 minute până se rumenește."
+      ]
+    },
+    "r074": {
+      "steps": [
+        "Taie {i065} cuburi, toacă {i002}. Călește ceapa în {i145} 5 minute.",
+        "Ia cratița de pe foc, adaugă {i112}, carnea, {i150} și {i110}. Fierbe acoperit la foc mic până carnea începe să se frăgezească.",
+        "Adaugă {i001} și {i006} tăiate cuburi și fierbe încă 20–25 minute, până cartofii și carnea sunt fragede."
+      ]
+    },
+    "r075": {
+      "steps": [
+        "Toacă {i002} și călește-o în {i145} 5 minute. Ia vasul de pe foc și adaugă {i112}.",
+        "Pune {i055}, {i150} și {i110}; fierbe acoperit 25–35 minute, până puiul atinge 74°C.",
+        "Amestecă {i079} cu {i090} și câteva linguri de sos cald. Toarnă în cratiță și fierbe ușor 3–5 minute."
+      ]
+    },
+    "r076": {
+      "steps": [
+        "Frământă {i090} cu {i150} și o parte din {i110}; lasă 15 minute acoperit.",
+        "Fierbe {i001} în apă, pasează-i și amestecă cu {i081}. Întinde aluatul, taie cercuri, umple și sigilează bine.",
+        "Fierbe găluștele în apă până ies la suprafață și aluatul este gătit. Călește {i002} în {i085} și servește deasupra."
+      ]
+    },
+    "r077": {
+      "steps": [
+        "Curăță {i022}, {i003} și {i002}, apoi taie cuburi mici.",
+        "Pune în {i150} cu {i110} și fierbe 25–35 minute, până sfecla este moale.",
+        "Adaugă {i147} și {i013} zdrobit. Mai fierbe 2 minute și servește."
+      ]
+    },
+    "r078": {
+      "steps": [
+        "Fierbe {i001} și pasează-i cu o parte din {i144} și {i085}.",
+        "Înmoaie {i094} în laptele rămas, amestecă cu {i060}, {i152} și {i110}. Formează chiftele și gătește până ating 71°C.",
+        "Adaugă {i151} în tigaie și fierbe ușor 3–5 minute, până sosul se îngroașă. Servește cu piure."
+      ]
+    },
+    "r079": {
+      "steps": [
+        "Fierbe {i001} în apă până sunt moi. Încinge cuptorul la 190°C.",
+        "Așază {i070} într-un vas cu {i110} și o parte din {i085}. Coace 12–18 minute, până atinge 63°C.",
+        "Servește somonul cu cartofii, untul rămas, {i116} tocat și felii din {i037}."
+      ]
+    },
+    "r080": {
+      "steps": [
+        "Taie {i006} cuburi și călește în {i146} 4 minute.",
+        "Adaugă {i007} tocate și {i110}; gătește 5–7 minute până sosul scade.",
+        "Sparge {i152} peste sos, amestecă ușor și gătește până ouăle sunt complet închegate."
+      ]
+    },
+    "r081": {
+      "steps": [
+        "Fierbe {i096} conform ambalajului; toacă {i002} și {i117}.",
+        "Amestecă {i059} cu ceapa, pătrunjelul, {i166} și {i110}. Formează chiftele alungite.",
+        "Gătește în {i146} într-o tigaie la foc mediu, întorcându-le, până ating 71°C. Servește cu bulgur."
+      ]
+    },
+    "r082": {
+      "steps": [
+        "Taie {i012} în jumătăți și unge cu o parte din {i146}. Coace la 190°C 15 minute.",
+        "Toacă {i002}, {i013} și {i007}; călește în uleiul rămas 8–10 minute cu {i110}.",
+        "Așază umplutura pe vinete și mai coace 20–25 minute până sunt moi. Presară {i117}."
+      ]
+    },
+    "r083": {
+      "steps": [
+        "Bate {i152} cu {i144}, apoi încorporează treptat {i090}. Amestecă până aluatul este omogen.",
+        "Încinge tigaia la foc mediu și unge-o treptat cu {i085}. Toarnă câte o porție de aluat.",
+        "Coace pe ambele părți până centrul este gătit; repetă și servește cu {i171}."
+      ]
+    },
+    "r084": {
+      "steps": [
+        "Taie {i001} bastonașe și coace pe hârtie de copt la 220°C 30–35 minute, întorcând la jumătate.",
+        "Topește {i085}, adaugă {i090} și amestecă 2 minute. Toarnă treptat {i150}, adaugă {i110} și {i111}, fierbe până sosul se îngroașă.",
+        "Pune {i082} cuburi peste cartofii fierbinți și toarnă sosul."
+      ]
+    },
+    "r085": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului. Scurge {i160}; taie {i063}, {i067}, {i002} și {i013}.",
+        "Gătește carnea și cârnații într-o cratiță la foc mediu până sunt complet făcuți; adaugă ceapa și usturoiul și amestecă 5 minute.",
+        "Pune fasolea, {i150} și {i110}; fierbe 20 minute, până carnea este fragedă. Servește cu orez."
+      ]
+    },
+    "r086": {
+      "steps": [
+        "Toacă {i002}, {i006} și {i007}. Călește ceapa și ardeiul în {i146} 5 minute.",
+        "Adaugă roșiile, {i176} și {i110}; fierbe ușor 5 minute. Pune {i071} tăiat bucăți.",
+        "Fierbe la foc mic 8–12 minute până peștele atinge 63°C. Adaugă suc din {i182} și {i167} tocat."
+      ]
+    },
+    "r087": {
+      "steps": [
+        "Gătește {i059} cu {i002} tocat, {i169} și {i110} până carnea atinge 71°C. Lasă umplutura să se răcorească.",
+        "Întinde {i102}, decupează cercuri, distribuie umplutura și sigilează marginile. Unge cu {i152} bătut.",
+        "Coace la 200°C 20–25 minute, până aluatul este rumen și complet copt."
+      ]
+    },
+    "r088": {
+      "steps": [
+        "Toacă {i117} și {i013}, amestecă cu {i147}, {i114} și o parte din {i146}.",
+        "Unge {i065} cu restul uleiului și asezonează cu {i110}. Gătește bucățile întregi de vită pe grătar sau tigaie până ating 63°C.",
+        "Lasă carnea 3 minute la odihnă și servește cu sosul chimichurri."
+      ]
+    },
+    "r089": {
+      "steps": [
+        "Taie {i001} bastonașe, unge cu o parte din {i145} și coace la 220°C 25–30 minute. Fierbe {i087} conform ambalajului.",
+        "Taie {i065} fâșii, {i002} și {i007} în bucăți. Încinge restul uleiului și gătește carnea bine.",
+        "Adaugă ceapa, roșiile, {i148} și {i147}; gătește 3–5 minute. Servește cu cartofii și orezul."
+      ]
+    },
+    "r090": {
+      "steps": [
+        "Unge {i055} cu {i146} și {i110}; coace la 200°C până ating 74°C, aproximativ 35–45 minute.",
+        "Fierbe {i087} conform ambalajului. Spală {i167}, curăță {i013} și stoarce {i182}.",
+        "Mixează verdeața, usturoiul și sucul de lime cu {i077}. Servește sosul rece lângă pui și orez."
+      ]
+    },
+    "r091": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului. Coace {i070} la 190°C 12–18 minute, până atinge 63°C.",
+        "Încălzește {i150}, oprește focul și dizolvă {i181} în apă.",
+        "Adaugă {i028} tocat în supa miso. Servește separat cu orezul și somonul."
+      ]
+    },
+    "r093": {
+      "steps": [
+        "Fierbe {i101} conform ambalajului. Scurge și taie {i109} cuburi; taie {i009} și {i003} fâșii.",
+        "Încinge {i178}, rumenește tofu 4–5 minute și adaugă legumele încă 4 minute.",
+        "Adaugă tăițeii scurși și {i148}; amestecă la foc mare 2 minute și servește."
+      ]
+    },
+    "r094": {
+      "steps": [
+        "Clătește {i087}; pune în {i150} cu {i125} ras și {i110}. Fierbe la foc mic 30–40 minute, amestecând periodic.",
+        "Taie {i054} cuburi mici și adaugă în terciul de orez.",
+        "Continuă fierberea până puiul atinge 74°C și orezul are consistență moale. Presară {i028} tocat."
+      ]
+    },
+    "r096": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului. Taie {i054}, {i006} și {i028}.",
+        "Încălzește {i145}; gătește puiul și ardeiul până puiul atinge 74°C.",
+        "Adaugă {i132}, {i148}, {i147} și ceapa verde; amestecă 2 minute. Servește cu orez."
+      ]
+    },
+    "r097": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului. Taie {i003} fâșii și spală {i017}.",
+        "Gătește legumele separat cu o parte din {i178}. Gătește {i059} până atinge 71°C, apoi {i152} până sunt complet închegate.",
+        "Distribuie orezul în boluri, adaugă carnea, legumele, ouăle, {i173} și restul uleiului."
+      ]
+    },
+    "r098": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului și scurge-l. Taie {i180} și {i028}.",
+        "Încinge {i178}, călește kimchi și ceapa 3 minute, adaugă orezul și gătește încă 3 minute.",
+        "Gătește {i152} separat până sunt complet închegate. Servește cu orezul fierbinte."
+      ]
+    },
+    "r099": {
+      "steps": [
+        "Amestecă {i157}, {i150}, {i123} și {i110} cu telul. Toacă {i002} și {i007} și încorporează.",
+        "Încinge o tigaie antiaderentă și unge-o treptat cu {i145}. Toarnă porții subțiri de aluat.",
+        "Coace 2–3 minute pe fiecare parte până sunt complet gătite; repetă cu aluatul rămas."
+      ]
+    },
+    "r101": {
+      "steps": [
+        "Fierbe {i154} conform ambalajului. Taie {i054} cuburi și toacă {i013} și {i125}.",
+        "Topește {i085}, călește usturoiul, ghimbirul și {i170} 30 secunde. Adaugă puiul și gătește 5 minute.",
+        "Adaugă {i137}, fierbe 10 minute, apoi pune {i151}. Continuă până puiul atinge 74°C și servește cu orez."
+      ]
+    },
+    "r102": {
+      "steps": [
+        "Fierbe {i087} conform ambalajului. Taie {i054}, {i006} și {i011} cuburi.",
+        "Încălzește {i172} cu puțin din {i176} într-o cratiță. Adaugă puiul și restul laptelui de cocos.",
+        "Fierbe 8 minute, adaugă legumele și continuă până sunt fragede și puiul atinge 74°C. Servește cu orez."
+      ]
+    },
+    "r103": {
+      "steps": [
+        "Pregătește {i156} conform ambalajului; scurge. Amestecă {i177}, {i126} și suc din {i182}.",
+        "Încinge {i145}; gătește {i076} până sunt opaci și fermi. Adaugă {i152} bătute și gătește complet.",
+        "Adaugă tăițeii și sosul, amestecă 2 minute, apoi presară {i132} tocate."
+      ]
+    },
+    "r104": {
+      "steps": [
+        "Pune {i150} la fiert cu {i002} și {i125} feliate. Adaugă {i054} și fierbe ușor până atinge 74°C.",
+        "Scoate puiul și taie-l fâșii. Pregătește separat {i156} conform ambalajului.",
+        "Asezonează supa cu {i177}, distribuie peste tăiței și pui, apoi adaugă suc din {i182} și {i167}."
+      ]
+    },
+    "r105": {
+      "steps": [
+        "Pregătește {i156} conform ambalajului și scurge. Taie {i109} cuburi și gătește în tigaie antiaderentă 5–7 minute.",
+        "Taie {i008} și {i003} fâșii. Amestecă legumele cu tăițeii și tofu.",
+        "Adaugă suc din {i182}, {i148} și {i132} tocate. Amestecă și servește."
+      ]
+    },
+    "r106": {
+      "steps": [
+        "Taie {i100} bucăți și rumenește în cuptor la 190°C 5–8 minute. Scurge și încălzește {i104}.",
+        "Amestecă {i078} cu {i174}, {i013} zdrobit și suc din {i037}.",
+        "Așază în boluri lipia crocantă, năutul cald și sosul de iaurt."
+      ]
+    },
+    "r107": {
+      "steps": [
+        "Pregătește {i096} conform ambalajului, scurge și lasă să se răcorească.",
+        "Toacă {i117}, {i007} și {i028}. Amestecă cu bulgurul.",
+        "Adaugă suc din {i037}, {i146} și {i110}. Amestecă și servește."
+      ]
+    },
+    "r108": {
+      "steps": [
+        "Clătește {i103} și fierbe cu aproximativ jumătate din {i150} 15 minute. Adaugă {i087} clătit, apa rămasă, {i166} și {i110}.",
+        "Fierbe acoperit la foc mic până lintea și orezul sunt moi; completează cu apă dacă este necesar.",
+        "Feliază {i002} și gătește în {i146} 15–20 minute, până se rumenește. Distribuie peste orez și linte."
+      ]
+    },
+    "r109": {
+      "steps": [
+        "Toacă {i003}, {i011} și {i002}; călește în {i146} 5 minute cu {i166} și {i123}.",
+        "Adaugă {i104} scurs și o parte din {i150}. Fierbe până legumele sunt moi.",
+        "Pregătește {i095} cu cantitatea de apă indicată pe ambalaj, folosind apa rămasă și completând dacă este necesar. Servește cu legumele."
+      ]
+    },
+    "r110": {
+      "steps": [
+        "Taie {i002} și {i003}. Rumenește {i055} în {i146} 5–7 minute.",
+        "Adaugă legumele, {i125}, {i123} și {i150}; acoperă și fierbe la foc mic 30–40 minute, până puiul atinge 74°C.",
+        "Adaugă {i141} și felii din {i037}, mai gătește 5 minute și servește."
+      ]
+    },
+    "r111": {
+      "steps": [
+        "Scurge și clătește {i106}. Încălzește într-o crăticioară cu puțină apă și {i166}, apoi zdrobește parțial.",
+        "Taie {i007}, stoarce {i037} și adaugă peste fasole împreună cu {i146}.",
+        "Încălzește {i100} într-o tigaie uscată și servește lângă fasole."
+      ]
+    },
+    "r112": {
+      "steps": [
+        "Fierbe separat {i087}, {i103} și {i088} conform ambalajelor, până sunt gătite. Scurge și încălzește {i104}.",
+        "Toacă {i013}; călește în o parte din {i145}, adaugă {i137} și {i147}; fierbe sosul 10 minute.",
+        "Feliază {i002}, rumenește în uleiul rămas. Așază orezul, lintea, pastele, năutul și sosul în straturi, apoi adaugă ceapa."
+      ]
+    },
+    "r114": {
+      "steps": [
+        "Gătește {i059} cu {i002} tocat până carnea atinge 71°C; adaugă {i090}, {i150} și {i175}. Fierbe până sosul se îngroașă și lasă să se răcorească.",
+        "Încălzește cuptorul la 200°C. Tapetează forme mici cu {i102}, pune umplutura, acoperă cu aluat și sigilează marginile.",
+        "Unge cu {i152} bătut și coace 25–30 minute până aluatul este rumen și complet copt."
       ]
     }
   }
