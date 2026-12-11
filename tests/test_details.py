@@ -9,7 +9,7 @@ class DetailTest(unittest.TestCase):
         self.recipes={r['id']:r for r in self.catalog['recipes']}
         self.details=json.loads((ROOT/'app/src/main/assets/detailed_recipes.json').read_text(encoding='utf-8'))['recipes']
     def test_details_reference_exact_ingredients(self):
-        self.assertEqual(len(self.details),22)
+        self.assertEqual(set(self.details),set(self.recipes))
         for rid,detail in self.details.items():
             r=self.recipes[rid]
             self.assertGreaterEqual(len(detail['steps']),3)
