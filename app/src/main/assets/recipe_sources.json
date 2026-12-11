@@ -1024,6 +1024,68 @@
       "publisher": "Good Food / Jane Hornby",
       "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Cantitățile garniturilor și sarea sunt aproximative; făina conține deja agenți de creștere.",
       "reference_nutrition": null
+    },
+    "r244": {
+      "url": "https://www.visitportugal.com/en/node/426033",
+      "publisher": "VisitPortugal",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Codul este cântărit după desărare; chiar și desărat poate avea mult sodiu. Masa fileurilor, măslinelor și uleiului este estimată. Metoda Culinary gătește peștele până la temperatura sigură.",
+      "reference_nutrition": null
+    },
+    "r245": {
+      "url": "https://www.visitportugal.com/en/content/traditional-portuguese-recipes-codfish-cakes",
+      "publisher": "VisitPortugal / Tourism and Hotel Business School of Lisbon",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Adaptare la cuptor a rețetei prăjite în ulei; două ouă în loc de patru. Această metodă nu a fost verificată practic. Nu este fără sare adăugată din cauza codului sărat.",
+      "reference_nutrition": null
+    },
+    "r246": {
+      "url": "https://www.visitportugal.com/en/content/traditional-portuguese-recipes-arroz-doce-rice-pudding",
+      "publisher": "VisitPortugal / Tourism and Hotel Business School of Lisbon",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Laptele original de 2 kg este convertit în aproximativ 1940 ml; porțiile, untul și condimentele sunt estimări. Coaja de lămâie se folosește doar la aromatizare, nu se consumă întreaga lămâie.",
+      "reference_nutrition": null
+    },
+    "r247": {
+      "url": "https://www.bbcgoodfood.com/recipes/beef-goulash-soup",
+      "publisher": "Good Food / Sara Buenfeld",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Rețetă de inspirație ungurească, nu gulaș tradițional identic. Sursa indică valori pentru trei porții; produsele folosite pot modifica valorile.",
+      "reference_nutrition": {
+        "kcal": 345,
+        "protein": 25,
+        "carbs": 28,
+        "fat": 12,
+        "fiber": 7,
+        "sodium_mg": 400
+      }
+    },
+    "r248": {
+      "url": "https://www.polishyourkitchen.com/polish-cucumber-salad-mizeria/",
+      "publisher": "Polish Your Kitchen / Anna",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa indică 2–3 porții; masa castravetelui și conversia smântânii sunt aproximative.",
+      "reference_nutrition": null
+    },
+    "r249": {
+      "url": "https://www.polishyourkitchen.com/cabbage-with-mushrooms-kapusta-z-grzybami/",
+      "publisher": "Polish Your Kitchen / Anna",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa recomandă opțional încă o gătire a doua zi; Culinary afișează prima gătire. Folosește numai ciuperci comestibile cumpărate din comerț. Varza murată conține sare.",
+      "reference_nutrition": null
+    },
+    "r250": {
+      "url": "https://www.bbcgoodfood.com/recipes/swedish-meatballs-beetroot-apple-salad",
+      "publisher": "Good Food / Sara Buenfeld",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Supa și smântâna sunt înlocuitori apropiați ai ingredientelor sursei. Gramajele legumelor sunt estimate. Valorile publicate sunt ale sursei, nu ale variantei Culinary.",
+      "reference_nutrition": {
+        "kcal": 337,
+        "protein": 32,
+        "carbs": 19,
+        "fat": 13,
+        "fiber": 5,
+        "sodium_mg": 320
+      }
+    },
+    "r251": {
+      "url": "https://www.bbcgoodfood.com/recipes/hasselback-potatoes",
+      "publisher": "Good Food / Anna Glover",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sarea din rețeta sursă este omisă intenționat; nu se declară zero sodiu. Gramajul usturoiului și rozmarinului este aproximativ.",
+      "reference_nutrition": null
     }
   }
 }
