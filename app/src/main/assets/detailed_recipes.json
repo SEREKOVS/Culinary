@@ -1462,6 +1462,76 @@
         "Spală și toacă {i007}, {i266}, {i002}, {i031} și {i117}. Feliază {i321}.",
         "Amestecă lintea cu {i244} gata fiert și răcit, legumele, măslinele, verdeața și {i320}. Păstrează la frigider până la servire."
       ]
+    },
+    "r205": {
+      "steps": [
+        "Fierbe {i323} conform ambalajului și scurge. Spală și taie {i266}, {i011}, {i012} și {i007} cuburi.",
+        "Încinge {i145}, călește {i002} și {i013} tocate. Adaugă ardeiul, dovlecelul și vinetele, gătește 10–12 minute, amestecând.",
+        "Pune roșiile, {i110}, {i111} și {i232}. Lasă câteva minute până legumele sunt moi. Combină cu pastele și presară {i082} ras."
+      ]
+    },
+    "r206": {
+      "steps": [
+        "Fierbe {i324} în apă conform ambalajului. Scurge pastele.",
+        "Topește {i332} într-o tigaie, adaugă {i002} tocată și gătește până se înmoaie. Scurge {i277} și mărunțește-l.",
+        "Pune pastele, somonul și {i007} tăiate cuburi în tigaie. Adaugă {i188}, {i117} și {i110}, amestecă și încălzește bine."
+      ]
+    },
+    "r207": {
+      "steps": [
+        "Încălzește cuptorul la 175°C. Dezgheață {i208} la frigider și scurge. Taie {i054} în felii uniforme.",
+        "Distribuie jumătate din {i248} într-un vas. Așază puiul și asezonează cu {i110} și {i111}. Acoperă cu restul sosului, spanacul și {i083} rasă.",
+        "Coace 30–40 minute până carnea atinge 74°C și brânza se rumenește ușor."
+      ]
+    },
+    "r208": {
+      "steps": [
+        "Fierbe {i325} conform ambalajului, folosind aproximativ 960 ml din {i150} pentru cantitatea de bază. Scurge.",
+        "Amestecă {i326}, {i148} și apa rămasă, încălzește la foc mic până se omogenizează. Taie {i054} fâșii; gătește în {i145} până atinge 74°C.",
+        "Adaugă {i187}, {i125} tocat, {i003} feliați și {i009} tăiată fin. Gătește până legumele sunt ușor crocante. Încorporează {i028}, tăițeii și sosul."
+      ]
+    },
+    "r209": {
+      "steps": [
+        "Fierbe {i281} conform ambalajului. Rumenește separat {i129} într-o tigaie uscată, la foc moderat.",
+        "Amestecă {i126}, {i193} și {i283}. Încinge {i145}, adaugă {i015} în buchețele și {i013} tocat; gătește până broccoli este fraged.",
+        "Adaugă {i222} cuburi și încălzește la 74°C. Încorporează pastele scurse și sosul, apoi presară susanul."
+      ]
+    },
+    "r210": {
+      "steps": [
+        "Scurge și presează {i327}, apoi mărunțește-l cu furculița. Dezgheață și scurge {i208}.",
+        "Călește {i002} și {i006} cuburi în {i145} aproximativ 5–7 minute. Adaugă spanacul, {i197}, {i110} și {i111}.",
+        "Încorporează tofu și încălzește complet, amestecând. Presară {i162} ras și servește cald."
+      ]
+    },
+    "r211": {
+      "steps": [
+        "Încălzește {i255}. Curăță {i027}, taie vârfurile și rondelează tulpinile fragede. Fierbe vârfurile un minut în supă și scoate-le.",
+        "Călește {i002} în {i146} și jumătate din {i332}. Adaugă rondelele de sparanghel și {i153}, amestecă 2–3 minute.",
+        "Toarnă supa fierbinte în tranșe mici, amestecând până orezul este cremos și fraged, aproximativ 18–22 minute. Adaugă vârfurile, untul rămas și {i084}. Servește imediat."
+      ]
+    },
+    "r212": {
+      "steps": [
+        "Într-o tigaie adâncă, încălzește {i002} tocată cu puțin din {i150}, până se înmoaie. Adaugă apa rămasă, {i227}, {i114}, {i126}, {i197}, {i124} și {i111}.",
+        "Când lichidul fierbe, adaugă {i089} rupte în jumătăți. Fierbe acoperit 10–15 minute, amestecând periodic și completând cu puțină apă dacă este necesar.",
+        "Adaugă {i328} deja gătiți în ultimele minute, încălzește complet la 74°C. Distribuie în porții și presară {i084} ras."
+      ]
+    },
+    "r213": {
+      "steps": [
+        "Spală {i331}, {i019}, {i003}, taie bucăți subțiri. Toacă {i013} și {i125}.",
+        "Încinge {i145} într-o tigaie adâncă. Gătește legumele cu usturoiul, ghimbirul și {i110} câteva minute.",
+        "Adaugă {i330} cuburi și {i126}; gătește până curcanul este încălzit la 74°C. Încălzește separat {i244} până aburește peste tot. Servește imediat."
+      ]
+    },
+    "r214": {
+      "steps": [
+        "Taie {i054} fâșii și rumenește-le în {i145} până ating 74°C. Adaugă {i009} tăiată fin și gătește aproximativ 2 minute.",
+        "Amestecă separat {i309}, {i329}, {i197}, {i150} rece și {i193}, fără cocoloașe.",
+        "Toarnă sosul în tigaie, amestecă și fierbe scurt până se îngroașă. Împarte în porții egale și servește cald."
+      ]
     }
   }
 }
