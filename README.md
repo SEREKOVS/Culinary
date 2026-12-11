@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.12.0-dev
+## v0.13.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -72,3 +72,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.12 — mic dejun, cereale integrale și leguminoase
 157 rețete, 255 ingrediente, 1061 legături; 31 rețete cu surse documentate (10 noi din NHLBI, USDA Standardized Recipes Project și Nutrition.gov). Sursele publicate au porții diferite: valorile originale sunt separate și nu reprezintă analiza adaptării. Rețetele necesită verificare practică; conversiile sunt aproximative. Explorarea catalogului nu mai modifică preferințele meniului, afișează numărul rezultatelor și încarcă câte 30 de carduri. 29 fotografii configurate (3 noi din Commons, licențe și autori verificați), importul poate eșua; imaginile sunt ilustrative. 15 mapări USDA suplimentare, acoperirea efectivă depinde de import. Obiectivul de 500 de rețete și fotografierea integrală nu sunt atinse. Nu se modifică abonamentul.
+
+## v0.13 — varietăți de legume și măsline
+163 rețete, 266 ingrediente, 1118 asocieri; 37 rețete cu surse documentate. Șase adaptări NIH/USDA: dovlecei cu cheddar, fusilli integrale cu năut, tocăniță de dovlecei galbeni, supă butternut cu mere, farfalle cu dovlecel și salată de zece legume. Dovlecel verde/zucchini și galben, măsline verzi și Kalamata (Kalamata disponibilă în catalog, fără rețetă dedicată), ingrediente de cereale integrale și condimente. Măslinele în saramură nu sunt clasificate fără sare adăugată. Excluderea dovlecelului generic acoperă și galbenul; excluderea măslinelor generice acoperă variantele negre/verzi/Kalamata. Prima rețetă dedicată microundelor. 30 fotografii configurate (una nouă CC BY-SA 3.0), disponibilitatea efectivă depinde de build. Opt mapări USDA candidate suplimentare. Adaptările sunt aproximative și netestate practic. Nu se modifică abonamentul; catalogul și fotografiile rămân incomplete față de obiectiv.
