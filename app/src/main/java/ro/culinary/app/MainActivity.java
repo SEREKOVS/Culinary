@@ -114,7 +114,7 @@ public class MainActivity extends Activity {
   LinearLayout actions=row();actions.addView(action("Calendar",false,this::calendarOverview),new LinearLayout.LayoutParams(0,-2,1));gapHorizontal(actions,8);actions.addView(action("Istoric",false,this::showHistory),new LinearLayout.LayoutParams(0,-2,1));body.addView(actions);gap(body,14);
  }
  private String cookingKey(){return activeRecipe==null?"":"cook_"+activeRecipe.optString("id");}
- private void persistCooking(){if(activeRecipe!=null)prefs.edit().putInt(cookingKey()+"_step",cookIndex).putBoolean(cookingKey()+"_started",cooking).putInt(cookingKey()+"_portions",detailPeople).putStringSet(cookingKey()+"_ingredients",new HashSet<>(preparedIngredients)).apply();}
+ private void persistCooking(){if(activeRecipe!=null)prefs.edit().putInt(cookingKey()+"_step",cookIndex) .putBoolean(cookingKey()+"_started",cooking||prefs.getBoolean(cookingKey()+"_started",false)).putInt(cookingKey()+"_portions",detailPeople).putStringSet(cookingKey()+"_ingredients",new HashSet<>(preparedIngredients)).apply();}
  private void stopCookingTick(){if(cookingTick!=null){uiHandler.removeCallbacks(cookingTick);cookingTick=null;}}
  private void keepScreenAwake(boolean enabled){if(enabled)getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);else getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);}
  private void cookingTimer(LinearLayout parent){
@@ -261,7 +261,7 @@ public class MainActivity extends Activity {
    });}
   });
  }
- private void regenerate(){work(false,()->{generate();reportStage(false,2);prepareBasket();savePlan();},this::showMenuConfirmation);}
+ private void regenerate(){work(false,()->{generate();reportStage(false,2);prepareBasket();dayIndex=0;prefs.edit().putLong("planStartDate",System.currentTimeMillis()).putInt("lastDayIndex",0).apply();savePlan();},this::showMenuConfirmation);}
  private void showMenuConfirmation(){
   menuConfirmation=true;mainScroll=null;LinearLayout screen=col();screen.setBackgroundColor(CREAM);applyInsets(screen);screen.setGravity(Gravity.CENTER);screen.setPadding(dp(24),dp(20),dp(24),dp(20));ScrollView sc=new ScrollView(this);sc.setFillViewport(true);LinearLayout inner=col();inner.setGravity(Gravity.CENTER);inner.setPadding(dp(22),dp(22),dp(22),dp(22));sc.addView(inner,new ScrollView.LayoutParams(-1,-1));screen.addView(sc,new LinearLayout.LayoutParams(-1,0,1));
   ImageView brand=new ImageView(this);brand.setImageResource(R.drawable.ic_culinary);inner.addView(brand,new LinearLayout.LayoutParams(dp(60),dp(60)));gap(inner,20);
@@ -271,6 +271,8 @@ public class MainActivity extends Activity {
   button(inner,"Descoperă meniul",true,()->{menuConfirmation=false;tab=2;render();});button(inner,"Vezi cumpărăturile",false,()->{menuConfirmation=false;tab=3;render();});if(!full)button(inner,"Ajustează preferințele",false,()->{menuConfirmation=false;restartSetup();});setContentView(screen);screen.requestApplyInsets();haptic(check);pop(check);enter(metrics,8);
  }
  private void prepareBasket(){cachedBasketPlan=new ArrayList<>(plan);cachedBasketPeople=people;cachedBasket=computeAggregate(plan);}
+ @Override protected void onPause(){if(!busy){if(activeRecipe!=null)persistCooking();stopCookingTick();}super.onPause();}
+ @Override protected void onResume(){super.onResume();if(!busy&&cooking&&activeRecipe!=null)renderRecipe();}
  @Override protected void onDestroy(){stopCookingTick();keepScreenAwake(false);uiHandler.removeCallbacksAndMessages(null);clearLoading();imageTargets.clear();imageWorker.shutdownNow();worker.shutdownNow();super.onDestroy();}
 
 
@@ -615,7 +617,7 @@ public class MainActivity extends Activity {
   list.setOnItemClickListener((parent,view,position,id)->{haptic(view);planSlots[slot]=choices.get(position).optString("id");plan.clear();for(String r:planSlots)if(r!=null)plan.add(r);checked.retainAll(aggregate(plan).keySet());prepareBasket();savePlan();dialog[0].dismiss();render();notifyUser("Masa a fost actualizată");});dialog[0]=sheet("Schimbă "+mealLabels[slot%mealLabels.length].toLowerCase(Locale.ROOT),content);
  }
  void savePlan(){
-  JSONArray a=new JSONArray();for(String id:planSlots)a.put(id==null?JSONObject.NULL:id);boolean changed=!a.toString().equals(prefs.getString("manualPlan",""))||!planKey().equals(prefs.getString("planKey",""));SharedPreferences.Editor editor=prefs.edit().putString("manualPlan",a.toString()).putString("planKey",planKey());if(!prefs.contains("planStartDate")||!planKey().equals(prefs.getString("planKey","")))editor.putLong("planStartDate",System.currentTimeMillis());editor.apply();archiveCurrentPlan(a);saveShoppingChecks();
+  JSONArray a=new JSONArray();for(String id:planSlots)a.put(id==null?JSONObject.NULL:id);SharedPreferences.Editor editor=prefs.edit().putString("manualPlan",a.toString()).putString("planKey",planKey());if(!prefs.contains("planStartDate")||!planKey().equals(prefs.getString("planKey","")))editor.putLong("planStartDate",System.currentTimeMillis());editor.apply();archiveCurrentPlan(a);saveShoppingChecks();
  }
  String planKey(){return store+"|"+budget+"|"+people+"|"+days+"|"+goal+"|"+diet+"|"+new TreeSet<>(selected)+"|"+new TreeSet<>(priorities)+"|"+new TreeSet<>(avoid)+"|"+cookLimit+"|"+repeatMode+"|"+new TreeSet<>(equipment)+"|"+new TreeSet<>(preferredIngredients)+"|"+new TreeSet<>(excludedIngredients)+"|"+adultProfile+"|"+targetKcal+"|"+targetProtein+"|"+demo+"|"+mealsPerDay+"|v23";}
  boolean restorePlan(){if(!setupDone||!planKey().equals(prefs.getString("planKey","")))return false;try{return applySavedSlots(new JSONArray(prefs.getString("manualPlan","[]")));}catch(JSONException ignored){return false;}}
@@ -696,7 +698,7 @@ public class MainActivity extends Activity {
    ArrayList<String> steps=stepsOf(r);cookIndex=Math.max(0,Math.min(cookIndex,steps.size()-1));
    LinearLayout step=card(l);step.addView(text("PASUL "+(cookIndex+1)+" DIN "+steps.size(),13,GREEN,true));gap(step,8);ProgressBar cookingProgress=new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);cookingProgress.setMax(steps.size());cookingProgress.setProgress(cookIndex+1);cookingProgress.setProgressTintList(android.content.res.ColorStateList.valueOf(GREEN));step.addView(cookingProgress,new LinearLayout.LayoutParams(-1,dp(6)));gap(step,12);step.addView(text(steps.get(cookIndex),22,DARK,true));gap(step,15);note(step,"Respectă instrucțiunile de siguranță alimentară și verifică etichetele produselor.");
    persistCooking();cookingTimer(l);if(cookIndex>0)button(l,"← Pasul anterior",false,()->{cookIndex--;persistCooking();renderRecipe();});
-   bottomRecipeButton(cookIndex+1<steps.size()?"Următorul pas  →":"Gata, am terminat!",()->{if(cookIndex+1<steps.size()){cookIndex++;persistCooking();renderRecipe();}else{cooking=false;cookIndex=0;preparedIngredients.clear();prefs.edit().remove(cookingKey()+"_deadline").apply();persistCooking();detailTab=1;renderRecipe();notifyUser("Ai terminat rețeta");}});
+   bottomRecipeButton(cookIndex+1<steps.size()?"Următorul pas  →":"Gata, am terminat!",()->{if(cookIndex+1<steps.size()){cookIndex++;persistCooking();renderRecipe();}else{cooking=false;cookIndex=0;preparedIngredients.clear();prefs.edit().remove(cookingKey()+"_deadline").putBoolean(cookingKey()+"_started",false).apply();persistCooking();detailTab=1;renderRecipe();notifyUser("Ai terminat rețeta");}});
    return;
   }
   LinearLayout tabsRow=row();String[] labels={"Ingrediente","Pași","Nutriție"};
