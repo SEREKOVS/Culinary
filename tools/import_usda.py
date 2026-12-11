@@ -8,6 +8,12 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i311':(['Spices, pepper, red or cayenne'],1),
+'i312':(['Brussels sprouts, raw'],1),
+'i314':(['Sugars, brown'],1),
+'i315':(['Spices, mustard seed, ground'],1),
+'i318':(['Pasta, cooked, enriched, without added salt'],1),
+
 'i301':(['Soy protein, textured, dry'],1),
 'i305':(['Plums, dried (prunes), uncooked'],1),
 'i309':(['Cornstarch'],1),
