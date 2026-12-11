@@ -2374,6 +2374,90 @@
       "category": "fructe",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i340",
+      "name": "linte roșie uscată, decorticată",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i341",
+      "name": "ardei Alep măcinat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i342",
+      "name": "bulgur fin uscat",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i343",
+      "name": "pastă turcească de ardei roșu (biber salçası)",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i344",
+      "name": "sumac măcinat fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i345",
+      "name": "melasă de rodie",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i346",
+      "name": "ienibahar măcinat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i347",
+      "name": "dovleac butternut proaspăt",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i348",
+      "name": "chutney de mango",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": "muștar posibil"
+    },
+    {
+      "id": "i349",
+      "name": "pâine naan",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten;lapte posibil"
+    },
+    {
+      "id": "i350",
+      "name": "ardei serrano proaspăt",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i351",
+      "name": "linte brună uscată",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -12033,6 +12117,526 @@
         {
           "id": "i130",
           "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r225",
+      "title": "Supă turcească de linte roșie (Mercimek çorbası)",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 40,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "tr",
+      "ingredients": [
+        {
+          "id": "i146",
+          "quantity": 75
+        },
+        {
+          "id": "i002",
+          "quantity": 110
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i001",
+          "quantity": 180
+        },
+        {
+          "id": "i138",
+          "quantity": 32
+        },
+        {
+          "id": "i236",
+          "quantity": 1440
+        },
+        {
+          "id": "i341",
+          "quantity": 4
+        },
+        {
+          "id": "i166",
+          "quantity": 2
+        },
+        {
+          "id": "i168",
+          "quantity": 1
+        },
+        {
+          "id": "i340",
+          "quantity": 200
+        },
+        {
+          "id": "i037",
+          "quantity": 100
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r226",
+      "title": "Chiftele turcești de linte și bulgur (Mercimek köftesi)",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 50,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "tr",
+      "ingredients": [
+        {
+          "id": "i150",
+          "quantity": 720
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i002",
+          "quantity": 220
+        },
+        {
+          "id": "i138",
+          "quantity": 16
+        },
+        {
+          "id": "i343",
+          "quantity": 16
+        },
+        {
+          "id": "i340",
+          "quantity": 160
+        },
+        {
+          "id": "i342",
+          "quantity": 130
+        },
+        {
+          "id": "i028",
+          "quantity": 60
+        },
+        {
+          "id": "i117",
+          "quantity": 30
+        },
+        {
+          "id": "i166",
+          "quantity": 3
+        },
+        {
+          "id": "i341",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        },
+        {
+          "id": "i111",
+          "quantity": 0.5
+        },
+        {
+          "id": "i018",
+          "quantity": 100
+        },
+        {
+          "id": "i037",
+          "quantity": 100
+        }
+      ]
+    },
+    {
+      "id": "r227",
+      "title": "Fattoush libanez cu lipie crocantă și sumac",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 25,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "lb",
+      "ingredients": [
+        {
+          "id": "i246",
+          "quantity": 120
+        },
+        {
+          "id": "i146",
+          "quantity": 125
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i344",
+          "quantity": 6
+        },
+        {
+          "id": "i239",
+          "quantity": 200
+        },
+        {
+          "id": "i008",
+          "quantity": 300
+        },
+        {
+          "id": "i007",
+          "quantity": 400
+        },
+        {
+          "id": "i028",
+          "quantity": 75
+        },
+        {
+          "id": "i023",
+          "quantity": 90
+        },
+        {
+          "id": "i117",
+          "quantity": 60
+        },
+        {
+          "id": "i272",
+          "quantity": 20
+        },
+        {
+          "id": "i188",
+          "quantity": 40
+        },
+        {
+          "id": "i345",
+          "quantity": 15
+        },
+        {
+          "id": "i120",
+          "quantity": 0.65
+        },
+        {
+          "id": "i346",
+          "quantity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "r228",
+      "title": "Cartofi grecești cu lămâie, usturoi și parmezan",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 65,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "gr",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 1200
+        },
+        {
+          "id": "i013",
+          "quantity": 24
+        },
+        {
+          "id": "i146",
+          "quantity": 65
+        },
+        {
+          "id": "i188",
+          "quantity": 40
+        },
+        {
+          "id": "i236",
+          "quantity": 300
+        },
+        {
+          "id": "i084",
+          "quantity": 45
+        },
+        {
+          "id": "i117",
+          "quantity": 30
+        },
+        {
+          "id": "i112",
+          "quantity": 2.5
+        },
+        {
+          "id": "i124",
+          "quantity": 1
+        },
+        {
+          "id": "i114",
+          "quantity": 1
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r229",
+      "title": "Dhal de linte roșie cu dovleac butternut",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 55,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "in",
+      "ingredients": [
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i002",
+          "quantity": 110
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i168",
+          "quantity": 2
+        },
+        {
+          "id": "i166",
+          "quantity": 2
+        },
+        {
+          "id": "i123",
+          "quantity": 2
+        },
+        {
+          "id": "i311",
+          "quantity": 1
+        },
+        {
+          "id": "i347",
+          "quantity": 400
+        },
+        {
+          "id": "i139",
+          "quantity": 400
+        },
+        {
+          "id": "i236",
+          "quantity": 1200
+        },
+        {
+          "id": "i348",
+          "quantity": 25
+        },
+        {
+          "id": "i340",
+          "quantity": 300
+        },
+        {
+          "id": "i167",
+          "quantity": 20
+        },
+        {
+          "id": "i349",
+          "quantity": 240
+        }
+      ]
+    },
+    {
+      "id": "r230",
+      "title": "Tarka dhal cu roșii și garam masala",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 80,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "in",
+      "ingredients": [
+        {
+          "id": "i340",
+          "quantity": 200
+        },
+        {
+          "id": "i150",
+          "quantity": 1000
+        },
+        {
+          "id": "i110",
+          "quantity": 1
+        },
+        {
+          "id": "i145",
+          "quantity": 30
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i123",
+          "quantity": 0.6
+        },
+        {
+          "id": "i170",
+          "quantity": 1
+        },
+        {
+          "id": "i167",
+          "quantity": 8
+        },
+        {
+          "id": "i007",
+          "quantity": 100
+        }
+      ]
+    },
+    {
+      "id": "r231",
+      "title": "Tacos vegetale cu linte brună și ardei",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 45,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i145",
+          "quantity": 10
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i006",
+          "quantity": 75
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i351",
+          "quantity": 96
+        },
+        {
+          "id": "i206",
+          "quantity": 10
+        },
+        {
+          "id": "i166",
+          "quantity": 2
+        },
+        {
+          "id": "i114",
+          "quantity": 0.5
+        },
+        {
+          "id": "i236",
+          "quantity": 300
+        },
+        {
+          "id": "i099",
+          "quantity": 120
+        }
+      ]
+    },
+    {
+      "id": "r232",
+      "title": "Salsa mexicană Pico de Gallo",
+      "meal": "sos",
+      "servings": 8,
+      "minutes": 15,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i007",
+          "quantity": 360
+        },
+        {
+          "id": "i002",
+          "quantity": 40
+        },
+        {
+          "id": "i350",
+          "quantity": 6
+        },
+        {
+          "id": "i167",
+          "quantity": 15
+        },
+        {
+          "id": "i189",
+          "quantity": 30
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        }
+      ]
+    },
+    {
+      "id": "r233",
+      "title": "Cremă de năut cu iaurt, fără tahini",
+      "meal": "sos",
+      "servings": 8,
+      "minutes": 10,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "lb",
+      "ingredients": [
+        {
+          "id": "i201",
+          "quantity": 255
+        },
+        {
+          "id": "i188",
+          "quantity": 30
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        },
+        {
+          "id": "i199",
+          "quantity": 120
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        },
+        {
+          "id": "i166",
+          "quantity": 1
         }
       ]
     }
