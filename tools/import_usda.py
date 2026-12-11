@@ -8,6 +8,13 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i323':(['Pasta, dry, enriched'],1),
+'i324':(['Pasta, whole-wheat, dry'],1),
+'i326':(['Peanut butter, smooth style, without salt'],1),
+'i329':(['Spices, ginger, ground'],1),
+'i331':(['Cabbage, chinese (pak-choi), raw'],1),
+'i332':(['Butter, without salt'],1),
+
 'i311':(['Spices, pepper, red or cayenne'],1),
 'i312':(['Brussels sprouts, raw'],1),
 'i314':(['Sugars, brown'],1),
