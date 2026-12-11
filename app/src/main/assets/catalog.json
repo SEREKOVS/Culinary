@@ -2549,6 +2549,90 @@
       "category": "carne",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i365",
+      "name": "cod sărat, desărat și scurs",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i366",
+      "name": "nap alb",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i367",
+      "name": "varză portugheză cu frunze (couve)",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i368",
+      "name": "orez Carolino",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i369",
+      "name": "scorțișoară baton",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i370",
+      "name": "gălbenuș de ou lichid",
+      "category": "oua",
+      "unit": "g",
+      "allergens": "ouă"
+    },
+    {
+      "id": "i371",
+      "name": "ulei de rapiță",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i372",
+      "name": "hribi uscați comercial",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i373",
+      "name": "carne tocată de porc slabă 5%",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i374",
+      "name": "sfeclă roșie fiartă fără sare",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i375",
+      "name": "ciuperci brune champignon",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i376",
+      "name": "ienibahar boabe",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -13232,6 +13316,426 @@
         {
           "id": "i360",
           "quantity": 80
+        }
+      ]
+    },
+    {
+      "id": "r244",
+      "title": "Bacalhau com Todos – cod cu legume și ouă",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 50,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "pt",
+      "ingredients": [
+        {
+          "id": "i365",
+          "quantity": 600
+        },
+        {
+          "id": "i152",
+          "quantity": 4
+        },
+        {
+          "id": "i366",
+          "quantity": 200
+        },
+        {
+          "id": "i001",
+          "quantity": 300
+        },
+        {
+          "id": "i367",
+          "quantity": 500
+        },
+        {
+          "id": "i312",
+          "quantity": 300
+        },
+        {
+          "id": "i003",
+          "quantity": 200
+        },
+        {
+          "id": "i028",
+          "quantity": 60
+        },
+        {
+          "id": "i141",
+          "quantity": 40
+        },
+        {
+          "id": "i117",
+          "quantity": 8
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i150",
+          "quantity": 2500
+        }
+      ]
+    },
+    {
+      "id": "r245",
+      "title": "Pastéis de bacalhau – chiftele de cod și cartofi la cuptor",
+      "meal": "cina",
+      "servings": 3,
+      "minutes": 65,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "pt",
+      "ingredients": [
+        {
+          "id": "i365",
+          "quantity": 250
+        },
+        {
+          "id": "i001",
+          "quantity": 200
+        },
+        {
+          "id": "i002",
+          "quantity": 60
+        },
+        {
+          "id": "i117",
+          "quantity": 8
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        },
+        {
+          "id": "i226",
+          "quantity": 0.3
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r246",
+      "title": "Arroz doce – budincă portugheză de orez cu lămâie",
+      "meal": "desert",
+      "servings": 12,
+      "minutes": 65,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "pt",
+      "ingredients": [
+        {
+          "id": "i368",
+          "quantity": 300
+        },
+        {
+          "id": "i126",
+          "quantity": 350
+        },
+        {
+          "id": "i144",
+          "quantity": 1940
+        },
+        {
+          "id": "i370",
+          "quantity": 120
+        },
+        {
+          "id": "i150",
+          "quantity": 600
+        },
+        {
+          "id": "i332",
+          "quantity": 14
+        },
+        {
+          "id": "i037",
+          "quantity": 100
+        },
+        {
+          "id": "i369",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 0.5
+        },
+        {
+          "id": "i120",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r247",
+      "title": "Supă gulaș de vită cu cartof dulce",
+      "meal": "pranz",
+      "servings": 3,
+      "minutes": 75,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "hu",
+      "ingredients": [
+        {
+          "id": "i371",
+          "quantity": 15
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i065",
+          "quantity": 200
+        },
+        {
+          "id": "i121",
+          "quantity": 2
+        },
+        {
+          "id": "i169",
+          "quantity": 5
+        },
+        {
+          "id": "i139",
+          "quantity": 400
+        },
+        {
+          "id": "i352",
+          "quantity": 600
+        },
+        {
+          "id": "i025",
+          "quantity": 250
+        },
+        {
+          "id": "i266",
+          "quantity": 150
+        },
+        {
+          "id": "i077",
+          "quantity": 150
+        },
+        {
+          "id": "i117",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r248",
+      "title": "Mizeria – salată poloneză de castraveți și smântână",
+      "meal": "garnitura",
+      "servings": 3,
+      "minutes": 15,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "pl",
+      "ingredients": [
+        {
+          "id": "i008",
+          "quantity": 300
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i295",
+          "quantity": 150
+        },
+        {
+          "id": "i116",
+          "quantity": 4
+        },
+        {
+          "id": "i188",
+          "quantity": 10
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        }
+      ]
+    },
+    {
+      "id": "r249",
+      "title": "Kapusta z grzybami – varză poloneză cu ciuperci",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 105,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "pl",
+      "ingredients": [
+        {
+          "id": "i372",
+          "quantity": 20
+        },
+        {
+          "id": "i009",
+          "quantity": 500
+        },
+        {
+          "id": "i119",
+          "quantity": 0.6
+        },
+        {
+          "id": "i296",
+          "quantity": 0.6
+        },
+        {
+          "id": "i376",
+          "quantity": 0.8
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        },
+        {
+          "id": "i142",
+          "quantity": 500
+        },
+        {
+          "id": "i375",
+          "quantity": 600
+        },
+        {
+          "id": "i332",
+          "quantity": 42
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i138",
+          "quantity": 32
+        },
+        {
+          "id": "i150",
+          "quantity": 600
+        }
+      ]
+    },
+    {
+      "id": "r250",
+      "title": "Chiftele suedeze de porc cu dovlecel și salată de sfeclă",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 45,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "se",
+      "ingredients": [
+        {
+          "id": "i373",
+          "quantity": 500
+        },
+        {
+          "id": "i011",
+          "quantity": 100
+        },
+        {
+          "id": "i002",
+          "quantity": 120
+        },
+        {
+          "id": "i116",
+          "quantity": 16
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i371",
+          "quantity": 15
+        },
+        {
+          "id": "i307",
+          "quantity": 1
+        },
+        {
+          "id": "i236",
+          "quantity": 300
+        },
+        {
+          "id": "i194",
+          "quantity": 30
+        },
+        {
+          "id": "i033",
+          "quantity": 180
+        },
+        {
+          "id": "i186",
+          "quantity": 100
+        },
+        {
+          "id": "i117",
+          "quantity": 16
+        },
+        {
+          "id": "i228",
+          "quantity": 10
+        },
+        {
+          "id": "i188",
+          "quantity": 15
+        },
+        {
+          "id": "i374",
+          "quantity": 320
+        }
+      ]
+    },
+    {
+      "id": "r251",
+      "title": "Cartofi suedezi Hasselback cu rozmarin, fără sare adăugată",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 75,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "se",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 1500
+        },
+        {
+          "id": "i371",
+          "quantity": 60
+        },
+        {
+          "id": "i013",
+          "quantity": 12
+        },
+        {
+          "id": "i306",
+          "quantity": 5
         }
       ]
     }
