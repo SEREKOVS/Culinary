@@ -100,9 +100,9 @@ public class MainActivity extends Activity {
  }
  private void refreshCurrent(){
   if(busy||!setupDone||menuConfirmation||activeRecipe!=null)return;
-  if(tab==0||tab==2){revision++;regenerate();return;}
+  if(tab==0||tab==2){prepareBasket();render();notifyUser("Meniul salvat a fost reîmprospătat");return;}
   if(tab==1){exploreLimit=30;render();notifyUser("Catalog local actualizat");return;}
-  if(tab==3){loadPrices();prepareBasket();render();notifyUser("Lista locală actualizată");}
+  if(tab==3){prepareBasket();render();notifyUser("Lista locală actualizată");}
  }
  @Override public boolean dispatchTouchEvent(android.view.MotionEvent e){
   int action=e.getActionMasked();
@@ -591,7 +591,7 @@ public class MainActivity extends Activity {
   list.post(()->renderBatch(list,skeleton,epoch,end));
  }
  private void renderBatch(LinearLayout list,LinearLayout skeleton,int epoch,int end){
-  if(epoch!=resultEpoch||list!=exploreResults||isDestroyed()||isFinishing())return;
+  if(epoch!=resultEpoch||list!=exploreResults||!list.isAttachedToWindow()||isDestroyed()||isFinishing())return;
   list.removeView(skeleton);int stop=Math.min(end,renderedResults+5);while(renderedResults<stop)recipeCard(list,visibleResults.get(renderedResults++));
   if(renderedResults<end){list.postOnAnimation(()->renderBatch(list,skeleton,epoch,end));return;}
   batchingResults=false;if(renderedResults<visibleResults.size()){TextView more=action("Încarcă mai multe rețete ↓",false,()->appendResults(list));more.setTag("moreRecipes");list.addView(more);}
