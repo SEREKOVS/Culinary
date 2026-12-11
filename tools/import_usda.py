@@ -8,6 +8,12 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i366':(['Turnips, raw'],1),
+'i370':(['Egg, yolk, raw, fresh'],1),
+'i371':(['Oil, canola'],0.92),
+'i374':(['Beets, cooked, boiled, drained, without salt'],1),
+'i375':(['Mushrooms, brown, italian, or crimini, raw'],1),
+
 'i353':(['Bread, french or vienna (includes sourdough)'],1),
 'i354':(['Cheese, gruyere'],1),
 'i355':(['Vinegar, red wine'],1.01),
