@@ -8,6 +8,15 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i185':(['Fish, tilapia, raw'],1),'i186':(['Onions, red, raw'],1),
+'i188':(['Lemon juice, raw'],1.03),'i189':(['Lime juice, raw'],1.03),
+'i192':(['Mushrooms, shiitake, raw'],1),'i195':(['Spices, dill weed, dried'],1),
+'i197':(['Spices, garlic powder'],1),'i198':(['Celery, raw'],1),
+'i199':(['Yogurt, plain, skim milk'],1),
+'i200':(['Fish, tuna, fresh, yellowfin, raw'],1),
+'i202':(['Olives, ripe, canned (small-extra large)'],1),
+'i208':(['Spinach, frozen, chopped or leaf, unprepared'],1),
+
 'i001':(['Potatoes, flesh and skin, raw'],1),
 'i002':(['Onions, raw'],1),'i003':(['Carrots, raw'],1),'i004':(['Celeriac, raw'],1),
 'i005':(['Parsnips, raw'],1),'i006':(['Peppers, sweet, red, raw'],1),
