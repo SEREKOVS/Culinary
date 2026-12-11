@@ -8,6 +8,22 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i210':(['Beans, pink, mature seeds, raw'],1),
+'i211':(['Plantains, raw'],1),
+'i212':(['Raisins, golden, seedless'],1),
+'i213':(['Cranberries, dried, sweetened'],1),
+'i216':(['Milk, buttermilk, fluid, cultured, lowfat'],1.03),
+'i218':(['Spices, pepper, white'],1),
+'i219':(['Spices, onion powder'],1),
+'i221':(['Spices, parsley, dried'],1),
+'i222':(['Chicken, broilers or fryers, breast, meat only, cooked, roasted'],1),
+'i225':(['Nuts, pine nuts, dried'],1),
+'i226':(['Spices, nutmeg, ground'],1),
+'i227':(['Tomato products, canned, sauce, no salt added'],1),
+'i228':(['Capers, canned'],1),
+'i232':(['Spices, basil, dried'],1),
+'i233':(['Seeds, sunflower seed kernels, dried'],1),
+
 'i185':(['Fish, tilapia, raw'],1),'i186':(['Onions, red, raw'],1),
 'i188':(['Lemon juice, raw'],1.03),'i189':(['Lime juice, raw'],1.03),
 'i192':(['Mushrooms, shiitake, raw'],1),'i195':(['Spices, dill weed, dried'],1),
