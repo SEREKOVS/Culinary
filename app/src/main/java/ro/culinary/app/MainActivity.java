@@ -289,7 +289,7 @@ public class MainActivity extends Activity {
   eyebrow("BUCĂTĂRIA TA");bigTitle(body,"Cu ce gătești?");
   String[] keys={"stove","oven","airfryer","blender","microwave","grill"},names={"Aragaz / plită","Cuptor","Air fryer","Blender","Microunde","Grătar"};
   for(int i=0;i<keys.length;i+=2){final int a=i,b=i+1;addTileRow(preferenceTile(names[a],keys[a],equipment.contains(keys[a]),()->toggleEquipment(keys[a])),preferenceTile(names[b],keys[b],equipment.contains(keys[b]),()->toggleEquipment(keys[b])));}
-  note(body,"Alege ce ai. Rețetele fără echipament pot fi selectate oricând. Air fryer și microunde: încă fără rețete dedicate.");
+  note(body,"Alege ce ai. Rețetele fără echipament pot fi selectate oricând. Microundele au acum rețete compatibile; Air fryer urmează.");
   setupFooter("Continuă  →",()->{save();onboarding=7;renderSetup();});
  }
  void toggleEquipment(String key){if(!equipment.add(key))equipment.remove(key);save();renderSetup();}
@@ -307,7 +307,7 @@ public class MainActivity extends Activity {
  boolean containsFish(JSONObject r){JSONArray a=r.optJSONArray("ingredients");if(a==null)return false;for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j),i=li==null?null:ingredients.get(li.optString("id"));if(i!=null&&i.optString("category").equals("peste")&&normalize(i.optString("allergens")).contains("peste"))return true;}return false;}
  boolean noAddedSalt(JSONObject r){JSONArray a=r.optJSONArray("ingredients");if(a==null||a.length()==0)return false;for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j);JSONObject i=li==null?null:ingredients.get(li.optString("id"));if(i==null)return false;String id=i.optString("id"),c=i.optString("category");if(id.equals("i110"))return false;
    // Conservative allowlist: foods without intentional salt in the named ingredient.
-   if(Arrays.asList("i070","i071","i072","i075","i185","i200","i204","i054","i055","i059","i061","i063","i064","i065","i152","i077","i078","i199","i144","i145","i146","i147","i150","i178","i188","i189","i190","i207","i208","i087","i090","i091","i092","i103","i111","i112","i113","i114","i115","i116","i117","i118","i119","i120","i121","i123","i124","i125","i126","i127","i133","i134","i135","i166","i167","i168","i187","i195","i197","i203","i206","i210","i211","i218","i219","i221","i222","i223","i225","i226","i227","i229","i232","i233","i235","i237","i238","i239","i240","i242","i244","i245","i247","i249","i251","i252","i253").contains(id))continue;
+   if(Arrays.asList("i070","i071","i072","i075","i185","i200","i204","i054","i055","i059","i061","i063","i064","i065","i152","i077","i078","i199","i144","i145","i146","i147","i150","i178","i188","i189","i190","i207","i208","i087","i090","i091","i092","i103","i111","i112","i113","i114","i115","i116","i117","i118","i119","i120","i121","i123","i124","i125","i126","i127","i133","i134","i135","i166","i167","i168","i187","i195","i197","i203","i206","i210","i211","i218","i219","i221","i222","i223","i225","i226","i227","i229","i232","i233","i235","i237","i238","i239","i240","i242","i244","i245","i247","i249","i251","i252","i253","i260","i261","i264","i265").contains(id))continue;
    if((c.equals("legume")||c.equals("fructe"))&&!normalize(i.optString("name")).contains("conserv")&&!normalize(i.optString("name")).contains("murat"))continue;return false;
   }return true;}
  Double nutrientPerServing(JSONObject r,String key){JSONArray a=r.optJSONArray("ingredients");if(a==null||a.length()==0)return null;double sum=0;for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j),n=li==null?null:nutritionData.optJSONObject(li.optString("id"));if(n==null)return null;double grams=li.optDouble("quantity")*n.optDouble("grams_per_unit"),value=n.optDouble(key);if(!Double.isFinite(grams)||!Double.isFinite(value)||grams<0||value<0)return null;sum+=grams*value/100.0;}return sum/Math.max(1,r.optInt("servings",2));}
@@ -315,7 +315,7 @@ public class MainActivity extends Activity {
  boolean dietAllowed(JSONObject r){
   if(priorities.contains("no_added_salt")&&!noAddedSalt(r))return false;if(diet.equals("all")&&avoid.isEmpty()&&excludedIngredients.isEmpty())return true;JSONArray a=r.optJSONArray("ingredients");if(a==null)return false;
   for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j);JSONObject i=li==null?null:ingredients.get(li.optString("id"));if(i==null)return false;String name=normalize(i.optString("name")),cat=i.optString("category"),allerg=normalize(i.optString("allergens"));
-    if(excludedIngredients.contains(li.optString("id")))return false;for(String excluded:avoid)if(allerg.contains(excluded))return false;
+    if(excludedIngredients.contains(li.optString("id"))||(excludedIngredients.contains("i011")&&li.optString("id").equals("i256"))||(excludedIngredients.contains("i141")&&Arrays.asList("i202","i257","i258").contains(li.optString("id"))))return false;for(String excluded:avoid)if(allerg.contains(excluded))return false;
     if((diet.equals("vegetarian")||diet.equals("pescatarian"))&&(li.optString("id").equals("i191")))return false;
     if(diet.equals("vegetarian")&&(cat.equals("carne")||cat.equals("peste")||allerg.contains("peste")||allerg.contains("crustacee")))return false;
     if(diet.equals("pescatarian")&&cat.equals("carne"))return false;
@@ -363,7 +363,7 @@ public class MainActivity extends Activity {
  void savePlan(){
   JSONArray a=new JSONArray();for(String id:planSlots)a.put(id==null?JSONObject.NULL:id);prefs.edit().putString("manualPlan",a.toString()).putString("planKey",planKey()).apply();
  }
- String planKey(){return store+"|"+budget+"|"+people+"|"+days+"|"+goal+"|"+diet+"|"+new TreeSet<>(selected)+"|"+new TreeSet<>(priorities)+"|"+new TreeSet<>(avoid)+"|"+cookLimit+"|"+repeatMode+"|"+new TreeSet<>(equipment)+"|"+new TreeSet<>(preferredIngredients)+"|"+new TreeSet<>(excludedIngredients)+"|"+adultProfile+"|"+targetKcal+"|"+targetProtein+"|"+demo+"|v12";}
+ String planKey(){return store+"|"+budget+"|"+people+"|"+days+"|"+goal+"|"+diet+"|"+new TreeSet<>(selected)+"|"+new TreeSet<>(priorities)+"|"+new TreeSet<>(avoid)+"|"+cookLimit+"|"+repeatMode+"|"+new TreeSet<>(equipment)+"|"+new TreeSet<>(preferredIngredients)+"|"+new TreeSet<>(excludedIngredients)+"|"+adultProfile+"|"+targetKcal+"|"+targetProtein+"|"+demo+"|v13";}
  void restorePlan(){if(!setupDone||!planKey().equals(prefs.getString("planKey","")))return;try{JSONArray a=new JSONArray(prefs.getString("manualPlan","[]"));if(a.length()!=days*mealKeys.length)return;String[] restored=new String[a.length()];ArrayList<String> ids=new ArrayList<>();for(int i=0;i<a.length();i++){if(a.isNull(i))continue;String id=a.getString(i);JSONObject r=recipes.get(id);if(r==null||!mealFits(r,mealKeys[i%mealKeys.length])||!dietAllowed(r)||!equipmentAllowed(r)||(cookLimit>0&&r.optInt("minutes")>cookLimit))return;restored[i]=id;ids.add(id);}if(demo&&cost(aggregate(ids))>budget*100L)return;planSlots=restored;plan.clear();plan.addAll(ids);}catch(JSONException ignored){}}
  void home(){
   eyebrow("PLANUL TĂU");bigTitle(body,"Ce gătim azi?");subtitle(body,"O săptămână pe gustul tău.");
@@ -379,7 +379,7 @@ public class MainActivity extends Activity {
  String cuisineName(String id){JSONObject x=cuisines.get(id);return x==null?id:x.optString("name");}
  String mealName(String id){switch(id){case "mic_dejun":return "Mic dejun";case "pranz":return "Prânz";case "cina":return "Cină";case "gustare":return "Gustare";case "desert":return "Desert";case "garnitura":return "Garnitură";default:return id;}}
  boolean matches(JSONObject r){return (exploreCuisines.isEmpty()||exploreCuisines.contains(r.optString("cuisine")))&&foodFilter(r)&&(!onlyFavorites||favorites.contains(r.optString("id")))&&(exploreMeal.equals("all")||mealFits(r,exploreMeal))&&recipeSearch(r,normalize(query));}
- boolean recipeSearch(JSONObject r,String q){if(q.isEmpty()||normalize(r.optString("title")).contains(q))return true;JSONArray a=r.optJSONArray("ingredients");if(a!=null)for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j),i=li==null?null:ingredients.get(li.optString("id"));if(i!=null&&normalize(i.optString("name")).contains(q))return true;}return false;}
+ boolean recipeSearch(JSONObject r,String q){if(q.isEmpty()||normalize(r.optString("title")).contains(q))return true;JSONArray a=r.optJSONArray("ingredients");if(a!=null)for(int j=0;j<a.length();j++){JSONObject li=a.optJSONObject(j),i=li==null?null:ingredients.get(li.optString("id"));if(i!=null&&(normalize(i.optString("name")).contains(q)||(i.optString("id").equals("i011")&&("dovlecei".contains(q)||"zucchini".contains(q)))||(i.optString("id").equals("i256")&&("dovlecei galbeni".contains(q)||"zucchini galben".contains(q)))))return true;}return false;}
  String normalize(String s){return Normalizer.normalize(s.toLowerCase(Locale.ROOT),Normalizer.Form.NFD).replaceAll("\\p{M}","").trim();}
  void explore(){
   title(body,"Rețete din toată lumea");
