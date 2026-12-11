@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.16.0-dev
+## v0.17.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -84,3 +84,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.16 — musaca, fripturi și leguminoase
 194 rețete, 309 ingrediente, 1472 asocieri, 68 rețete cu referințe documentate; 28 rețete românești. Opt rețete noi, șapte românești cu referințe JamilaCuisine și una Food Hero/MedlinePlus. Instrucțiuni redactate independent, nu texte sau fotografii copiate. Cantități convertite și porții aproximative; adaptările nu sunt testate practic. Două fotografii ilustrative noi, cu autor și licență CC BY-SA 4.0 documentate (39 configurate în total), descărcarea nu este încă confirmată. Trei mapări USDA candidate. Două garnituri noi. Seed-ul de prețuri a fost golit deoarece cele patru observații anterioare nu puteau fi verificate exact; datele introduse/importate de utilizator sunt păstrate. Fără modificări la abonament.
+
+## v0.17 — air fryer, grătar și mic dejun
+204 rețete, 322 ingrediente, 1546 asocieri, 78 rețete cu referințe. Zece rețete noi, cinci dedicate air fryer-ului, o variantă de frigărui la grătar, două pentru mic dejun și două salate. Referințe consultate: Mississippi State University Extension P3578 și MedlinePlus/Food Hero. Cantități și porții adaptate editorial; rețetele nu au fost gătite/testate de Culinary. Temperaturile de siguranță sunt preluate din ghidul FoodSafety.gov. Filtre Air fryer și Grătar, echipamentul afișat în rețetă. 42 fișiere foto candidate (3 noi), nu 42 fotografii garantate: importatorul solicită extmetadata de la Wikimedia Commons, acceptă numai licențe CC BY/BY-SA și domeniu public indicate prin URL permis, autor identificat și fără restricții suplimentare raportate. Fotografiile fără metadate verificabile sunt omise, inclusiv cele vechi; creditul se preia din sursă, nu din valorile vechi introduse manual. Imaginile sunt ilustrative; corespondența vizuală și drepturile comerciale ale altor elemente ale aplicației rămân de revizuit. Cinci mapări USDA candidate. Compilarea finală și numărul fotografiilor împachetate necesită confirmare. Fără modificări la abonament.
