@@ -7,8 +7,17 @@ from PIL import Image, ImageOps
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'app/src/main/assets/photos'
 OUT.mkdir(parents=True,exist_ok=True)
-# Source description pages and their licenses were checked individually.
+# Illustrative dish photos: source attribution and license per file; not photos of our exact recipes.
 FILES={
+ 'r012':("GreekSalad.jpg","Action st","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"),
+ 'r030':("Fruit Salad.jpg","athulvis","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
+ 'r033':("Hummus.jpg","Donovan Govan","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"),
+ 'r037':("Shakshuka picture.jpg","Agustina Cordo","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
+ 'r057':("Ratatouille 001.jpg","Arnaud 25","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
+ 'r095':("Fried rice with egg.jpg","ProjectManhattan","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"),
+ 'r100':("Chana-masala.jpg","Yugaljoshi","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
+ 'r103':("Shrimp Pad Thai 2026-09-11 classic 01.jpg","P1898","CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"),
+ 'r113':("Avocado toast.jpg","Pequeño mar","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
  'r001':('Ciorbă cu perișoare.jpg','Sacha47','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'),
  'r002':('Chicken and potatoes.jpg','Biser Todorov','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'),
  'r003':('Bolognese spaghetti.jpg','Linason Blessing','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'),
@@ -20,7 +29,7 @@ FILES={
  'r053':('Cheeseburger.jpg','Renee Comet / National Cancer Institute','Public domain','https://creativecommons.org/publicdomain/mark/1.0/'),
  'r065':('Greek yoghurt with honey.jpg','ProjectManhattan','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'),
 }
-HEADERS={'User-Agent':'CulinaryAndroid/0.2 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
+HEADERS={'User-Agent':'CulinaryAndroid/0.9 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=15) as response:
         return response.read(25_000_001)
