@@ -1,58 +1,5 @@
 {
   "version": 1,
   "kind": "dated_observations_not_live",
-  "records": [
-    {
-      "ingredient_id": "i092",
-      "chain": "Auchan",
-      "store_id": "online-reference",
-      "product_id": "reference-1",
-      "product_name": "Fulgi de ovăz Auchan, 500 g",
-      "pack_quantity": 500,
-      "unit": "g",
-      "price_bani": 439,
-      "observed_at": "2026-12-11",
-      "source_url": "https://www.auchan.ro/fulgi",
-      "kind": "online_reference"
-    },
-    {
-      "ingredient_id": "i090",
-      "chain": "Auchan",
-      "store_id": "online-reference",
-      "product_id": "reference-2",
-      "product_name": "Făină albă 650 Auchan, 1 kg",
-      "pack_quantity": 1000,
-      "unit": "g",
-      "price_bani": 205,
-      "observed_at": "2026-12-11",
-      "source_url": "https://www.auchan.ro/faina-",
-      "kind": "online_reference"
-    },
-    {
-      "ingredient_id": "i144",
-      "chain": "Auchan",
-      "store_id": "online-reference",
-      "product_id": "reference-3",
-      "product_name": "Lapte UHT integral Auchan 3,5%, 1 l",
-      "pack_quantity": 1000,
-      "unit": "ml",
-      "price_bani": 639,
-      "observed_at": "2026-12-10",
-      "source_url": "https://www.auchan.ro/lactat",
-      "kind": "online_reference"
-    },
-    {
-      "ingredient_id": "i087",
-      "chain": "Auchan",
-      "store_id": "online-reference",
-      "product_id": "reference-4",
-      "product_name": "Orez Bob cu Bob mare Riso Scotti, 1 kg",
-      "pack_quantity": 1000,
-      "unit": "g",
-      "price_bani": 959,
-      "observed_at": "2026-12-11",
-      "source_url": "https://www.auchan.ro/orez%25201%2520kg",
-      "kind": "online_reference"
-    }
-  ]
+  "records": []
 }
