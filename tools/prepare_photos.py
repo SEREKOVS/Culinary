@@ -9,6 +9,10 @@ OUT=ROOT/'app/src/main/assets/photos'
 OUT.mkdir(parents=True,exist_ok=True)
 # Illustrative dish photos: source attribution and license per file; not photos of our exact recipes.
 FILES={
+ 'r164':("Fish Tacos.jpg","MaxMahem","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"),
+ 'r166':("Watermelon & Feta Salad.jpg","Shoshanah","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"),
+ 'r168':("Tuna Melt 2.jpg","mosespreciado","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"),
+ 'r174':("Quinoa salad (3329169850).jpg","Karen and Brad Emerson","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"),
  'r161':("Butternut Squash Soup.jpg","Visitor7","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"),
  'r148':("Lentil soup.jpg","Gaurav Dhwaj Khadka","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
  'r149':("Red beans and rice.jpg","Paul Goyette","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"),
@@ -40,7 +44,7 @@ FILES={
  'r053':('Cheeseburger.jpg','Renee Comet / National Cancer Institute','Public domain','https://creativecommons.org/publicdomain/mark/1.0/'),
  'r065':('Greek yoghurt with honey.jpg','ProjectManhattan','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'),
 }
-HEADERS={'User-Agent':'CulinaryAndroid/0.13 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
+HEADERS={'User-Agent':'CulinaryAndroid/0.14 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=15) as response:
         return response.read(25_000_001)
