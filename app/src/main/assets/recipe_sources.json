@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "recipes": {
+    "r127": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-salmon-dijon",
+      "publisher": "National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 196,
+        "protein": 27,
+        "carbs": 5,
+        "fat": 7,
+        "sodium_mg": 229
+      }
+    },
+    "r128": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/asian-style-steamed-salmon",
+      "publisher": "National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 175,
+        "protein": 19,
+        "carbs": 4,
+        "fat": 9,
+        "sodium_mg": 208,
+        "fiber": 1
+      }
+    },
+    "r129": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/alaska-salmon-salad",
+      "publisher": "National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 105,
+        "fat": 4,
+        "sodium_mg": 47
+      }
+    },
+    "r130": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-tilapia-tomatoes",
+      "publisher": "National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 265,
+        "protein": 22,
+        "carbs": 9,
+        "fat": 16,
+        "sodium_mg": 172,
+        "fiber": 3
+      }
+    },
+    "r131": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/braised-cod-leeks",
+      "publisher": "National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 158,
+        "protein": 17,
+        "carbs": 13,
+        "fat": 4,
+        "sodium_mg": 437,
+        "fiber": 3
+      }
+    },
+    "r132": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/grilled-tuna-chickpea-and-spinach",
+      "publisher": "National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 282,
+        "protein": 31,
+        "carbs": 15,
+        "fat": 10,
+        "sodium_mg": 418,
+        "fiber": 5
+      }
+    },
+    "r133": {
+      "url": "https://myplate-stg.kwaps.platform.usda.gov/recipes/spanish-baked-fish",
+      "publisher": "USDA / Food and Nutrition Service",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": null
+    },
+    "r134": {
+      "url": "https://snaped.fns.usda.gov/sites/default/files/documents/vegandfruit_chooseyourveggies.pdf#page=2",
+      "publisher": "USDA / Food and Nutrition Service",
+      "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
+      "reference_nutrition": null
+    }
+  }
+}
