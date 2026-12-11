@@ -953,6 +953,99 @@
         "În restul uleiului călește {i002} și {i013} tocate 7 minute. Adaugă {i207} și {i150}; fierbe 10 minute.",
         "Pune peștele înapoi cu {i208} și {i202} tocate. Acoperă și gătește până spanacul este complet încălzit și codul atinge 63°C."
       ]
+    },
+    "r135": {
+      "steps": [
+        "Unge o tigaie adâncă cu {i190}. Taie {i054} fâșii; gătește 3–5 minute la foc mare, amestecând.",
+        "Adaugă {i234} cu suc, {i209}, {i006}, {i031}, {i002} și {i013}, toate tocate. Pune {i115}, {i117}, {i187} și {i110}.",
+        "Adu la fierbere, acoperă și redu focul. Fierbe 10 minute sau până carnea atinge 74°C. Servește cald."
+      ]
+    },
+    "r136": {
+      "steps": [
+        "Clătește {i210}, elimină boabele deteriorate. Lasă la frigider peste noapte în {i150} (apa de înmuiere nu se consumă).",
+        "Scurge, clătește și acoperă cu apă proaspătă. Adu la clocot puternic cel puțin 30 minute, apoi fierbe până boabele sunt moi, aproximativ o oră în total; completează cu apă.",
+        "Curăță și taie {i211}; toacă {i007}, {i006}, {i002} și {i013}. Adaugă-le cu {i110} și continuă la foc mic până plantainul e fraged."
+      ]
+    },
+    "r137": {
+      "steps": [
+        "Curăță capetele de la {i021}. Pune în oală cu {i150}, acoperă și gătește la foc mediu 10 minute.",
+        "Toacă {i002} și {i013}; călește în jumătate din {i190} aproximativ 5 minute.",
+        "Pune ceapa, usturoiul, {i111} și restul sprayului peste fasole. Gătește încă aproximativ 20 minute, până este fragedă, apoi adaugă {i232} și {i114}."
+      ]
+    },
+    "r138": {
+      "steps": [
+        "Încălzește o cratiță la foc mediu. Amestecă {i095}, {i146}, {i130} tocate, {i110}, {i111} și {i120} până couscousul se rumenește ușor.",
+        "Adaugă treptat {i150}, {i212} și {i003} ras sau feliat subțire. Acoperă și adu la fierbere.",
+        "Oprește focul și lasă acoperit 10 minute. Afânează cu furculița; verifică și instrucțiunile de pe ambalaj."
+      ]
+    },
+    "r139": {
+      "steps": [
+        "Preîncălzește cuptorul la 245°C. Stropește {i071} cu {i188}, apoi tamponează cu hârtie de bucătărie.",
+        "Amestecă {i216}, {i217} și {i013} tocat. Separat, zdrobește {i159} și amestecă cu {i218}, {i110}, {i219}.",
+        "Trece fileurile prin amestecul lichid și apoi prin crusta uscată. Așază în tavă unsă cu {i145}.",
+        "Coace aproximativ 20 minute fără întoarcere; verifică temperatura de 63°C în centru. Servește cu felii din {i037}."
+      ]
+    },
+    "r140": {
+      "steps": [
+        "Spală {i033}, scoate cotorul și feliază subțire. Stropește cu {i188}.",
+        "Spală și scurge {i214}. Amestecă salata cu merele, {i213}, {i130} tocate și {i233}.",
+        "Adaugă {i215} chiar înainte de servire și distribuie în porții."
+      ]
+    },
+    "r141": {
+      "steps": [
+        "Spală și curăță {i027}. Pune într-un coș de abur peste apă clocotită și gătește 5–10 minute până este fraged.",
+        "Rade puțină coajă și stoarce sucul din {i037}. Amestecă cu {i220}, {i221}, {i111} și {i110}.",
+        "Scurge sparanghelul și distribuie sosul în porții egale."
+      ]
+    },
+    "r142": {
+      "steps": [
+        "Folosește {i222} deja gătit complet și răcit la frigider. Taie cuburi mici.",
+        "Toacă {i031}; amestecă cu {i188}, {i219}, {i110} și {i220}.",
+        "Încorporează puiul și servește rece. Păstrează salata la frigider și nu lăsa la temperatura camerei peste două ore."
+      ]
+    },
+    "r143": {
+      "steps": [
+        "Încălzește {i146} într-o oală suficient de mare. Toacă {i013}, {i002} și {i031}; călește 5 minute.",
+        "Adaugă {i223}, {i117}, {i003} feliați, {i009} tăiată fin, {i207}, {i224} scursă și clătită, {i020}, {i021}, {i217} și {i150}.",
+        "Adu la clocot, acoperă și fierbe la foc mic aproximativ 45 minute, până legumele sunt fragede.",
+        "Rupe {i089} în bucăți mici și fierbe în supă conform ambalajului până sunt gătite."
+      ]
+    },
+    "r144": {
+      "steps": [
+        "Rumenește {i225} într-o tigaie uscată, amestecând continuu, apoi pune separat.",
+        "Adaugă treptat {i150} și {i017} spălat, în tranșe, până frunzele se înmoaie. Adaugă {i212} în ultima tranșă.",
+        "Pune {i226} și {i110}, amestecă și scurge excesul de apă. Servește cu semințele de pin."
+      ]
+    },
+    "r145": {
+      "steps": [
+        "Încinge {i146} la foc mediu; toacă {i002}, {i006} și {i013}, călește 5 minute.",
+        "Taie {i054} fâșii și gătește 5–10 minute. Adaugă {i227}, {i191}, {i188}, {i166}, {i119}, {i150} și {i212}.",
+        "Acoperă și fierbe 10 minute sau până puiul atinge 74°C. Scoate dafinul, adaugă {i167}, {i228} scurse și {i141} tocate."
+      ]
+    },
+    "r146": {
+      "steps": [
+        "Taie {i054} cuburi. Unge tigaia cu {i190} și rumenește carnea în tranșe la foc mediu.",
+        "Pune carnea într-o oală cu {i031} tocat, {i007} cuburi, {i229} și {i013} zdrobit. Folosește puțin din {i150} pentru a desprinde sucurile din tigaie și toarnă în oală.",
+        "Adaugă apa rămasă, cât să acopere aproape ingredientele, și fierbe acoperit la foc mic circa 90 minute, până carnea e fragedă și atinge cel puțin 74°C. Adaugă {i111}."
+      ]
+    },
+    "r147": {
+      "steps": [
+        "Spală {i041}, curăță {i035} și taie fructele felii. Zdrobește {i231}.",
+        "Distribuie {i230}, fructele și biscuiții în pahare, în straturi alternante, în funcție de numărul de porții.",
+        "Servește imediat sau păstrează acoperit la frigider maximum două ore înainte de servire. Ingredientul decorativ opțional din sursă nu este inclus."
+      ]
     }
   }
 }
