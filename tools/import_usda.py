@@ -8,6 +8,19 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i271':(['Chives, raw'],1),
+'i272':(['Spearmint, fresh'],1),
+'i274':(['English muffins, plain, unenriched, without calcium propionate (includes sourdough)'],1),
+'i275':(['English muffins, whole-wheat'],1),
+'i276':(['Fish, tuna, light, canned in water, drained solids'],1),
+'i277':(['Fish, salmon, pink, canned, drained solids'],1),
+'i278':(['Wild rice, cooked'],1),
+'i279':(['Mung beans, mature seeds, cooked, boiled, without salt'],1),
+'i280':(['Oil, corn, industrial and retail, all purpose salad or cooking'],0.92),
+'i281':(['Pasta, whole-wheat, dry'],1),
+'i282':(['Cheese, mozzarella, part skim milk'],1),
+'i284':(['Corn, sweet, yellow, frozen, kernels cut off cob, unprepared'],1),
+
 'i256':(['Squash, summer, yellow, raw'],1),
 'i257':(['Olives, pickled, canned or bottled, green'],1),
 'i259':(['Cheese, cheddar, reduced fat'],1),
