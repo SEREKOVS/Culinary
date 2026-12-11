@@ -1255,6 +1255,84 @@
         "Amestecă peștele cu {i220}, {i188}, {i152} bătut, {i031}, {i003} și {i002} tocate fin. Formează chiftele egale.",
         "Unge tigaia cu {i145}, gătește 5–7 minute pe fiecare parte, până se rumenesc și centrul atinge 71°C."
       ]
+    },
+    "r177": {
+      "steps": [
+        "Pune {i055} într-o oală cu {i150}. Încălzește până începe să fiarbă, îndepărtează spuma și redu focul.",
+        "Curăță {i005}, {i002}, {i006}, {i003} și {i004}; taie bucăți mari. Adaugă în oală cu {i119}, {i110} și {i111}. Fierbe domol până carnea atinge 74°C și se desprinde ușor de os.",
+        "Scoate carnea, separă oasele și taie fâșii. Scoate dafinul. Taie legumele fierte mărunt și pune înapoi cu puiul; aceasta este varianta Culinary, în care legumele nu sunt aruncate.",
+        "Amestecă {i288} cu {i295}. Încorporează treptat câteva polonice de supă caldă, apoi adaugă compoziția în oală. Încălzește amestecând până la cel puțin 71°C, fără clocot puternic. Adaugă {i013} zdrobit, {i147} treptat și {i117} tocat."
+      ]
+    },
+    "r178": {
+      "steps": [
+        "Fierbe {i055} în {i150}, la foc mic, îndepărtând spuma. Curăță și taie {i002}, {i003}, {i006}, {i004} și {i005}.",
+        "Adaugă legumele și {i110}; continuă până carnea este bine fiartă și atinge 74°C. Scoate carnea, dezosează și pune bucățile înapoi. Clătește {i087}, adaugă în supă și fierbe până este fraged.",
+        "Bate {i288} cu {i295}; adaugă treptat supă fierbinte, apoi toarnă în oală amestecând. Încălzește până la cel puțin 71°C fără clocot puternic.",
+        "Adaugă {i188}, {i117} și {i116} tocate. Servește cald."
+      ]
+    },
+    "r179": {
+      "steps": [
+        "Pune {i055} la fiert în {i150}, îndepărtează spuma și fierbe la foc mic. Curăță și taie {i001}, {i002}, {i005}, {i003}, {i004} și {i290}.",
+        "Adaugă rădăcinoasele și cartofii, apoi {i006} cuburi și {i110}. Continuă până puiul atinge 74°C și legumele sunt aproape moi. Dezosează carnea și pune înapoi.",
+        "Adaugă {i011} cuburi și fierbe aproximativ 5–8 minute. Pune {i007} decojite și tocate și {i291}; fierbe până fideaua este gata conform ambalajului.",
+        "Presară {i117} și {i118} tocate și servește."
+      ]
+    },
+    "r180": {
+      "steps": [
+        "Rezervă aproximativ o cincime din {i002} pentru perișoare. Toacă restul cepei, {i289}, {i003}, {i005} și {i004}.",
+        "Călește legumele în {i145} timp de 5 minute. Adaugă {i150}, {i137} și jumătate din {i110}, fierbe ușor 15 minute.",
+        "Amestecă {i292}, {i152}, ceapa rezervată, {i117} și sarea rămasă. Formează perișoare mici, egale. Pune-le în supă și fierbe 15–20 minute, până centrul atinge 74°C.",
+        "Încălzește separat {i149}, adaugă în supă și mai fierbe câteva minute. Presară {i118}."
+      ]
+    },
+    "r181": {
+      "steps": [
+        "Încinge {i145} într-o cratiță și rumenește {i055} pe toate părțile. Folosește o farfurie separată pentru carnea parțial gătită.",
+        "Împarte {i013} în două, feliază o parte și zdrobește restul. Călește feliile foarte scurt în vas, fără să le arzi. Toarnă {i293} și adaugă {i113}, {i110}, {i111}.",
+        "Pune puiul în sos și fierbe acoperit la foc mic aproximativ 30–40 minute, până ajunge la 74°C și este fraged. Spre final pune usturoiul zdrobit și {i117} tocat."
+      ]
+    },
+    "r182": {
+      "steps": [
+        "Încinge {i145} și rumenește {i294}. Scoate carnea temporar pe o farfurie separată.",
+        "Feliază {i186} și {i002}, călește la foc mediu-mic 12–15 minute până se înmoaie. Adaugă {i013} zdrobit, {i112}, {i113}, {i139}, {i110} și {i111}.",
+        "Pune puiul înapoi și fierbe la foc mic sub capac până este fraged și atinge 74°C. Dacă sosul scade prea mult, completează cu puțină apă potabilă. Presară {i117}."
+      ]
+    },
+    "r183": {
+      "steps": [
+        "Fierbe {i055} în {i150} împreună cu {i003}, {i002}, {i004}, {i119} și {i296}. Îndepărtează spuma și gătește până carnea atinge 74°C și se desprinde de os. Strecoară zeama și dezosează puiul.",
+        "Feliază {i019}, călește în {i145} până lichidul se evaporă și ciupercile se rumenesc ușor.",
+        "Topește {i085} într-o cratiță, amestecă cu {i090} timp de un minut. Adaugă treptat supă strecurată, amestecând cu telul până sosul devine cremos. Fierbe ușor 5–8 minute.",
+        "Adaugă {i144}, {i295}, puiul și ciupercile. Asezonează cu {i110} și {i111}; încălzește complet. Servește cu garnitură aleasă separat."
+      ]
+    },
+    "r184": {
+      "steps": [
+        "Încălzește cuptorul la 180°C. Spală {i297}, taie capacele și scoate semințele. Toacă {i002}, {i117} și {i116}. Clătește {i087}.",
+        "Amestecă {i059} cu orezul, ceapa, verdeața, {i138}, {i112}, jumătate din {i110} și {i111}. Umple ardeii fără să îndeși compoziția; lasă loc pentru orez.",
+        "Așază ardeii într-un vas adânc, adaugă {i137}, {i150}, {i145}, {i119}, {i113} și sarea rămasă. Acoperă vasul și coace aproximativ 90 minute.",
+        "Descoperă pentru ultimele 15–20 minute. Verifică dacă orezul este fraged și umplutura atinge cel puțin 71°C. Distribuie ardeii în porții egale."
+      ]
+    },
+    "r185": {
+      "steps": [
+        "Încălzește cuptorul la 220°C. Spală {i012} și {i289}; înțeapă vinetele în câteva locuri. Așază legumele în tavă.",
+        "Coace ardeii aproximativ 20–30 minute și vinetele 35–45 minute, întorcându-le periodic, până pulpa este moale. Lasă să se răcorească suficient pentru manipulare.",
+        "Curăță coaja și semințele ardeilor, curăță vinetele și lasă-le la scurs. Toacă pulpa, încorporează treptat {i145}, adaugă {i002} tocată fin, ardeii cuburi, {i110} și {i111}.",
+        "Păstrează acoperit la frigider și servește rece."
+      ]
+    },
+    "r186": {
+      "steps": [
+        "Clătește {i299} dacă sunt prea sărate și îndepărtează nervurile tari. Toacă {i002}, {i019}, rade {i003}.",
+        "Călește ceapa și morcovul în {i145}, adaugă ciupercile și gătește până scade lichidul. Încorporează {i087} clătit, {i138}, {i298}, {i113}, {i117} și {i110}. Lasă umplutura să se răcorească.",
+        "Împarte umplutura pe frunze și rulează sarmale mici. Așază într-un vas de cuptor cu frunze rămase, {i119}, {i296}, {i293} și {i150}.",
+        "Coace acoperit la 170°C aproximativ 90–120 minute până varza și orezul sunt moi; completează cu apă fierbinte dacă este nevoie. Lasă 15 minute înainte de servire. Distribuie în porții egale."
+      ]
     }
   }
 }
