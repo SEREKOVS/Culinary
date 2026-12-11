@@ -813,6 +813,90 @@
         "Încălzește cuptorul la 200°C. Tapetează forme mici cu {i102}, pune umplutura, acoperă cu aluat și sigilează marginile.",
         "Unge cu {i152} bătut și coace 25–30 minute până aluatul este rumen și complet copt."
       ]
+    },
+    "r115": {
+      "steps": [
+        "Spală {i042} și scurge-le.",
+        "Împarte {i077} în două boluri.",
+        "Presară {i092} și afinele; amestecă și servește."
+      ]
+    },
+    "r116": {
+      "steps": [
+        "Spală {i033} și scoate cotoarele.",
+        "Taie merele în felii și împarte pe farfurii.",
+        "Adaugă {i132} nesărate, tocate."
+      ]
+    },
+    "r117": {
+      "steps": [
+        "Spală și curăță {i003}; taie bastonașe subțiri.",
+        "Amestecă {i078} cu sucul din {i037} și {i116} tocat.",
+        "Împarte sosul și morcovii în porții."
+      ]
+    },
+    "r118": {
+      "steps": [
+        "Spală {i008}, taie cuburi mici.",
+        "Amestecă {i081} cu castravetele.",
+        "Presară {i116} tocat și servește rece."
+      ]
+    },
+    "r119": {
+      "steps": [
+        "Curăță {i035} și taie rondele.",
+        "Distribuie banana pe farfurii.",
+        "Adaugă {i131} tocate."
+      ]
+    },
+    "r120": {
+      "steps": [
+        "Scurge și clătește {i104}; usucă-l cu un prosop curat.",
+        "Amestecă năutul cu {i146}, {i112} și {i110}; întinde pe hârtie de copt.",
+        "Coace la 200°C 25–30 minute, amestecând la jumătate; lasă să se răcorească."
+      ]
+    },
+    "r121": {
+      "steps": [
+        "Pune {i152} în apă și fierbe 10–12 minute. Răcește și curăță.",
+        "Spală și feliază {i007}.",
+        "Servește ouăle cu {i093} și roșiile, împărțite în porții."
+      ]
+    },
+    "r122": {
+      "steps": [
+        "Spală {i041}, îndepărtează codițele și taie bucăți.",
+        "Toarnă {i086} în două boluri sau pahare.",
+        "Adaugă căpșunile și servește rece."
+      ]
+    },
+    "r123": {
+      "steps": [
+        "Spală {i034}, taie și îndepărtează cotoarele.",
+        "Feliază perele și distribuie în porții.",
+        "Presară {i130} tocate."
+      ]
+    },
+    "r124": {
+      "steps": [
+        "Curăță {i036} și îndepărtează semințele.",
+        "Desparte feliile și pune în boluri.",
+        "Adaugă {i131} tocate."
+      ]
+    },
+    "r125": {
+      "steps": [
+        "Spală și feliază {i007}; scurge și taie {i083}.",
+        "Așază alternativ roșiile și mozzarella pe farfurii.",
+        "Adaugă {i115} și stropește cu {i146}."
+      ]
+    },
+    "r126": {
+      "steps": [
+        "Curăță {i049} și zdrobește pulpa cu furculița.",
+        "Stoarce {i037} peste avocado și amestecă.",
+        "Întinde crema pe {i093} și servește imediat."
+      ]
     }
   }
 }
