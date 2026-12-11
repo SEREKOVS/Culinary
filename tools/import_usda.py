@@ -8,6 +8,10 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i301':(['Soy protein, textured, dry'],1),
+'i305':(['Plums, dried (prunes), uncooked'],1),
+'i309':(['Cornstarch'],1),
+
 'i288':(['Egg, yolk, raw, fresh'],17),
 'i292':(['Chicken, ground, raw'],1),
 'i296':(['Spices, pepper, black'],1),
