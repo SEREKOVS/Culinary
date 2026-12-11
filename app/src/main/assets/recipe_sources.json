@@ -252,6 +252,116 @@
         "sodium_mg": 190,
         "fiber": 2
       }
+    },
+    "r148": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/lentil-soup",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 151,
+        "protein": 9,
+        "carbs": 24,
+        "fat": 3,
+        "sodium_mg": 248,
+        "fiber": 7
+      }
+    },
+    "r149": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/red-beans-and-rice",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 344,
+        "protein": 18,
+        "carbs": 57,
+        "fat": 5,
+        "sodium_mg": 331,
+        "fiber": 9
+      }
+    },
+    "r150": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/tuscan-beans-tomatoes-and-oregano",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 265,
+        "protein": 12,
+        "carbs": 35,
+        "fat": 10,
+        "sodium_mg": 116,
+        "fiber": 10
+      }
+    },
+    "r151": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/mango-shake",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 106,
+        "protein": 5,
+        "carbs": 20,
+        "fat": 2,
+        "sodium_mg": 63,
+        "fiber": 2
+      }
+    },
+    "r152": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/summer-breeze-smoothie",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 121,
+        "protein": 6,
+        "carbs": 24,
+        "fat": 0,
+        "sodium_mg": 64,
+        "fiber": 2
+      }
+    },
+    "r153": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/wiki-fast-rice",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 179,
+        "protein": 4,
+        "carbs": 29,
+        "fat": 6,
+        "sodium_mg": 113,
+        "fiber": 2
+      }
+    },
+    "r154": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/pita-pizzas",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 275,
+        "protein": 20,
+        "carbs": 41,
+        "fat": 5,
+        "sodium_mg": 486,
+        "fiber": 7
+      }
+    },
+    "r155": {
+      "url": "https://theicn.org/cnrb/recipes-for-homes/whole-wheat-pancakes-usda-recipe-for-family-child-care-homes/",
+      "publisher": "USDA Standardized Recipes Project 2024 / Institute of Child Nutrition",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary. Porția originală este o clătită (6 porții); porția Culinary este de două clătite (3 porții).",
+      "reference_nutrition": {
+        "kcal": 191,
+        "protein": 5,
+        "carbs": 20,
+        "fat": 11,
+        "sodium_mg": 321,
+        "fiber": 2
+      }
+    },
+    "r156": {
+      "url": "https://www.nutrition.gov/recipes/overnight-oatmeal",
+      "publisher": "Oregon State University Extension / Nutrition.gov",
+      "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, unele variante de ingrediente selectate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary. Sursa indică un randament de 4 căni; Culinary îl împarte în 4 porții aproximative. Timpul include refrigerarea.",
+      "reference_nutrition": null
     }
   }
 }
