@@ -33,6 +33,11 @@ jobs:
           mkdir -p /tmp/culinary-java-tests
           javac -d /tmp/culinary-java-tests app/src/main/java/ro/culinary/app/NutritionPlanner.java tests/java/NutritionPlannerTest.java
           java -cp /tmp/culinary-java-tests ro.culinary.app.NutritionPlannerTest
+      - name: Test basket calculations
+        run: |
+          mkdir -p /tmp/culinary-basket-tests
+          javac -d /tmp/culinary-basket-tests app/src/main/java/ro/culinary/app/BasketMath.java tests/java/BasketMathTest.java
+          java -cp /tmp/culinary-basket-tests ro.culinary.app.BasketMathTest
       - name: Prepare preinstalled Android SDK
         shell: bash
         run: |
