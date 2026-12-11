@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.23.0-dev
+## v0.23.1-dev
 - 267 rețete în revizuire, 384 ingrediente, 29 bucătării, 2118 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile, 3 sau 4 mese pe zi la alegere, listă agregată și bifabilă.
@@ -105,3 +105,9 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.23 — număr de mese configurabil și catalog
 267 rețete, 384 ingrediente, 2118 asocieri, 141 referințe documentate. Alegerea 3 mese (mic dejun, prânz, cină) sau 4 (include gustare) înainte de generare, modificabilă din Meniu, salvată local. Generatorul, înlocuirile, totalurile nutriționale și lista de cumpărături folosesc numărul selectat. Implicit 4 pentru utilizatorii existenți; planurile v0.22 se regenerează. 16 adaptări Food Hero/MedlinePlus, porții și conversii aproximative, fără testare practică; 8 ingrediente noi. Fotografiile și valorile USDA suplimentare rămân de completat. Prioritate: creșterea ritmului de adăugare a rețetelor documentate, fără duplicare și fără a inventa gramaje. Fără modificări la abonament. CI și testarea pe telefon trebuie confirmate.
+
+## v0.23.1 — remediere ANR și pornire
+Remediere raportată pe telefon: ecran negru la deschidere și «Culinary nu răspunde» la generare. Inițializarea catalogului și generarea rulează pe executor serial separat de UI, cu ecran crem și indicator de progres; onboarding-ul nu mai generează înainte de configurare. Planul salvat compatibil se restaurează fără optimizare repetată. Filtrarea candidaților se face o dată per tip de masă; scorurile, familiile și nutriția sunt memorate în cache, iar sortarea nu mai recalculează scorurile per comparație. Se păstrează regulile și 3/4 mese. 267 rețete, 384 ingrediente, nicio modificare comercială. Compilarea și testul ANR/timp pe telefon trebuie confirmate.
+
+## Regulă de livrare APK
+După compilare reușită, extrage `app-debug.apk` din artifactul `Culinary-debug` și livrează utilizatorului direct fișierul `.apk`, fără ZIP. Verifică rezultatul compilării și existența fișierului înainte de a oferi linkul.
