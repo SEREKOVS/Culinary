@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.9.0-dev
+## v0.10.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -63,3 +63,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.9 — catalog și gătit ghidat
 126 rețete (16 gustări, dintre care 12 noi), 184 ingrediente, 791 legături rețetă–ingredient. Toate cele 126 au instrucțiuni detaliate editoriale cu referințe la cantități și echipamente; testele verifică exact corespondența ingredientelor, nu gustul, timpul efectiv sau validarea medicală. Rețetele nu au fost testate în bucătărie. Filtre pe tipul mesei, listă bifabilă de ingrediente pregătite, indicator de progres în modul gătit, ajustare porții și credite foto cu link la licență. 19 fișiere foto configurate (9 noi, surse și licențe CC documentate); descărcarea în build poate eșua. Fotografiile sunt ilustrative, nu garanție de aspect final. Fotografiile pentru toate rețetele, verificarea practică a gramajelor și prețurile complete rămân de realizat. Gustările internaționale pot completa meniurile cu bucătării selectate.
+
+## v0.10 — catalog cu proveniență și fotografii proporționale
+134 rețete, 208 ingrediente, 860 legături; 8 adaptări după surse oficiale NHLBI/NIH și USDA. `recipe_sources.json` separă valorile publicate pentru rețeta originală de estimările Culinary; conversiile volum/masă și gramajele nespecificate sunt aproximări editoriale. Nu afirmăm că adaptările au fost testate. Politica NHLBI: https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo ; fără logo/endorsement. Carduri 4:3, FIT_CENTER fără întindere ori decupaj, numărul de rețete pe bucătărie. Filtre de explorare: pește, fără sare adăugată (allowlist conservator, etichete necesare), sodiu estimat <=140 mg/porție, proteine >=20 g/porție, fibre >=6 g/porție, surse oficiale. Pragurile sunt criterii numerice de căutare, nu declarații nutriționale legale sau recomandări medicale. În plan, preferința de pește crește scorul, iar fără sare adăugată exclude ingredientele incerte; lipsa unei opțiuni rămâne explicită. 22 fotografii configurate pentru descărcare, nu toate rețetele ilustrate; surse Creative Commons și credite existente. Nu se modifică abonamentul. Extinderea catalogului, fotografiile originale, testarea practică și mapările nutriționale suplimentare rămân necesare.
