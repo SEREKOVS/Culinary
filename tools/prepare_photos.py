@@ -9,6 +9,8 @@ OUT=ROOT/'app/src/main/assets/photos'
 OUT.mkdir(parents=True,exist_ok=True)
 # Illustrative dish photos: source attribution and license per file; not photos of our exact recipes.
 FILES={
+ 'r188':("Fasole batuta.jpg","Toniher","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
+ 'r193':("Potato-gratin.jpg","Guido Arnold","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
  'r177':("Ciorba radauteana.jpg","Romaniancook","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
  'r184':(".Ardei umpluti.jpg","Gazela74","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
  'r185':("Salată de vinete.png","AncaMosoiu","CC0 1.0","https://creativecommons.org/publicdomain/zero/1.0/"),
@@ -47,7 +49,7 @@ FILES={
  'r053':('Cheeseburger.jpg','Renee Comet / National Cancer Institute','Public domain','https://creativecommons.org/publicdomain/mark/1.0/'),
  'r065':('Greek yoghurt with honey.jpg','ProjectManhattan','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'),
 }
-HEADERS={'User-Agent':'CulinaryAndroid/0.15 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
+HEADERS={'User-Agent':'CulinaryAndroid/0.16 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=15) as response:
         return response.read(25_000_001)
