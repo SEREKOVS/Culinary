@@ -2094,6 +2094,76 @@
       "category": "conserve",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i300",
+      "name": "mix de condimente pentru carne tocată fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i301",
+      "name": "soia granulată uscată",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": "soia"
+    },
+    {
+      "id": "i302",
+      "name": "cremă vegetală pentru gătit",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "soia posibilă;fructe cu coajă posibile"
+    },
+    {
+      "id": "i303",
+      "name": "alternativă vegetală la brânză",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "soia posibilă;fructe cu coajă posibile"
+    },
+    {
+      "id": "i304",
+      "name": "pulpă de miel dezosată",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i305",
+      "name": "prune uscate fără sâmburi",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i306",
+      "name": "rozmarin proaspăt",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i307",
+      "name": "cimbrișor proaspăt",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i308",
+      "name": "fasole galbenă păstăi, prefiertă congelată",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i309",
+      "name": "amidon de porumb",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -9965,6 +10035,510 @@
         {
           "id": "i150",
           "quantity": 700
+        }
+      ]
+    },
+    {
+      "id": "r187",
+      "title": "Musaca de cartofi cu vită și cașcaval",
+      "meal": "pranz",
+      "servings": 8,
+      "minutes": 110,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i059",
+          "quantity": 1000
+        },
+        {
+          "id": "i001",
+          "quantity": 1500
+        },
+        {
+          "id": "i002",
+          "quantity": 240
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i139",
+          "quantity": 400
+        },
+        {
+          "id": "i082",
+          "quantity": 200
+        },
+        {
+          "id": "i079",
+          "quantity": 200
+        },
+        {
+          "id": "i145",
+          "quantity": 50
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i300",
+          "quantity": 4
+        },
+        {
+          "id": "i112",
+          "quantity": 2.5
+        },
+        {
+          "id": "i111",
+          "quantity": 2
+        },
+        {
+          "id": "i110",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "r188",
+      "title": "Fasole bătută cu ceapă și sos de roșii",
+      "meal": "pranz",
+      "servings": 6,
+      "minutes": 120,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i105",
+          "quantity": 500
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i002",
+          "quantity": 600
+        },
+        {
+          "id": "i004",
+          "quantity": 120
+        },
+        {
+          "id": "i290",
+          "quantity": 80
+        },
+        {
+          "id": "i005",
+          "quantity": 80
+        },
+        {
+          "id": "i113",
+          "quantity": 2
+        },
+        {
+          "id": "i128",
+          "quantity": 5
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i119",
+          "quantity": 0.4
+        },
+        {
+          "id": "i145",
+          "quantity": 80
+        },
+        {
+          "id": "i110",
+          "quantity": 4
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i293",
+          "quantity": 200
+        },
+        {
+          "id": "i150",
+          "quantity": 2500
+        }
+      ]
+    },
+    {
+      "id": "r189",
+      "title": "Musaca de post cu soia, ciuperci și vinete",
+      "meal": "cina",
+      "servings": 10,
+      "minutes": 115,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i137",
+          "quantity": 1000
+        },
+        {
+          "id": "i019",
+          "quantity": 500
+        },
+        {
+          "id": "i301",
+          "quantity": 300
+        },
+        {
+          "id": "i302",
+          "quantity": 250
+        },
+        {
+          "id": "i303",
+          "quantity": 150
+        },
+        {
+          "id": "i145",
+          "quantity": 150
+        },
+        {
+          "id": "i001",
+          "quantity": 1500
+        },
+        {
+          "id": "i002",
+          "quantity": 240
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i289",
+          "quantity": 240
+        },
+        {
+          "id": "i012",
+          "quantity": 300
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i110",
+          "quantity": 5
+        },
+        {
+          "id": "i111",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r190",
+      "title": "Friptură de miel cu cartofi, broccoli și prune",
+      "meal": "cina",
+      "servings": 8,
+      "minutes": 100,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i304",
+          "quantity": 1000
+        },
+        {
+          "id": "i001",
+          "quantity": 1000
+        },
+        {
+          "id": "i006",
+          "quantity": 140
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i015",
+          "quantity": 400
+        },
+        {
+          "id": "i011",
+          "quantity": 220
+        },
+        {
+          "id": "i002",
+          "quantity": 240
+        },
+        {
+          "id": "i305",
+          "quantity": 200
+        },
+        {
+          "id": "i188",
+          "quantity": 60
+        },
+        {
+          "id": "i013",
+          "quantity": 30
+        },
+        {
+          "id": "i307",
+          "quantity": 5
+        },
+        {
+          "id": "i306",
+          "quantity": 5
+        },
+        {
+          "id": "i077",
+          "quantity": 300
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i123",
+          "quantity": 3
+        },
+        {
+          "id": "i166",
+          "quantity": 2
+        },
+        {
+          "id": "i197",
+          "quantity": 9
+        },
+        {
+          "id": "i112",
+          "quantity": 5
+        },
+        {
+          "id": "i168",
+          "quantity": 4
+        },
+        {
+          "id": "i145",
+          "quantity": 50
+        },
+        {
+          "id": "i110",
+          "quantity": 5
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r191",
+      "title": "Fasole galbenă cu usturoi și roșii",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 35,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i308",
+          "quantity": 800
+        },
+        {
+          "id": "i002",
+          "quantity": 120
+        },
+        {
+          "id": "i003",
+          "quantity": 90
+        },
+        {
+          "id": "i117",
+          "quantity": 20
+        },
+        {
+          "id": "i006",
+          "quantity": 140
+        },
+        {
+          "id": "i137",
+          "quantity": 200
+        },
+        {
+          "id": "i116",
+          "quantity": 15
+        },
+        {
+          "id": "i309",
+          "quantity": 8
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i145",
+          "quantity": 50
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r192",
+      "title": "Pui întreg aplatizat la cuptor cu cartofi",
+      "meal": "cina",
+      "servings": 6,
+      "minutes": 90,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i057",
+          "quantity": 1500
+        },
+        {
+          "id": "i001",
+          "quantity": 1000
+        },
+        {
+          "id": "i145",
+          "quantity": 50
+        },
+        {
+          "id": "i128",
+          "quantity": 15
+        },
+        {
+          "id": "i219",
+          "quantity": 2.5
+        },
+        {
+          "id": "i112",
+          "quantity": 2.5
+        },
+        {
+          "id": "i168",
+          "quantity": 2
+        },
+        {
+          "id": "i307",
+          "quantity": 4
+        },
+        {
+          "id": "i013",
+          "quantity": 30
+        },
+        {
+          "id": "i124",
+          "quantity": 2
+        },
+        {
+          "id": "i188",
+          "quantity": 30
+        },
+        {
+          "id": "i110",
+          "quantity": 5
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r193",
+      "title": "Cartofi gratinați cu smântână și cașcaval",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 80,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "ro",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 1000
+        },
+        {
+          "id": "i151",
+          "quantity": 600
+        },
+        {
+          "id": "i082",
+          "quantity": 65
+        },
+        {
+          "id": "i013",
+          "quantity": 8
+        },
+        {
+          "id": "i218",
+          "quantity": 0.5
+        },
+        {
+          "id": "i113",
+          "quantity": 1
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r194",
+      "title": "Cartofi umpluți cu fasole neagră, porumb și cheddar",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 15,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i160",
+          "quantity": 170
+        },
+        {
+          "id": "i286",
+          "quantity": 180
+        },
+        {
+          "id": "i284",
+          "quantity": 165
+        },
+        {
+          "id": "i162",
+          "quantity": 56
         }
       ]
     }
