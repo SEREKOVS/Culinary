@@ -74,7 +74,7 @@
     },
     {
       "id": "i011",
-      "name": "dovlecei",
+      "name": "dovlecel verde (zucchini)",
       "category": "legume",
       "unit": "g",
       "allergens": ""
@@ -1786,6 +1786,83 @@
       "category": "lichide",
       "unit": "ml",
       "allergens": "țelină posibilă;gluten posibil"
+    },
+    {
+      "id": "i256",
+      "name": "dovlecel galben (summer squash)",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i257",
+      "name": "măsline verzi în saramură",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i258",
+      "name": "măsline Kalamata în saramură",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i259",
+      "name": "cheddar cu grăsimi reduse",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i260",
+      "name": "fusilli integrale uscate",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i261",
+      "name": "farfalle integrale uscate",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i262",
+      "name": "cub concentrat de legume cu sodiu redus",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "țelină posibilă;gluten posibil"
+    },
+    {
+      "id": "i263",
+      "name": "piure congelat de dovleac butternut",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i264",
+      "name": "lapte evaporat degresat neîndulcit",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i265",
+      "name": "amestec de condimente pentru dovleac fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i266",
+      "name": "ardei gras verde",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -7535,7 +7612,7 @@
           "quantity": 9
         },
         {
-          "id": "i141",
+          "id": "i257",
           "quantity": 17
         }
       ]
@@ -8073,6 +8150,306 @@
         {
           "id": "i190",
           "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r158",
+      "title": "Dovlecei cu roșii, ciuperci și cheddar",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 28,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i011",
+          "quantity": 375
+        },
+        {
+          "id": "i002",
+          "quantity": 70
+        },
+        {
+          "id": "i007",
+          "quantity": 123
+        },
+        {
+          "id": "i019",
+          "quantity": 35
+        },
+        {
+          "id": "i232",
+          "quantity": 0.35
+        },
+        {
+          "id": "i259",
+          "quantity": 57
+        }
+      ]
+    },
+    {
+      "id": "r159",
+      "title": "Salată de fusilli integrale cu dovlecei și năut",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i260",
+          "quantity": 227
+        },
+        {
+          "id": "i237",
+          "quantity": 300
+        },
+        {
+          "id": "i266",
+          "quantity": 164
+        },
+        {
+          "id": "i186",
+          "quantity": 80
+        },
+        {
+          "id": "i011",
+          "quantity": 125
+        },
+        {
+          "id": "i201",
+          "quantity": 255
+        },
+        {
+          "id": "i115",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i238",
+          "quantity": 30
+        },
+        {
+          "id": "i084",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "id": "r160",
+      "title": "Tocăniță de dovlecei galbeni și porumb",
+      "meal": "garnitura",
+      "servings": 8,
+      "minutes": 65,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i150",
+          "quantity": 720
+        },
+        {
+          "id": "i262",
+          "quantity": 5
+        },
+        {
+          "id": "i001",
+          "quantity": 300
+        },
+        {
+          "id": "i003",
+          "quantity": 244
+        },
+        {
+          "id": "i256",
+          "quantity": 650
+        },
+        {
+          "id": "i143",
+          "quantity": 250
+        },
+        {
+          "id": "i113",
+          "quantity": 1
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i028",
+          "quantity": 15
+        },
+        {
+          "id": "i029",
+          "quantity": 5
+        },
+        {
+          "id": "i002",
+          "quantity": 160
+        },
+        {
+          "id": "i007",
+          "quantity": 180
+        }
+      ]
+    },
+    {
+      "id": "r161",
+      "title": "Supă cremoasă de dovleac butternut cu mere",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i263",
+          "quantity": 907
+        },
+        {
+          "id": "i033",
+          "quantity": 364
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i265",
+          "quantity": 1.2
+        },
+        {
+          "id": "i264",
+          "quantity": 710
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        }
+      ]
+    },
+    {
+      "id": "r162",
+      "title": "Farfalle integrale cu dovlecel ras",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 40,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i261",
+          "quantity": 125
+        },
+        {
+          "id": "i150",
+          "quantity": 720
+        },
+        {
+          "id": "i145",
+          "quantity": 5
+        },
+        {
+          "id": "i013",
+          "quantity": 4.5
+        },
+        {
+          "id": "i011",
+          "quantity": 435
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        },
+        {
+          "id": "i084",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "r163",
+      "title": "Salată de zece legume cu dovlecei verzi și galbeni",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 20,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i017",
+          "quantity": 120
+        },
+        {
+          "id": "i239",
+          "quantity": 188
+        },
+        {
+          "id": "i006",
+          "quantity": 300
+        },
+        {
+          "id": "i237",
+          "quantity": 300
+        },
+        {
+          "id": "i015",
+          "quantity": 91
+        },
+        {
+          "id": "i016",
+          "quantity": 107
+        },
+        {
+          "id": "i256",
+          "quantity": 113
+        },
+        {
+          "id": "i008",
+          "quantity": 104
+        },
+        {
+          "id": "i003",
+          "quantity": 256
+        },
+        {
+          "id": "i011",
+          "quantity": 113
+        },
+        {
+          "id": "i146",
+          "quantity": 20
+        },
+        {
+          "id": "i188",
+          "quantity": 30
         }
       ]
     }
