@@ -8,6 +8,15 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i256':(['Squash, summer, yellow, raw'],1),
+'i257':(['Olives, pickled, canned or bottled, green'],1),
+'i259':(['Cheese, cheddar, reduced fat'],1),
+'i260':(['Pasta, whole-wheat, dry'],1),
+'i261':(['Pasta, whole-wheat, dry'],1),
+'i263':(['Squash, winter, butternut, frozen, unprepared'],1),
+'i264':(['Milk, canned, evaporated, nonfat'],1.07),
+'i266':(['Peppers, sweet, green, raw'],1),
+
 'i235':(['Rice, brown, long-grain, instant, dry'],1),
 'i238':(['Vinegar, balsamic'],1.06),
 'i239':(['Lettuce, cos or romaine, raw'],1),
