@@ -964,6 +964,66 @@
       "publisher": "Food Hero / MedlinePlus",
       "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sursa are 16 porții mici; Culinary definește 8 porții de acompaniament. Conține lapte; năutul conservat poate conține sare.",
       "reference_nutrition": null
+    },
+    "r234": {
+      "url": "https://www.bbcgoodfood.com/recipes/french-onion-soup",
+      "publisher": "Good Food",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Vinul original este înlocuit cu supă de vită; rezultatul nu reproduce exact originalul. Cantitățile volumetrice și masa pâinii sunt aproximative.",
+      "reference_nutrition": null
+    },
+    "r235": {
+      "url": "https://www.bbcgoodfood.com/recipes/one-pot-chicken-chasseur",
+      "publisher": "Good Food / James Martin",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Adaptare fără vin: cantitatea de vin este înlocuită cu supă de pui. Masa pulpelor include osul; nu echivalează cu masa comestibilă.",
+      "reference_nutrition": null
+    },
+    "r236": {
+      "url": "https://www.bbcgoodfood.com/recipes/leek-potato-soup",
+      "publisher": "Good Food / Darina Allen",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. S-a ales supă de legume și smântână pentru gătit. Garnitura suplimentară de praz din sursă este omisă.",
+      "reference_nutrition": null
+    },
+    "r237": {
+      "url": "https://www.bbcgoodfood.com/recipes/gazpacho",
+      "publisher": "Good Food / Mary Cadogan",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. S-a ales sos iute, iar gramajele legumelor sunt aproximative. Timpul de refrigerare nu este inclus; supa are porții mici, nu masă completă.",
+      "reference_nutrition": null
+    },
+    "r238": {
+      "url": "https://www.spain.info/en/recipe/salmorejo/",
+      "publisher": "Turespaña / Spain.info",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Uleiul din sursă (100 g) a fost convertit în aproximativ 109 ml. Sarea a fost redusă de la 10 la 3 g; garnitura opțională de ou și șuncă este omisă.",
+      "reference_nutrition": null
+    },
+    "r239": {
+      "url": "https://www.spain.info/en/recipe/chickpea-spinach-soup-madrilena/",
+      "publisher": "Turespaña / Spain.info",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Timp estimat, fără înmuiere. Sursa menționează 3–4 ore de gătire; durata depinde de năut. Cantitatea apei și condimentelor este estimată.",
+      "reference_nutrition": null
+    },
+    "r240": {
+      "url": "https://www.quick-german-recipes.com/potato-pancake-recipe.html",
+      "publisher": "Gerhild Fulson / Just Like Oma",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sarea redusă; cantitatea grăsimii și piureului de mere este stabilită editorial. Absorbția reală de ulei variază.",
+      "reference_nutrition": null
+    },
+    "r241": {
+      "url": "https://german-world.com/german-lentil-soup/",
+      "publisher": "German World / MyBestGermanRecipes",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Gramajele și apa sunt estimări. Crenvurștii și baconul pot avea mult sodiu; nu este o rețetă fără sare.",
+      "reference_nutrition": null
+    },
+    "r242": {
+      "url": "https://www.bbcgoodfood.com/recipes/best-apple-crumble",
+      "publisher": "Good Food / Orlando Murrin",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Toppingul opțional de ovăz și smântâna sunt omise. Zahărul brun fin înlocuiește golden caster sugar.",
+      "reference_nutrition": null
+    },
+    "r243": {
+      "url": "https://www.bbcgoodfood.com/recipes/classic-scones-jam-clotted-cream",
+      "publisher": "Good Food / Jane Hornby",
+      "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Cantitățile garniturilor și sarea sunt aproximative; făina conține deja agenți de creștere.",
+      "reference_nutrition": null
     }
   }
 }
