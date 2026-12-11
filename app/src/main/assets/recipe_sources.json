@@ -619,6 +619,61 @@
       "publisher": "JamilaCuisine",
       "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Sursa indică 42 de bucăți; Culinary definește 7 porții de circa șase sarmale. Masa frunzelor, apa și mixul sunt standardizate; conține sare din saramură.",
       "reference_nutrition": null
+    },
+    "r187": {
+      "url": "https://jamilacuisine.ro/musaca-de-cartofi-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Metodă independentă cu cartofi prefierți. Masa cartofilor, conservei, condimentelor și numărul porțiilor sunt alegeri editoriale.",
+      "reference_nutrition": null
+    },
+    "r188": {
+      "url": "https://jamilacuisine.ro/fasole-batuta-cu-ceapa-calita-retata-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Fasolea se cântărește uscată înainte de înmuiere; sursa nu precizează explicit masa înainte de înmuiere. Timpul nu include înmuierea; fierberea convențională poate dura mai mult.",
+      "reference_nutrition": null
+    },
+    "r189": {
+      "url": "https://jamilacuisine.ro/musaca-spornica-de-post-pentru-postul-craciunului-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Culinary folosește cartofi prefierți și ulei generic, în loc de cartofi prăjiți și produsul comercial din sursă. Porțiile și masele legumelor sunt aproximative.",
+      "reference_nutrition": null
+    },
+    "r190": {
+      "url": "https://jamilacuisine.ro/friptura-de-miel-cu-legume-la-cuptor-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Masele legumelor și ierburilor sunt standardizate; metoda este independentă. Timpul afișat nu include marinarea.",
+      "reference_nutrition": null
+    },
+    "r191": {
+      "url": "https://jamilacuisine.ro/mancare-de-fasole-galbena-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Se utilizează fasole galbenă prefiertă congelată, nu boabe uscate. Porțiile mici sunt tratate ca garnitură.",
+      "reference_nutrition": null
+    },
+    "r192": {
+      "url": "https://jamilacuisine.ro/pui-fluture-la-cuptor-cu-cartofi-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Masa puiului include oasele; randamentul comestibil și timpul diferă în funcție de mărime.",
+      "reference_nutrition": null
+    },
+    "r193": {
+      "url": "https://jamilacuisine.ro/cartofi-gratinati-la-cuptor-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Cașcavalul măsurat volumetric în sursă este convertit aproximativ în grame.",
+      "reference_nutrition": null
+    },
+    "r194": {
+      "url": "https://medlineplus.gov/recipes/southwestern-stuffed-potatoes/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Instrucțiuni Culinary redactate independent; conversii și cantități aproximative. Adaptarea nu a fost testată practic. Porția originală este o jumătate de cartof cu umplutură; conversiile în grame sunt aproximative.",
+      "reference_nutrition": {
+        "kcal": 240,
+        "protein": 10,
+        "carbs": 40,
+        "fat": 5,
+        "sodium_mg": 450,
+        "fiber": 8
+      }
     }
   }
 }
