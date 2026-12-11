@@ -43,6 +43,11 @@ jobs:
           mkdir -p /tmp/culinary-pantry-tests
           javac -d /tmp/culinary-pantry-tests app/src/main/java/ro/culinary/app/PantryMath.java tests/java/PantryMathTest.java
           java -cp /tmp/culinary-pantry-tests ro.culinary.app.PantryMathTest
+      - name: Test store comparison
+        run: |
+          mkdir -p /tmp/culinary-store-tests
+          javac -d /tmp/culinary-store-tests app/src/main/java/ro/culinary/app/StoreComparison.java tests/java/StoreComparisonTest.java
+          java -cp /tmp/culinary-store-tests ro.culinary.app.StoreComparisonTest
       - name: Prepare preinstalled Android SDK
         shell: bash
         run: |
