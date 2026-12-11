@@ -1289,6 +1289,174 @@
       "category": "carne",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i185",
+      "name": "tilapia file",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i186",
+      "name": "ceapă roșie",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i187",
+      "name": "fulgi de ardei iute",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i188",
+      "name": "suc de lămâie",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i189",
+      "name": "suc de lime",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i190",
+      "name": "ulei spray pentru gătit",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i191",
+      "name": "supă de pui cu conținut redus de sodiu",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "țelină posibilă;gluten posibil"
+    },
+    {
+      "id": "i192",
+      "name": "ciuperci shiitake",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i193",
+      "name": "sos de soia cu conținut redus de sodiu",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "soia;gluten posibil"
+    },
+    {
+      "id": "i194",
+      "name": "smântână degresată",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i195",
+      "name": "mărar uscat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i196",
+      "name": "muștar Dijon",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "muștar"
+    },
+    {
+      "id": "i197",
+      "name": "usturoi granulat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i198",
+      "name": "țelină apio",
+      "category": "legume",
+      "unit": "g",
+      "allergens": "țelină"
+    },
+    {
+      "id": "i199",
+      "name": "iaurt natural degresat",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i200",
+      "name": "ton proaspăt file",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i201",
+      "name": "năut conservat cu conținut redus de sodiu",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i202",
+      "name": "măsline negre",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i203",
+      "name": "condiment picant fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i204",
+      "name": "biban file",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "pește"
+    },
+    {
+      "id": "i205",
+      "name": "sos de roșii cu conținut redus de sodiu",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i206",
+      "name": "pudră chili fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i207",
+      "name": "roșii conservate fără sare adăugată",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i208",
+      "name": "spanac congelat",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -6124,6 +6292,378 @@
         {
           "id": "i037",
           "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "r127",
+      "title": "Somon la cuptor cu sos Dijon",
+      "meal": "cina",
+      "servings": 6,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i194",
+          "quantity": 240
+        },
+        {
+          "id": "i195",
+          "quantity": 2
+        },
+        {
+          "id": "i028",
+          "quantity": 18
+        },
+        {
+          "id": "i196",
+          "quantity": 30
+        },
+        {
+          "id": "i188",
+          "quantity": 30
+        },
+        {
+          "id": "i070",
+          "quantity": 680
+        },
+        {
+          "id": "i197",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i190",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r128",
+      "title": "Somon înăbușit cu ghimbir și shiitake",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 25,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i191",
+          "quantity": 240
+        },
+        {
+          "id": "i192",
+          "quantity": 35
+        },
+        {
+          "id": "i125",
+          "quantity": 12
+        },
+        {
+          "id": "i028",
+          "quantity": 25
+        },
+        {
+          "id": "i193",
+          "quantity": 15
+        },
+        {
+          "id": "i178",
+          "quantity": 15
+        },
+        {
+          "id": "i070",
+          "quantity": 340
+        }
+      ]
+    },
+    {
+      "id": "r129",
+      "title": "Salată rece de somon cu iaurt",
+      "meal": "gustare",
+      "servings": 6,
+      "minutes": 40,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i070",
+          "quantity": 397
+        },
+        {
+          "id": "i028",
+          "quantity": 33
+        },
+        {
+          "id": "i198",
+          "quantity": 34
+        },
+        {
+          "id": "i199",
+          "quantity": 82
+        },
+        {
+          "id": "i188",
+          "quantity": 15
+        },
+        {
+          "id": "i111",
+          "quantity": 0.5
+        }
+      ]
+    },
+    {
+      "id": "r130",
+      "title": "Tilapia la cuptor cu roșii și măsline",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 35,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i190",
+          "quantity": 3
+        },
+        {
+          "id": "i185",
+          "quantity": 480
+        },
+        {
+          "id": "i007",
+          "quantity": 480
+        },
+        {
+          "id": "i146",
+          "quantity": 30
+        },
+        {
+          "id": "i113",
+          "quantity": 1.5
+        },
+        {
+          "id": "i202",
+          "quantity": 35
+        },
+        {
+          "id": "i187",
+          "quantity": 0.5
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i186",
+          "quantity": 80
+        },
+        {
+          "id": "i189",
+          "quantity": 15
+        },
+        {
+          "id": "i117",
+          "quantity": 5
+        },
+        {
+          "id": "i037",
+          "quantity": 60
+        }
+      ]
+    },
+    {
+      "id": "r131",
+      "title": "Cod cu praz, morcovi și cartofi",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 40,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i085",
+          "quantity": 14
+        },
+        {
+          "id": "i014",
+          "quantity": 180
+        },
+        {
+          "id": "i003",
+          "quantity": 180
+        },
+        {
+          "id": "i001",
+          "quantity": 400
+        },
+        {
+          "id": "i191",
+          "quantity": 480
+        },
+        {
+          "id": "i117",
+          "quantity": 8
+        },
+        {
+          "id": "i071",
+          "quantity": 340
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        }
+      ]
+    },
+    {
+      "id": "r132",
+      "title": "Ton la grătar cu salată de năut și spanac",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 45,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i188",
+          "quantity": 45
+        },
+        {
+          "id": "i114",
+          "quantity": 1
+        },
+        {
+          "id": "i200",
+          "quantity": 340
+        },
+        {
+          "id": "i201",
+          "quantity": 220
+        },
+        {
+          "id": "i017",
+          "quantity": 142
+        },
+        {
+          "id": "i007",
+          "quantity": 120
+        },
+        {
+          "id": "i110",
+          "quantity": 0.75
+        },
+        {
+          "id": "i111",
+          "quantity": 0.3
+        }
+      ]
+    },
+    {
+      "id": "r133",
+      "title": "Biban la cuptor în sos de roșii",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "es",
+      "ingredients": [
+        {
+          "id": "i204",
+          "quantity": 454
+        },
+        {
+          "id": "i002",
+          "quantity": 70
+        },
+        {
+          "id": "i205",
+          "quantity": 245
+        },
+        {
+          "id": "i197",
+          "quantity": 1.5
+        },
+        {
+          "id": "i206",
+          "quantity": 5
+        },
+        {
+          "id": "i114",
+          "quantity": 1
+        },
+        {
+          "id": "i166",
+          "quantity": 0.25
+        },
+        {
+          "id": "i085",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r134",
+      "title": "Cod cu spanac și măsline",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 30,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i071",
+          "quantity": 454
+        },
+        {
+          "id": "i002",
+          "quantity": 110
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i207",
+          "quantity": 480
+        },
+        {
+          "id": "i150",
+          "quantity": 120
+        },
+        {
+          "id": "i208",
+          "quantity": 300
+        },
+        {
+          "id": "i202",
+          "quantity": 35
         }
       ]
     }
