@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.23.4-dev
+## v0.24.0-dev
 - 267 rețete în revizuire, 384 ingrediente, 29 bucătării, 2118 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile, 3 sau 4 mese pe zi la alegere, listă agregată și bifabilă.
@@ -120,3 +120,6 @@ Ecran crem-verde comun cu pictograma reală a aplicației, logotip centrat, efec
 
 ## v0.23.4 — identitate vizuală Culinary
 Simbol vectorial propriu: litera C stilizată ca o farfurie, cu o lingură/frunză integrată. Paletă #174B38 (verde pădure), #FAF9F5 (crem), #B9D2A5 (verde salvie). Pictogramă Android clasică și adaptivă, identitate comună în bara de sus, onboarding, ecranele de pornire și generare a meniului. SVG sursă: docs/brand/culinary-mark.svg. Design realizat pentru proiect, fără resurse grafice externe; nu reprezintă verificare de marcă sau garanție de exclusivitate. Ambele ecrane păstrează minimum 5 secunde și finalizarea legată de procesarea reală. Catalog neschimbat: 267 rețete, 384 ingrediente. Compilarea și testul vizual pe telefon necesită confirmare.
+
+## v0.24 — Premium UI & UX
+Confirmare după generarea reală a meniului (inclusiv planuri incomplete), sumar mese/zile/persoane, butoane către meniu și cumpărături. Tranziții fade/slide discrete, ripple, feedback haptic în acțiuni și favorite, navigare inferioară cu accent animat, bifare cumpărături animată, notificări interne Culinary. Bottom sheet pentru numărul meselor și schimbarea rețetei (ListView cu încărcare de rânduri la cerere). Glisare orizontală pe conținutul meniului pentru zile; tragere în jos la începutul paginii pentru reîmprospătare locală (pe Acasă/Meniu generează alt meniu; nu descarcă prețuri live). Explorează: căutare cu debounce 160 ms, rezultate încărcate în loturi de 15, carduri în grupe de 5 pe cadre succesive, skeleton la încărcare, extindere la scroll/buton; fotografii licențiate decodate asincron cu cache, deduplicare și fade-in; imaginile inexistente rămân marcate ca atare. Animațiile obișnuite sunt scurte; cele două ecrane existente păstrează minimum 5 secunde și progresul legat de sarcinile reale. Animațiile decorative noi respectă setarea Android de dezactivare a animațiilor. Nu s-au adăugat dependențe externe. Catalog neschimbat: 267 rețete, 384 ingrediente. Compilarea și testele de utilizare/performance pe telefon trebuie confirmate.
