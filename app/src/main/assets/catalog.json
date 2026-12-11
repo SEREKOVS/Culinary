@@ -2255,6 +2255,76 @@
       "category": "carne",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i323",
+      "name": "penne uscate",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i324",
+      "name": "paste integrale scoici (conchiglie)",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i325",
+      "name": "tăiței ramen uscați fără plic de condimente",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten;ouă posibile"
+    },
+    {
+      "id": "i326",
+      "name": "unt de arahide simplu, fără sare",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": "arahide"
+    },
+    {
+      "id": "i327",
+      "name": "tofu extra ferm",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": "soia"
+    },
+    {
+      "id": "i328",
+      "name": "creveți mici gătiți, decorticați",
+      "category": "peste",
+      "unit": "g",
+      "allergens": "crustacee"
+    },
+    {
+      "id": "i329",
+      "name": "ghimbir măcinat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i330",
+      "name": "piept de curcan gătit",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i331",
+      "name": "varză chinezească bok choy",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i332",
+      "name": "unt nesărat",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
     }
   ],
   "cuisines": [
@@ -11046,6 +11116,490 @@
         {
           "id": "i117",
           "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r205",
+      "title": "Penne cu ratatouille și cașcaval",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 40,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i323",
+          "quantity": 227
+        },
+        {
+          "id": "i145",
+          "quantity": 30
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i266",
+          "quantity": 120
+        },
+        {
+          "id": "i011",
+          "quantity": 150
+        },
+        {
+          "id": "i012",
+          "quantity": 250
+        },
+        {
+          "id": "i007",
+          "quantity": 240
+        },
+        {
+          "id": "i110",
+          "quantity": 4
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        },
+        {
+          "id": "i232",
+          "quantity": 1
+        },
+        {
+          "id": "i082",
+          "quantity": 110
+        }
+      ]
+    },
+    {
+      "id": "r206",
+      "title": "Paste integrale cu somon și lămâie",
+      "meal": "pranz",
+      "servings": 3,
+      "minutes": 30,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i324",
+          "quantity": 140
+        },
+        {
+          "id": "i332",
+          "quantity": 14
+        },
+        {
+          "id": "i002",
+          "quantity": 20
+        },
+        {
+          "id": "i277",
+          "quantity": 142
+        },
+        {
+          "id": "i007",
+          "quantity": 180
+        },
+        {
+          "id": "i188",
+          "quantity": 45
+        },
+        {
+          "id": "i117",
+          "quantity": 4
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        }
+      ]
+    },
+    {
+      "id": "r207",
+      "title": "Pui la cuptor cu spanac și mozzarella",
+      "meal": "cina",
+      "servings": 3,
+      "minutes": 45,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i248",
+          "quantity": 245
+        },
+        {
+          "id": "i054",
+          "quantity": 454
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        },
+        {
+          "id": "i208",
+          "quantity": 283
+        },
+        {
+          "id": "i083",
+          "quantity": 85
+        }
+      ]
+    },
+    {
+      "id": "r208",
+      "title": "Ramen cu pui, varză și sos de arahide",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 40,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i325",
+          "quantity": 170
+        },
+        {
+          "id": "i054",
+          "quantity": 300
+        },
+        {
+          "id": "i326",
+          "quantity": 64
+        },
+        {
+          "id": "i148",
+          "quantity": 30
+        },
+        {
+          "id": "i150",
+          "quantity": 1080
+        },
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i187",
+          "quantity": 1.8
+        },
+        {
+          "id": "i125",
+          "quantity": 2
+        },
+        {
+          "id": "i003",
+          "quantity": 220
+        },
+        {
+          "id": "i009",
+          "quantity": 420
+        },
+        {
+          "id": "i028",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "id": "r209",
+      "title": "Spaghete integrale cu pui, broccoli și susan",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 40,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i281",
+          "quantity": 227
+        },
+        {
+          "id": "i129",
+          "quantity": 9
+        },
+        {
+          "id": "i126",
+          "quantity": 25
+        },
+        {
+          "id": "i193",
+          "quantity": 45
+        },
+        {
+          "id": "i283",
+          "quantity": 30
+        },
+        {
+          "id": "i145",
+          "quantity": 60
+        },
+        {
+          "id": "i015",
+          "quantity": 140
+        },
+        {
+          "id": "i013",
+          "quantity": 9
+        },
+        {
+          "id": "i222",
+          "quantity": 210
+        }
+      ]
+    },
+    {
+      "id": "r210",
+      "title": "Tofu mărunțit cu ardei, spanac și cheddar",
+      "meal": "mic_dejun",
+      "servings": 3,
+      "minutes": 20,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i327",
+          "quantity": 397
+        },
+        {
+          "id": "i002",
+          "quantity": 160
+        },
+        {
+          "id": "i006",
+          "quantity": 150
+        },
+        {
+          "id": "i145",
+          "quantity": 5
+        },
+        {
+          "id": "i208",
+          "quantity": 283
+        },
+        {
+          "id": "i197",
+          "quantity": 3
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i162",
+          "quantity": 28
+        }
+      ]
+    },
+    {
+      "id": "r211",
+      "title": "Risotto cu sparanghel și parmezan",
+      "meal": "cina",
+      "servings": 2,
+      "minutes": 35,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i027",
+          "quantity": 200
+        },
+        {
+          "id": "i255",
+          "quantity": 800
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i332",
+          "quantity": 25
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i153",
+          "quantity": 175
+        },
+        {
+          "id": "i084",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "id": "r212",
+      "title": "Spaghete cu creveți în sos de roșii",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 35,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "it",
+      "ingredients": [
+        {
+          "id": "i328",
+          "quantity": 227
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i150",
+          "quantity": 830
+        },
+        {
+          "id": "i227",
+          "quantity": 425
+        },
+        {
+          "id": "i114",
+          "quantity": 2
+        },
+        {
+          "id": "i126",
+          "quantity": 2
+        },
+        {
+          "id": "i197",
+          "quantity": 1.5
+        },
+        {
+          "id": "i124",
+          "quantity": 0.6
+        },
+        {
+          "id": "i111",
+          "quantity": 0.6
+        },
+        {
+          "id": "i089",
+          "quantity": 340
+        },
+        {
+          "id": "i084",
+          "quantity": 113
+        }
+      ]
+    },
+    {
+      "id": "r213",
+      "title": "Curcan cu bok choy, ciuperci și orez brun",
+      "meal": "pranz",
+      "servings": 3,
+      "minutes": 25,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i331",
+          "quantity": 100
+        },
+        {
+          "id": "i019",
+          "quantity": 100
+        },
+        {
+          "id": "i003",
+          "quantity": 100
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i125",
+          "quantity": 4
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i330",
+          "quantity": 140
+        },
+        {
+          "id": "i126",
+          "quantity": 2
+        },
+        {
+          "id": "i244",
+          "quantity": 585
+        }
+      ]
+    },
+    {
+      "id": "r214",
+      "title": "Pui cu varză și sos de ghimbir",
+      "meal": "cina",
+      "servings": 3,
+      "minutes": 35,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i054",
+          "quantity": 450
+        },
+        {
+          "id": "i145",
+          "quantity": 5
+        },
+        {
+          "id": "i009",
+          "quantity": 210
+        },
+        {
+          "id": "i309",
+          "quantity": 8
+        },
+        {
+          "id": "i329",
+          "quantity": 0.9
+        },
+        {
+          "id": "i197",
+          "quantity": 0.8
+        },
+        {
+          "id": "i150",
+          "quantity": 120
+        },
+        {
+          "id": "i193",
+          "quantity": 15
         }
       ]
     }
