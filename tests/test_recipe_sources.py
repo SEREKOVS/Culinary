@@ -7,7 +7,7 @@ class RecipeSourcesTest(unittest.TestCase):
     def test_source_links_and_reference_nutrition(self):
         recipes={r['id']:r for r in load('catalog.json')['recipes']}
         sources=load('recipe_sources.json')['recipes']
-        self.assertEqual(len(sources),78)
+        self.assertEqual(len(sources),88)
         for rid,s in sources.items():
             self.assertIn(rid,recipes)
             self.assertTrue(s['url'].startswith('https://'))
