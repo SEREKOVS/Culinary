@@ -1392,6 +1392,68 @@
         "Scurge și clătește {i160}, amestecă cu {i286} și {i284}. Încălzește la microunde 2–3 minute, amestecând periodic, până compoziția este fierbinte.",
         "Taie cartofii pe lungime, presează ușor pulpa și distribuie umplutura. Presară {i162} ras și servește cald. Pune resturile la frigider în maximum două ore."
       ]
+    },
+    "r195": {
+      "steps": [
+        "Șterge {i056} cu hârtie de bucătărie. Amestecă-le cu {i146}, {i110}, {i197}, {i310} și {i169}.",
+        "Gătește în coș la 200°C, în tranșe, circa 8 minute pe fiecare parte. Verifică 74°C în partea groasă, fără să atingi osul cu termometrul."
+      ]
+    },
+    "r196": {
+      "steps": [
+        "Spală {i025} și taie bastonașe uniforme. Amestecă într-un bol cu {i146}, {i120}, {i226} și {i311}.",
+        "Coace la 175°C aproximativ 25–27 minute; întoarce la jumătate. Scoate când interiorul este moale. Nu aglomera coșul."
+      ]
+    },
+    "r197": {
+      "steps": [
+        "Taie {i312} în jumătăți, amestecă cu {i146}, {i111}, {i197} și jumătate din {i084}.",
+        "Gătește la 175°C circa 14 minute, amestecând la jumătate. Adaugă parmezanul rămas și rumenește la 190°C câteva minute, până este fragedă."
+      ]
+    },
+    "r198": {
+      "steps": [
+        "Amestecă {i314}, {i112}, {i110}, {i111}, {i315}, {i219} și {i197}. Unge {i313} cu {i146} și distribuie condimentele.",
+        "Gătește la 200°C, întorcând după 6 minute. Verifică temperatura după 12 minute și continuă dacă este necesar până la 63°C în centru. Lasă carnea 3 minute la odihnă."
+      ]
+    },
+    "r199": {
+      "steps": [
+        "Pregătește fileurile de {i071} de grosime uniformă. Bate {i152} într-un vas. Separat, combină {i091}, {i112}, {i197} și {i111}.",
+        "Trece fiecare file prin ou și mălai; pulverizează cu {i190}. Gătește la 200°C 15–17 minute, întorcând la jumătate. Verifică 63°C în centru.",
+        "Servește cu {i037} și {i117}."
+      ]
+    },
+    "r200": {
+      "steps": [
+        "Taie {i322} în cuburi de aproximativ 2,5 cm. Amestecă {i078} cu {i193}, marinează carnea la frigider 30 minute.",
+        "Taie {i006}, {i002} și {i007} în bucăți. Pune carnea și legumele pe frigărui metalice. Aruncă marinada care a atins carnea crudă.",
+        "Gătește pe grătar încins, rotind regulat până bucățile de vită ating 63°C în centru. Odihnește 3 minute înainte de servire."
+      ]
+    },
+    "r201": {
+      "steps": [
+        "Încălzește {i240} împreună cu {i191} într-o cratiță. Adaugă {i316}; gătește la foc mic 25–30 minute, amestecând ocazional.",
+        "Încorporează {i259} ras și {i028} tocată. Taie {i007} cuburi și pune deasupra. Distribuie în porții egale."
+      ]
+    },
+    "r202": {
+      "steps": [
+        "Bate {i152} cu {i240}, {i110}, {i111} și {i206}. Gătește în {i145} până ouăle sunt închegate.",
+        "Încălzește separat {i317} și {i099}. Taie {i007} cuburi și rade {i162}. Împarte umplutura între lipii și rulează."
+      ]
+    },
+    "r203": {
+      "steps": [
+        "Folosește {i318} gata fierte și răcite la frigider. Spală și taie {i007}, {i015} în bucăți mici și feliază {i202}.",
+        "Amestecă legumele și pastele, adaugă {i319}, {i084} ras și {i320}. Servește rece; păstrează la frigider."
+      ]
+    },
+    "r204": {
+      "steps": [
+        "Clătește {i103}, fierbe în {i150} cu {i110} circa 15–20 minute, până boabele sunt moi, dar întregi. Scurge și răcește rapid.",
+        "Combină cu {i244} deja fiert, {i320}, {i007}, {i266}, {i002}, {i031} și {i321}, toate tocate. Adaugă {i117}. Păstrează la rece până la servire."
+      ]
     }
   }
 }
