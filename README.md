@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.20.0-dev
+## v0.21.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -96,3 +96,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.20 — bucătării turcească, grecească, libaneză, indiană și mexicană
 233 rețete, 351 ingrediente, 1806 asocieri, 107 rețete cu referințe. Nouă adaptări din pagini consultate direct The Mediterranean Dish, Good Food și Food Hero/MedlinePlus. Instrucțiuni redactate independent, gramaje și porții aproximative; adaptările nu sunt testate practic. Două garnituri și două sosuri noi, fără includerea lor ca mese principale. Trei fotografii candidate Commons identificate prin pagini publice, supuse verificării la compilare (49 candidate, nu imagini garantate). Trei mapări USDA candidate. Fără modificări la abonament.
+
+## v0.21 — preparate franceze, spaniole, germane și britanice
+243 rețete, 364 ingrediente, 1902 asocieri, 117 rețete cu referințe. Zece adaptări după pagini Good Food, Turespaña, Just Like Oma și German World consultate direct. Instrucțiuni redactate independent, gramaje și porții aproximative. Adaptările nu sunt testate practic. Trei acompaniamente noi; variante fără vin pentru supă de ceapă și pui chasseur. Șapte mapări USDA candidate. Patru pagini Commons candidate suplimentare, verificate automat la compilare (53 candidate). CI v0.20 confirmă 159 ingrediente cu date USDA și 4 fotografii acceptate din 49; acoperirea foto rămâne insuficientă. Fără modificări la abonament.
