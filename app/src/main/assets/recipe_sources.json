@@ -86,6 +86,172 @@
       "publisher": "USDA / Food and Nutrition Service",
       "note": "Adaptare în română. Conversii volum/greutate aproximative; cantități nespecificate în original standardizate editorial. Netestată de Culinary.",
       "reference_nutrition": null
+    },
+    "r135": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/20-minute-chicken-creole",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 274,
+        "protein": 30,
+        "carbs": 30,
+        "fat": 5,
+        "sodium_mg": 383,
+        "fiber": 4
+      }
+    },
+    "r136": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/caribbean-pink-beans",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 133,
+        "protein": 6,
+        "carbs": 28,
+        "fat": 0,
+        "sodium_mg": 205,
+        "fiber": 5
+      }
+    },
+    "r137": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/flavorful-green-beans",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 40,
+        "protein": 2,
+        "carbs": 9,
+        "fat": 0,
+        "sodium_mg": 12,
+        "fiber": 4
+      }
+    },
+    "r138": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/couscous-carrots-walnuts-and",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 218,
+        "protein": 6,
+        "carbs": 39,
+        "fat": 4,
+        "sodium_mg": 155,
+        "fiber": 3
+      }
+    },
+    "r139": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-fish",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 183,
+        "protein": 30,
+        "carbs": 10,
+        "fat": 2,
+        "sodium_mg": 325,
+        "fiber": 1
+      }
+    },
+    "r140": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/autumn-salad",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 138,
+        "protein": 3,
+        "carbs": 19,
+        "fat": 7,
+        "sodium_mg": 41,
+        "fiber": 3
+      }
+    },
+    "r141": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/asparagus-lemon-sauce",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 39,
+        "protein": 2,
+        "carbs": 7,
+        "fat": 0,
+        "sodium_mg": 107,
+        "fiber": 2
+      }
+    },
+    "r142": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/chicken-salad",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 176,
+        "protein": 27,
+        "carbs": 2,
+        "fat": 6,
+        "sodium_mg": 179,
+        "fiber": 0
+      }
+    },
+    "r143": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/minestrone-soup",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 153,
+        "fat": 4,
+        "sodium_mg": 191
+      }
+    },
+    "r144": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baby-spinach-golden-raisins-and",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 76,
+        "protein": 3,
+        "carbs": 13,
+        "fat": 3,
+        "sodium_mg": 130,
+        "fiber": 3
+      }
+    },
+    "r145": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/chicken-picadillo",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 162,
+        "protein": 18,
+        "carbs": 13,
+        "fat": 5,
+        "sodium_mg": 133,
+        "fiber": 2
+      }
+    },
+    "r146": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/chicken-chile-stew",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 189,
+        "protein": 30,
+        "carbs": 5,
+        "fat": 5,
+        "sodium_mg": 90,
+        "fiber": 1
+      }
+    },
+    "r147": {
+      "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/strawberry-banana-yogurt-parfait",
+      "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+      "note": "Adaptare editorială în română; conversii aproximative, cantități pentru condimente și apă standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
+      "reference_nutrition": {
+        "kcal": 179,
+        "protein": 6,
+        "carbs": 36,
+        "fat": 2,
+        "sodium_mg": 190,
+        "fiber": 2
+      }
     }
   }
 }
