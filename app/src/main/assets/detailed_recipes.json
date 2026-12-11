@@ -1603,6 +1603,70 @@
         "Spală și taie {i033}. Adaugă {i333}, mărul și {i252} pregătite conform instrucțiunilor de pe ambalaj.",
         "Distribuie în porții și presară {i130} tocate. Păstrează resturile la frigider."
       ]
+    },
+    "r225": {
+      "steps": [
+        "Curăță {i002}, {i003} și {i001}; taie cuburi mici. Toacă {i013}, păstrând aproximativ o treime pentru final. Încălzește două cincimi din {i146} într-o oală și călește legumele 6 minute.",
+        "Încorporează {i138}, {i236}, jumătate din {i341}, {i166}, {i168}, {i110} și {i340} clătită. Fierbe la foc mic până lintea și cartofii sunt moi, circa 20–25 minute.",
+        "Oprește focul și pasează cu blenderul vertical. Încălzește separat uleiul rămas cu usturoiul și ardeiul Alep rămași, fără a arde usturoiul. Distribuie peste supă și servește cu {i037}."
+      ]
+    },
+    "r226": {
+      "steps": [
+        "Călește {i002} tocată în {i146}, până se înmoaie. Amestecă cu {i138} și {i343}, apoi ia vasul de pe foc.",
+        "Fierbe {i340} clătită cu două treimi din {i150} aproximativ 15–20 minute, până formează o pastă. Hidratează separat {i342} cu apa fierbinte rămasă, conform ambalajului.",
+        "Combină lintea, bulgurul și ceapa cu {i028}, {i117}, {i166}, {i341}, {i110} și {i111}. Lasă să se răcorească, apoi formează chiftele alungite cu mâinile curate.",
+        "Servește pe frunze din {i018}, cu {i037} tăiată felii. Păstrează resturile la frigider."
+      ]
+    },
+    "r227": {
+      "steps": [
+        "Rupe {i246} în bucăți mici și rumenește-le într-o tigaie cu aproximativ o treime din {i146}. Presară puțin din {i344}, {i110} și {i111}.",
+        "Spală {i239}, {i008}, {i007}, {i028}, {i023}, {i117} și {i272}. Taie legumele și verdeața și amestecă într-un bol.",
+        "Combină uleiul și condimentele rămase cu {i188}, {i345}, {i120} și {i346}. Adaugă dressingul peste salată, iar lipia chiar înainte de servire."
+      ]
+    },
+    "r228": {
+      "steps": [
+        "Încălzește cuptorul la 200°C. Curăță și taie {i001} în felii groase, apoi amestecă cu {i112}, {i124}, {i114}, {i110} și {i111}.",
+        "Unge vasul cu puțin din {i146}. Amestecă restul uleiului cu {i013} tocat, {i188} și {i236}; toarnă peste cartofi.",
+        "Coace acoperit 40 minute. Descoperă, presară {i084} și continuă 10–15 minute, până cartofii sunt fragezi. Adaugă {i117} înainte de servire."
+      ]
+    },
+    "r229": {
+      "steps": [
+        "Călește {i002} tocată în {i145}. Adaugă {i013}, {i168}, {i166}, {i123} și {i311}, amestecând scurt.",
+        "Curăță {i347}, taie cuburi și adaugă împreună cu {i139}, {i236} și {i348}. Fierbe 10 minute.",
+        "Adaugă {i340} clătită și fierbe încă aproximativ 20 minute, până dovleacul și lintea sunt moi. Presară {i167} și servește cu {i349} încălzită conform ambalajului."
+      ]
+    },
+    "r230": {
+      "steps": [
+        "Clătește {i340} și pune la fiert în {i150} cu {i110}. Redu focul și amestecă periodic până obții o consistență cremoasă; adaugă apă dacă este necesar.",
+        "Într-o tigaie separată, călește {i002} și {i013} tocate în {i145}. Încorporează {i123} și {i170} spre final.",
+        "Distribuie lintea în boluri, adaugă amestecul de ceapă, {i007} cuburi și {i167} tocat."
+      ]
+    },
+    "r231": {
+      "steps": [
+        "Încinge {i145} și călește {i002}, {i006} și {i013} tocate, până se înmoaie.",
+        "Clătește {i351}, adaugă cu {i206}, {i166}, {i114} și {i236}. Fierbe acoperit aproximativ 25–30 minute, până lintea este fragedă; completează cu apă dacă trebuie.",
+        "Descoperă și lasă lichidul să scadă. Încălzește {i099} și împarte umplutura între lipii."
+      ]
+    },
+    "r232": {
+      "steps": [
+        "Spală {i007}, {i350} și {i167}; curăță {i002}.",
+        "Taie roșiile cuburi, toacă ceapa și coriandrul. Îndepărtează semințele ardeiului și toacă fin; spală mâinile după manipulare.",
+        "Amestecă în bol cu {i189} și {i110}. Servește ca sos pentru tacos sau alte preparate. Păstrează la frigider."
+      ]
+    },
+    "r233": {
+      "steps": [
+        "Scurge și clătește {i201}. Curăță {i013}.",
+        "Pune năutul, usturoiul, {i188}, {i145}, {i199}, {i111} și {i166} în blender.",
+        "Mixează până obții o cremă. Ajustează consistența cu puțină apă potabilă dacă este nevoie. Servește alături de legume sau lipie și păstrează la frigider."
+      ]
     }
   }
 }
