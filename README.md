@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.8.0-dev
+## v0.9.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -60,3 +60,6 @@ Panou per zi cu energie și macronutrienți pe porție, progres către reperele 
 
 ## v0.8 — coș de cumpărături și prețuri datate
 Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; bani calculați în unități întregi. Patru observații online Auchan pentru demonstrarea integrării, din listările consultate la 10–11 decembrie 2026; nu sunt prețuri confirmate la o filială. Prețurile manuale sunt locale, pe lanț/ingredient, și au prioritate. Import local JSON prin selectorul Android, formatul `tools/import_prices.py date.csv --authorized`; maximum 1 MB, cu validarea unităților, datei și sursei. Observațiile din diverse magazine ale aceluiași lanț pot diferi; totalul este o estimare, nu garanție de stoc/preț. Datele mai vechi de 30 zile nu intră în total; lipsurile sunt explicite. Nu se declară buget respectat când coșul are date incomplete. Simularea fictivă este dezactivată în UI. Nu există sincronizare comercială automată; este necesar un acord/sursă autorizată pentru acoperirea tuturor produselor. Prețurile nu optimizează automat meniul în această versiune. Teste de matematică Java în CI. Sursa de referință pentru cercetare: https://monitorulpreturilor.info/ .
+
+## v0.9 — catalog și gătit ghidat
+126 rețete (16 gustări, dintre care 12 noi), 184 ingrediente, 791 legături rețetă–ingredient. Toate cele 126 au instrucțiuni detaliate editoriale cu referințe la cantități și echipamente; testele verifică exact corespondența ingredientelor, nu gustul, timpul efectiv sau validarea medicală. Rețetele nu au fost testate în bucătărie. Filtre pe tipul mesei, listă bifabilă de ingrediente pregătite, indicator de progres în modul gătit, ajustare porții și credite foto cu link la licență. 19 fișiere foto configurate (9 noi, surse și licențe CC documentate); descărcarea în build poate eșua. Fotografiile sunt ilustrative, nu garanție de aspect final. Fotografiile pentru toate rețetele, verificarea practică a gramajelor și prețurile complete rămân de realizat. Gustările internaționale pot completa meniurile cu bucătării selectate.
