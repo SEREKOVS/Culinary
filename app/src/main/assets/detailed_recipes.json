@@ -1395,26 +1395,30 @@
     },
     "r195": {
       "steps": [
-        "Șterge {i056} cu hârtie de bucătărie. Amestecă-le cu {i146}, {i110}, {i197}, {i310} și {i169}.",
-        "Gătește în coș la 200°C, în tranșe, circa 8 minute pe fiecare parte. Verifică 74°C în partea groasă, fără să atingi osul cu termometrul."
+        "Tamponează {i056} cu hârtie de bucătărie și aruncă hârtia. Nu spăla puiul crud.",
+        "Amestecă aripioarele cu {i146}, {i110}, {i197}, {i310} și {i169}. Spală mâinile și ustensilele folosite pentru carnea crudă.",
+        "Așază aripioarele în coș fără suprapunere. Gătește la 200°C circa 8 minute pe fiecare parte; verifică minimum 74°C în partea groasă, fără să atingi osul cu termometrul."
       ]
     },
     "r196": {
       "steps": [
-        "Spală {i025} și taie bastonașe uniforme. Amestecă într-un bol cu {i146}, {i120}, {i226} și {i311}.",
-        "Coace la 175°C aproximativ 25–27 minute; întoarce la jumătate. Scoate când interiorul este moale. Nu aglomera coșul."
+        "Spală {i025} și taie bastonașe de grosime uniformă; tamponează-le până sunt uscate.",
+        "Într-un bol, distribuie {i146}, {i120}, {i226} și {i311} peste bastonașe. Preîncălzește aparatul la 175°C dacă manualul o cere.",
+        "Coace aproximativ 25–27 minute în tranșe, întorcând la jumătate, până interiorul este moale. Servește cald."
       ]
     },
     "r197": {
       "steps": [
-        "Taie {i312} în jumătăți, amestecă cu {i146}, {i111}, {i197} și jumătate din {i084}.",
-        "Gătește la 175°C circa 14 minute, amestecând la jumătate. Adaugă parmezanul rămas și rumenește la 190°C câteva minute, până este fragedă."
+        "Spală {i312}, îndepărtează frunzele deteriorate și taie fiecare căpățână în jumătate.",
+        "Amestecă cu {i146}, {i111}, {i197} și jumătate din {i084}. Așază în coș într-un strat aerisit.",
+        "Gătește la 175°C aproximativ 14 minute, amestecând la jumătate. Presară parmezanul rămas și rumenește la 190°C câteva minute, până legumele devin fragede."
       ]
     },
     "r198": {
       "steps": [
-        "Amestecă {i314}, {i112}, {i110}, {i111}, {i315}, {i219} și {i197}. Unge {i313} cu {i146} și distribuie condimentele.",
-        "Gătește la 200°C, întorcând după 6 minute. Verifică temperatura după 12 minute și continuă dacă este necesar până la 63°C în centru. Lasă carnea 3 minute la odihnă."
+        "Combină {i314}, {i112}, {i110}, {i111}, {i315}, {i219} și {i197} într-un vas.",
+        "Unge {i313} cu {i146}, apoi distribuie condimentele pe ambele fețe. Preîncălzește air fryer-ul la 200°C.",
+        "Gătește aproximativ 12 minute, întorcând la jumătate. Continuă dacă este necesar până la 63°C în centru, măsurat fără atingerea osului. Lasă 3 minute la odihnă."
       ]
     },
     "r199": {
@@ -1433,26 +1437,30 @@
     },
     "r201": {
       "steps": [
-        "Încălzește {i240} împreună cu {i191} într-o cratiță. Adaugă {i316}; gătește la foc mic 25–30 minute, amestecând ocazional.",
-        "Încorporează {i259} ras și {i028} tocată. Taie {i007} cuburi și pune deasupra. Distribuie în porții egale."
+        "Încălzește {i240} împreună cu {i191} într-o cratiță până aproape de fierbere.",
+        "Adaugă {i316}; gătește la foc mic 25–30 minute, amestecând periodic, până ovăzul devine fraged și lichidul se absoarbe.",
+        "Încorporează {i259} ras și {i028} tocată. Taie {i007} cuburi și distribuie deasupra porțiilor."
       ]
     },
     "r202": {
       "steps": [
         "Bate {i152} cu {i240}, {i110}, {i111} și {i206}. Gătește în {i145} până ouăle sunt închegate.",
-        "Încălzește separat {i317} și {i099}. Taie {i007} cuburi și rade {i162}. Împarte umplutura între lipii și rulează."
+        "Încălzește separat {i317} și {i099}. Taie {i007} cuburi și rade {i162}.",
+        "Distribuie fasolea, ouăle, brânza și roșiile pe lipii. Rulează fiecare lipie și servește imediat."
       ]
     },
     "r203": {
       "steps": [
-        "Folosește {i318} gata fierte și răcite la frigider. Spală și taie {i007}, {i015} în bucăți mici și feliază {i202}.",
-        "Amestecă legumele și pastele, adaugă {i319}, {i084} ras și {i320}. Servește rece; păstrează la frigider."
+        "Folosește {i318} gata fierte și răcite la frigider. Spală {i007} și {i015}.",
+        "Taie roșiile și broccoli în bucăți mici și feliază {i202}. Adaugă peste paste împreună cu {i319} și {i084} ras.",
+        "Încorporează {i320} și amestecă ușor. Servește rece și păstrează resturile la frigider în maximum două ore."
       ]
     },
     "r204": {
       "steps": [
-        "Clătește {i103}, fierbe în {i150} cu {i110} circa 15–20 minute, până boabele sunt moi, dar întregi. Scurge și răcește rapid.",
-        "Combină cu {i244} deja fiert, {i320}, {i007}, {i266}, {i002}, {i031} și {i321}, toate tocate. Adaugă {i117}. Păstrează la rece până la servire."
+        "Clătește {i103} și fierbe în {i150} cu {i110} circa 15–20 minute, până boabele sunt moi, dar întregi. Scurge și răcește rapid.",
+        "Spală și toacă {i007}, {i266}, {i002}, {i031} și {i117}. Feliază {i321}.",
+        "Amestecă lintea cu {i244} gata fiert și răcit, legumele, măslinele, verdeața și {i320}. Păstrează la frigider până la servire."
       ]
     }
   }
