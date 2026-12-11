@@ -2325,6 +2325,55 @@
       "category": "lactate",
       "unit": "g",
       "allergens": "lapte"
+    },
+    {
+      "id": "i333",
+      "name": "stafide fără zahăr adăugat",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i334",
+      "name": "mure proaspete",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i335",
+      "name": "tofu mătăsos (silken)",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": "soia"
+    },
+    {
+      "id": "i336",
+      "name": "băutură de soia cu vanilie",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "soia"
+    },
+    {
+      "id": "i337",
+      "name": "suc de portocale 100%",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": ""
+    },
+    {
+      "id": "i338",
+      "name": "piure de mere fără zahăr adăugat",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i339",
+      "name": "mure congelate fără zahăr",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -11600,6 +11649,390 @@
         {
           "id": "i193",
           "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "r215",
+      "title": "Biscuiți cu banane, ovăz și stafide",
+      "meal": "gustare",
+      "servings": 7,
+      "minutes": 25,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i035",
+          "quantity": 236
+        },
+        {
+          "id": "i092",
+          "quantity": 80
+        },
+        {
+          "id": "i120",
+          "quantity": 1.3
+        },
+        {
+          "id": "i242",
+          "quantity": 2.5
+        },
+        {
+          "id": "i333",
+          "quantity": 75
+        }
+      ]
+    },
+    {
+      "id": "r216",
+      "title": "Ovăz la cuptor cu zmeură și mure",
+      "meal": "mic_dejun",
+      "servings": 6,
+      "minutes": 45,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i092",
+          "quantity": 160
+        },
+        {
+          "id": "i136",
+          "quantity": 4
+        },
+        {
+          "id": "i120",
+          "quantity": 2.6
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i314",
+          "quantity": 110
+        },
+        {
+          "id": "i242",
+          "quantity": 7.5
+        },
+        {
+          "id": "i240",
+          "quantity": 480
+        },
+        {
+          "id": "i332",
+          "quantity": 19
+        },
+        {
+          "id": "i043",
+          "quantity": 125
+        },
+        {
+          "id": "i334",
+          "quantity": 145
+        }
+      ]
+    },
+    {
+      "id": "r217",
+      "title": "Smoothie de afine, banane și tofu",
+      "meal": "gustare",
+      "servings": 4,
+      "minutes": 5,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i252",
+          "quantity": 110
+        },
+        {
+          "id": "i035",
+          "quantity": 118
+        },
+        {
+          "id": "i336",
+          "quantity": 240
+        },
+        {
+          "id": "i335",
+          "quantity": 85
+        },
+        {
+          "id": "i337",
+          "quantity": 120
+        },
+        {
+          "id": "i189",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r218",
+      "title": "Chipsuri de mere cu scorțișoară",
+      "meal": "gustare",
+      "servings": 2,
+      "minutes": 130,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i033",
+          "quantity": 440
+        },
+        {
+          "id": "i120",
+          "quantity": 1.3
+        }
+      ]
+    },
+    {
+      "id": "r219",
+      "title": "Omletă în cană cu ardei și cheddar",
+      "meal": "mic_dejun",
+      "servings": 1,
+      "minutes": 13,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i240",
+          "quantity": 30
+        },
+        {
+          "id": "i110",
+          "quantity": 0.3
+        },
+        {
+          "id": "i111",
+          "quantity": 0.2
+        },
+        {
+          "id": "i006",
+          "quantity": 40
+        },
+        {
+          "id": "i162",
+          "quantity": 14
+        },
+        {
+          "id": "i145",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "r220",
+      "title": "Budincă rece de banane și tofu",
+      "meal": "desert",
+      "servings": 7,
+      "minutes": 15,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i335",
+          "quantity": 454
+        },
+        {
+          "id": "i035",
+          "quantity": 354
+        },
+        {
+          "id": "i126",
+          "quantity": 25
+        },
+        {
+          "id": "i242",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r221",
+      "title": "Sos de fructe de pădure",
+      "meal": "sos",
+      "servings": 9,
+      "minutes": 20,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i150",
+          "quantity": 60
+        },
+        {
+          "id": "i309",
+          "quantity": 8
+        },
+        {
+          "id": "i126",
+          "quantity": 67
+        },
+        {
+          "id": "i252",
+          "quantity": 300
+        },
+        {
+          "id": "i339",
+          "quantity": 290
+        }
+      ]
+    },
+    {
+      "id": "r222",
+      "title": "Brioșe integrale cu afine și piure de mere",
+      "meal": "gustare",
+      "servings": 12,
+      "minutes": 35,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i249",
+          "quantity": 180
+        },
+        {
+          "id": "i126",
+          "quantity": 100
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i136",
+          "quantity": 8
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i145",
+          "quantity": 80
+        },
+        {
+          "id": "i240",
+          "quantity": 80
+        },
+        {
+          "id": "i338",
+          "quantity": 122
+        },
+        {
+          "id": "i252",
+          "quantity": 296
+        }
+      ]
+    },
+    {
+      "id": "r223",
+      "title": "Chec integral cu banane și ovăz",
+      "meal": "gustare",
+      "servings": 12,
+      "minutes": 65,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i092",
+          "quantity": 80
+        },
+        {
+          "id": "i240",
+          "quantity": 60
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i145",
+          "quantity": 80
+        },
+        {
+          "id": "i126",
+          "quantity": 100
+        },
+        {
+          "id": "i035",
+          "quantity": 225
+        },
+        {
+          "id": "i249",
+          "quantity": 180
+        },
+        {
+          "id": "i136",
+          "quantity": 8
+        },
+        {
+          "id": "i250",
+          "quantity": 4.6
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        }
+      ]
+    },
+    {
+      "id": "r224",
+      "title": "Muesli cu fructe uscate, afine și nuci",
+      "meal": "mic_dejun",
+      "servings": 5,
+      "minutes": 365,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i230",
+          "quantity": 245
+        },
+        {
+          "id": "i092",
+          "quantity": 80
+        },
+        {
+          "id": "i240",
+          "quantity": 120
+        },
+        {
+          "id": "i333",
+          "quantity": 75
+        },
+        {
+          "id": "i033",
+          "quantity": 60
+        },
+        {
+          "id": "i252",
+          "quantity": 74
+        },
+        {
+          "id": "i130",
+          "quantity": 30
         }
       ]
     }
