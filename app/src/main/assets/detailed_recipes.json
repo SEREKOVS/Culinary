@@ -1667,6 +1667,77 @@
         "Pune năutul, usturoiul, {i188}, {i145}, {i199}, {i111} și {i166} în blender.",
         "Mixează până obții o cremă. Ajustează consistența cu puțină apă potabilă dacă este nevoie. Servește alături de legume sau lipie și păstrează la frigider."
       ]
+    },
+    "r234": {
+      "steps": [
+        "Taie {i002} în felii subțiri. Într-o oală cu fund gros încălzește {i332} și {i146}; gătește ceapa la foc mic, amestecând des, până capătă o culoare aurie intensă.",
+        "Adaugă {i126}, {i013} tocat și {i090}, amestecă un minut. Încorporează treptat {i352}; fierbe la foc mic aproximativ 25–30 minute.",
+        "Prăjește feliile de {i353}. Împarte supa în vase termorezistente, așază pâinea deasupra și presară {i354} ras. Gratinează sub rezistența cuptorului până se topește brânza."
+      ]
+    },
+    "r235": {
+      "steps": [
+        "Încălzește {i146} și jumătate din {i332} într-o cratiță. Rumenește {i364} pe ambele fețe; mută temporar pe o farfurie separată.",
+        "În untul rămas călește {i002} tocată, apoi adaugă {i013}, {i019} feliate și {i138}. Toarnă {i191} și adaugă {i307}.",
+        "Pune puiul în sos și fierbe acoperit la foc mic până carnea este fragedă și atinge cel puțin 74°C. Descoperă și mai fierbe sosul câteva minute dacă este prea lichid."
+      ]
+    },
+    "r236": {
+      "steps": [
+        "Curăță {i001} și {i002}, taie cuburi. Spală atent {i014} și feliază partea albă.",
+        "Topește {i332}, călește legumele la foc mic aproximativ 10 minute fără rumenire. Adaugă {i236} și fierbe până cartofii sunt fragezi.",
+        "Oprește focul și pasează cu blenderul vertical. Adaugă {i151} și {i144}; încălzește ușor fără clocot puternic. Presară {i271} tocat."
+      ]
+    },
+    "r237": {
+      "steps": [
+        "Spală {i289} și {i007}, îndepărtează semințele ardeiului și taie legumele. Curăță {i186} și {i013}; rupe {i093} în bucăți.",
+        "Mixează legumele și pâinea cu {i137}, {i236}, {i146}, {i355}, {i217} și {i126}, până amestecul devine fin.",
+        "Răcește la frigider și distribuie în boluri. Presară {i115}; servește drept acompaniament."
+      ]
+    },
+    "r238": {
+      "steps": [
+        "Spală {i007} și taie-le. Mixează-le și trece piureul prin sită dacă dorești o textură fină.",
+        "Rupe {i093} în bucăți, lasă să se înmoaie în piure. Adaugă {i013} și {i110}, apoi mixează.",
+        "Încorporează treptat {i146} în timp ce mixezi. Răcește la frigider și servește în boluri."
+      ]
+    },
+    "r239": {
+      "steps": [
+        "Înmoaie {i108} peste noapte la frigider, apoi scurge. Fierbe în apă proaspătă din {i150} până boabele sunt moi, completând cu apă dacă e necesar.",
+        "Adaugă {i003} cuburi, jumătate din {i002} și {i119}. Continuă fierberea până legumele devin moi. Adaugă {i017} spălat în ultimele minute.",
+        "Călește restul cepei în {i146}, cu {i013}, {i007} cuburi și {i111}. Amestecă sosul în oală și adaugă {i110}.",
+        "Fierbe separat {i152} până sunt tari, curăță și feliază. Distribuie peste tocăniță cu {i117}."
+      ]
+    },
+    "r240": {
+      "steps": [
+        "Rade {i001} curățați și stoarce-i într-un prosop curat pentru a elimina apa în exces.",
+        "Amestecă cartofii cu {i152}, {i002} rasă, {i110} și {i090}. Încălzește o tigaie cu o parte din {i332} și {i145}.",
+        "Formează clătite subțiri cu lingura și rumenește-le 3–4 minute pe fiecare parte, până interiorul este complet gătit. Adaugă restul grăsimii treptat. Servește alături de {i338}."
+      ]
+    },
+    "r241": {
+      "steps": [
+        "Clătește {i351}. Taie {i001}, {i002}, {i003}, {i004}, {i031} și {i069} cuburi. Încinge {i145} și călește ceapa cu baconul.",
+        "Pune lintea, legumele, {i150}, {i362} și {i119}; fierbe la foc mic până lintea este fragedă. Completează cu apă dacă trebuie.",
+        "Adaugă {i361} feliați și încălzește conform ambalajului. Încorporează {i128}, {i363}, {i110}, {i111} și {i117} tocat."
+      ]
+    },
+    "r242": {
+      "steps": [
+        "Încălzește cuptorul la 190°C. Curăță {i356}, scoate cotorul, taie felii și distribuie în vas. Adaugă aproximativ o cincime din {i357}.",
+        "Combină {i090}, zahărul rămas și {i332} rece, tăiat cuburi. Freacă ușor între degete până obții firimituri.",
+        "Acoperă merele cu firimiturile, fără a tasa. Coace aproximativ 40 minute, până merele sunt moi și crusta aurie. Lasă câteva minute înainte de servire."
+      ]
+    },
+    "r243": {
+      "steps": [
+        "Încălzește cuptorul la 220°C. Combină {i358}, {i136} și {i110}; încorporează {i332} cuburi până obții firimituri. Adaugă {i126}.",
+        "Amestecă {i144}, {i242} și {i188}; toarnă în bol și adună aluatul fără frământare excesivă.",
+        "Întinde aluatul la aproximativ 4 cm și decupează discuri. Bate {i152}, unge suprafața discurilor și coace 10–12 minute, până devin aurii. Servește cu {i359} și {i360}."
+      ]
     }
   }
 }
