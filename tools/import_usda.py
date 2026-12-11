@@ -8,6 +8,10 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i342':(['Bulgur, dry'],1),
+'i346':(['Spices, allspice, ground'],1),
+'i347':(['Squash, winter, butternut, raw'],1),
+
 'i333':(['Raisins, seedless'],1),
 'i334':(['Blackberries, raw'],1),
 'i335':(['Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)'],1),
