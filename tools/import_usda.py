@@ -8,6 +8,14 @@ URL='https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2
 # Exact description candidates, no fuzzy matching. Recipe quantity must be edible raw/drained weight.
 # ML and pieces need an explicit approximate density / edible weight.
 MAP={
+'i353':(['Bread, french or vienna (includes sourdough)'],1),
+'i354':(['Cheese, gruyere'],1),
+'i355':(['Vinegar, red wine'],1.01),
+'i356':(['Apples, raw, without skin'],1),
+'i357':(['Sugars, brown'],1),
+'i359':(['Jams and preserves'],1),
+'i362':(['Spices, marjoram, dried'],1),
+
 'i342':(['Bulgur, dry'],1),
 'i346':(['Spices, allspice, ground'],1),
 'i347':(['Squash, winter, butternut, raw'],1),
