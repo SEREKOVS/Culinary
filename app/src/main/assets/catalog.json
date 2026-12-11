@@ -8003,6 +8003,78 @@
           "quantity": 125
         }
       ]
+    },
+    {
+      "id": "r157",
+      "title": "Prăjitură de ovăz cu banane și afine",
+      "meal": "gustare",
+      "servings": 6,
+      "minutes": 65,
+      "steps": "Preparare adaptată din sursa indicată; consultă pașii detaliați.",
+      "review": "draft",
+      "cuisine": "us",
+      "ingredients": [
+        {
+          "id": "i249",
+          "quantity": 57
+        },
+        {
+          "id": "i251",
+          "quantity": 50
+        },
+        {
+          "id": "i092",
+          "quantity": 40
+        },
+        {
+          "id": "i250",
+          "quantity": 0.6
+        },
+        {
+          "id": "i136",
+          "quantity": 1
+        },
+        {
+          "id": "i120",
+          "quantity": 1.3
+        },
+        {
+          "id": "i226",
+          "quantity": 1.1
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i035",
+          "quantity": 115
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i126",
+          "quantity": 25
+        },
+        {
+          "id": "i145",
+          "quantity": 30
+        },
+        {
+          "id": "i242",
+          "quantity": 2.5
+        },
+        {
+          "id": "i252",
+          "quantity": 75
+        },
+        {
+          "id": "i190",
+          "quantity": 3
+        }
+      ]
     }
   ]
 }
