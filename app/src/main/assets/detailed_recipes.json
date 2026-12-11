@@ -1030,7 +1030,7 @@
       "steps": [
         "Încinge {i146} la foc mediu; toacă {i002}, {i006} și {i013}, călește 5 minute.",
         "Taie {i054} fâșii și gătește 5–10 minute. Adaugă {i227}, {i191}, {i188}, {i166}, {i119}, {i150} și {i212}.",
-        "Acoperă și fierbe 10 minute sau până puiul atinge 74°C. Scoate dafinul, adaugă {i167}, {i228} scurse și {i141} tocate."
+        "Acoperă și fierbe 10 minute sau până puiul atinge 74°C. Scoate dafinul, adaugă {i167}, {i228} scurse și {i257} tocate."
       ]
     },
     "r146": {
@@ -1116,6 +1116,52 @@
         "Zdrobește {i035}. Într-un alt vas, amestecă banana cu {i152}, {i126}, {i145} și {i242}. Încorporează în ingredientele uscate, fără a bate excesiv.",
         "Dezgheață {i252} la frigider, trece prin făina rezervată și încorporează ușor în aluat. Unge o tavă de aproximativ 20 × 20 cm cu {i190} pentru cantitatea de bază.",
         "Coace 40–45 minute, până aluatul este rumen și o scobitoare introdusă în centru iese curată. Lasă să se răcească și taie în porții egale."
+      ]
+    },
+    "r158": {
+      "steps": [
+        "Spală {i011}, {i007} și {i019}. Taie dovleceii cuburi, roșia cuburi și ciupercile felii. Curăță și feliază {i002}.",
+        "Pune legumele și {i232} într-un vas de aproximativ 2 litri, potrivit pentru microunde. Gătește la putere mare 7–10 minute, până legumele se înmoaie.",
+        "Presară {i259} ras, încălzește încă 30 secunde și lasă 2–3 minute înainte de servire."
+      ]
+    },
+    "r159": {
+      "steps": [
+        "Fierbe {i260} în apă conform ambalajului, aproximativ 8–9 minute. Scurge și răcește sub apă potabilă rece.",
+        "Spală {i237}, {i266} și {i011}; taie roșiile în jumătăți, ardeiul fâșii și dovleceii cuburi mici. Feliază {i186}. Scurge și clătește {i201}.",
+        "Combină legumele și năutul cu pastele. Adaugă {i115} tocat, {i110} și {i111}. Amestecă separat {i146} și {i238}, apoi toarnă peste salată.",
+        "Distribuie în porții și presară {i084} ras. Servește imediat sau păstrează la frigider."
+      ]
+    },
+    "r160": {
+      "steps": [
+        "Adu {i150} la fierbere și dizolvă {i262}. Adaugă {i001} tăiați bastonașe și {i003} rondele. Fierbe 5 minute.",
+        "Taie {i256} cuburi, păstrând aproximativ o cincime în bucăți mari. Scurge și clătește {i143}. Adaugă dovleceii, porumbul, {i113}, {i013}, {i028}, {i029} și {i002} tocate. Fierbe 15 minute.",
+        "Scoate bucățile mari de dovlecel și pasează-le în siguranță conform instrucțiunilor blenderului. Pune piureul înapoi și fierbe încă 10 minute.",
+        "Adaugă {i007} cuburi, mai fierbe 5 minute și lasă 10 minute acoperit înainte de servire."
+      ]
+    },
+    "r161": {
+      "steps": [
+        "Dezgheață {i263} într-un vas potrivit pentru microunde, acoperit lejer, la putere medie 5–10 minute.",
+        "Curăță și rade {i033}. Păstrează aproximativ 30 g pentru servire. Încălzește {i146} și călește restul merelor 5 minute.",
+        "Adaugă piureul de dovleac și {i265}. Toarnă treptat {i264}, amestecând continuu. Asezonează cu {i110} și {i111}.",
+        "Încălzește până aproape de fierbere. Distribuie în boluri și adaugă merele păstrate."
+      ]
+    },
+    "r162": {
+      "steps": [
+        "Fierbe {i150}, adaugă {i261} și gătește aproximativ 8 minute sau conform ambalajului. Scurge pastele.",
+        "Încinge {i145} într-o tigaie antiaderentă. Toacă {i013} și gătește 15–20 secunde, amestecând.",
+        "Spală și rade {i011}. Adaugă în tigaie cu {i110} și {i111}, gătește aproximativ 10 minute, apoi încorporează pastele și încălzește 2 minute.",
+        "Presară {i084} ras. Servește ca garnitură; porțiile din sursă sunt mici."
+      ]
+    },
+    "r163": {
+      "steps": [
+        "Spală {i017}, {i239}, {i006}, {i237}, {i015}, {i016}, {i256}, {i008}, {i003} și {i011}.",
+        "Taie legumele în bucăți potrivite pentru salată, iar frunzele rupe-le cu mâna. Amestecă într-un bol mare.",
+        "Combină {i146} cu {i188}, adaugă peste salată și distribuie în porții. Dressingul simplu este alegerea Culinary, nu o cantitate indicată de sursă."
       ]
     }
   }
