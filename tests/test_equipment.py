@@ -11,7 +11,7 @@ class EquipmentTest(unittest.TestCase):
         for rid,required in self.equipment.items():
             self.assertIsInstance(required,list,rid)
             self.assertEqual(len(required),len(set(required)),rid)
-            self.assertLessEqual(set(required),{'stove','oven','blender','stove_or_grill'},rid)
+            self.assertLessEqual(set(required),{'stove','oven','blender','stove_or_grill','microwave'},rid)
     def test_known_recipes(self):
         self.assertEqual(self.equipment['r002'],['oven'])
         self.assertEqual(self.equipment['r005'],['stove'])
