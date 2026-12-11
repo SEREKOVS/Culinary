@@ -1046,6 +1046,69 @@
         "Distribuie {i230}, fructele și biscuiții în pahare, în straturi alternante, în funcție de numărul de porții.",
         "Servește imediat sau păstrează acoperit la frigider maximum două ore înainte de servire. Ingredientul decorativ opțional din sursă nu este inclus."
       ]
+    },
+    "r148": {
+      "steps": [
+        "Încinge {i146} într-o oală mare. Toacă {i003}, {i031} și {i002}; călește la foc mediu până ceapa se înmoaie.",
+        "Adaugă {i013} tocat, {i114}, {i232} și {i111}; amestecă două minute.",
+        "Clătește {i103}; pune în oală cu {i254}, {i255} și {i150}. Adu la fierbere, apoi fierbe acoperit cel puțin o oră, până lintea este complet moale."
+      ]
+    },
+    "r149": {
+      "steps": [
+        "Călește {i002} tocată în {i146} timp de 5 minute. Taie {i006} cuburi, adaugă și gătește acoperit alte 5 minute.",
+        "Adaugă {i013} zdrobit, {i166} și {i114}; amestecă un minut. Toarnă {i236} și pune {i235}; fierbe acoperit 10 minute sau conform ambalajului.",
+        "Scurge și clătește {i224}, adaugă în tigaie și încălzește 5 minute. Împarte în porții."
+      ]
+    },
+    "r150": {
+      "steps": [
+        "Scurge și clătește {i201}. Spală și taie în jumătăți {i237}.",
+        "Bate cu telul {i146}, {i238}, {i114}, {i111} și {i203} până se combină.",
+        "Amestecă năutul și roșiile cu dressingul. Spală {i239}, distribuie frunzele în boluri și pune salata deasupra."
+      ]
+    },
+    "r151": {
+      "steps": [
+        "Curăță {i051} și {i035}, taie bucăți.",
+        "Pune fructele în blender cu {i240} și {i253}.",
+        "Mixează până amestecul devine omogen și spumos; servește imediat."
+      ]
+    },
+    "r152": {
+      "steps": [
+        "Spală {i041}, îndepărtează codițele și curăță {i035}.",
+        "Pune în blender fructele, {i241}, {i199}, {i242} și {i253}.",
+        "Mixează până devine cremos și distribuie în pahare. Servește imediat."
+      ]
+    },
+    "r153": {
+      "steps": [
+        "Încălzește {i146} într-un wok. Toacă {i013}, {i125} și {i028}; gătește un minut.",
+        "Scurge {i243}, adaugă și gătește 1–2 minute. Adaugă {i245}, încălzește complet.",
+        "Pune {i244}, păstrat anterior la frigider în condiții sigure; încălzește până aburește peste tot. Amestecă cu {i193} și {i178}. Servește imediat."
+      ]
+    },
+    "r154": {
+      "steps": [
+        "Încălzește cuptorul la 230°C. Pune {i246} pe o tavă.",
+        "Distribuie uniform {i248}, {i222} cuburi, {i247} tocat, {i084} ras și {i115} tocat peste lipii.",
+        "Coace 5–8 minute, până marginile sunt rumene și puiul reîncălzit atinge 74°C. Servește imediat."
+      ]
+    },
+    "r155": {
+      "steps": [
+        "Amestecă {i249}, {i126}, {i136}, {i250}, {i110}, {i120} și {i226}. Separat, bate {i216}, {i145}, {i152} și {i242}.",
+        "Încorporează lichidul în amestecul uscat. Aluatul trebuie să fie gros. Unge o tigaie antiaderentă cu {i190} și încălzește la foc mediu.",
+        "Pentru cantitatea de bază, formează șase clătite din câte aproximativ 60 ml de aluat. Coace 2–3 minute până apar bule, întoarce și mai coace 1–2 minute; interiorul trebuie să atingă 74°C. Distribuie în porții egale."
+      ]
+    },
+    "r156": {
+      "steps": [
+        "Amestecă {i092}, {i199} și {i240} într-un vas curat.",
+        "Spală {i042} și {i033}; taie mărul cuburi. Adaugă fructele sau păstrează-le separat la frigider până la servire.",
+        "Acoperă și lasă la frigider 6–12 ore. Distribuie în porții și păstrează la rece."
+      ]
     }
   }
 }
