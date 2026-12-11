@@ -2458,6 +2458,97 @@
       "category": "leguminoase",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i352",
+      "name": "supă concentrată de vită gata preparată",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "țelină posibilă;gluten posibil"
+    },
+    {
+      "id": "i353",
+      "name": "baghetă de grâu",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i354",
+      "name": "brânză Gruyère",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i355",
+      "name": "oțet de vin roșu",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "sulfiți posibili"
+    },
+    {
+      "id": "i356",
+      "name": "mere acrișoare pentru copt",
+      "category": "fructe",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i357",
+      "name": "zahăr brun fin",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i358",
+      "name": "făină cu agent de creștere",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i359",
+      "name": "gem de căpșuni",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i360",
+      "name": "smântână groasă tip clotted cream",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte"
+    },
+    {
+      "id": "i361",
+      "name": "crenvurști tip Frankfurt",
+      "category": "carne",
+      "unit": "g",
+      "allergens": "lapte posibil;muștar posibil"
+    },
+    {
+      "id": "i362",
+      "name": "măghiran uscat",
+      "category": "condimente",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i363",
+      "name": "oțet de vin alb",
+      "category": "lichide",
+      "unit": "ml",
+      "allergens": "sulfiți posibili"
+    },
+    {
+      "id": "i364",
+      "name": "pulpă întreagă de pui cu os",
+      "category": "carne",
+      "unit": "g",
+      "allergens": ""
     }
   ],
   "cuisines": [
@@ -12637,6 +12728,510 @@
         {
           "id": "i166",
           "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "r234",
+      "title": "Supă franțuzească de ceapă cu Gruyère, fără vin",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 85,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "fr",
+      "ingredients": [
+        {
+          "id": "i332",
+          "quantity": 50
+        },
+        {
+          "id": "i146",
+          "quantity": 15
+        },
+        {
+          "id": "i002",
+          "quantity": 1000
+        },
+        {
+          "id": "i126",
+          "quantity": 4
+        },
+        {
+          "id": "i013",
+          "quantity": 12
+        },
+        {
+          "id": "i090",
+          "quantity": 16
+        },
+        {
+          "id": "i352",
+          "quantity": 1550
+        },
+        {
+          "id": "i353",
+          "quantity": 160
+        },
+        {
+          "id": "i354",
+          "quantity": 140
+        }
+      ]
+    },
+    {
+      "id": "r235",
+      "title": "Pui chasseur cu ciuperci, fără vin",
+      "meal": "cina",
+      "servings": 4,
+      "minutes": 110,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "fr",
+      "ingredients": [
+        {
+          "id": "i146",
+          "quantity": 5
+        },
+        {
+          "id": "i332",
+          "quantity": 25
+        },
+        {
+          "id": "i364",
+          "quantity": 1000
+        },
+        {
+          "id": "i002",
+          "quantity": 120
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i019",
+          "quantity": 200
+        },
+        {
+          "id": "i138",
+          "quantity": 32
+        },
+        {
+          "id": "i307",
+          "quantity": 3
+        },
+        {
+          "id": "i191",
+          "quantity": 725
+        }
+      ]
+    },
+    {
+      "id": "r236",
+      "title": "Supă cremă de praz și cartofi (Vichyssoise)",
+      "meal": "pranz",
+      "servings": 6,
+      "minutes": 45,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "fr",
+      "ingredients": [
+        {
+          "id": "i332",
+          "quantity": 50
+        },
+        {
+          "id": "i001",
+          "quantity": 450
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i014",
+          "quantity": 450
+        },
+        {
+          "id": "i236",
+          "quantity": 1000
+        },
+        {
+          "id": "i151",
+          "quantity": 142
+        },
+        {
+          "id": "i144",
+          "quantity": 125
+        },
+        {
+          "id": "i271",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r237",
+      "title": "Gazpacho cu ardei, roșii și busuioc",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 20,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "es",
+      "ingredients": [
+        {
+          "id": "i186",
+          "quantity": 100
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i289",
+          "quantity": 150
+        },
+        {
+          "id": "i007",
+          "quantity": 480
+        },
+        {
+          "id": "i093",
+          "quantity": 30
+        },
+        {
+          "id": "i137",
+          "quantity": 500
+        },
+        {
+          "id": "i236",
+          "quantity": 300
+        },
+        {
+          "id": "i146",
+          "quantity": 75
+        },
+        {
+          "id": "i355",
+          "quantity": 60
+        },
+        {
+          "id": "i217",
+          "quantity": 5
+        },
+        {
+          "id": "i126",
+          "quantity": 4
+        },
+        {
+          "id": "i115",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r238",
+      "title": "Salmorejo – cremă rece de roșii cu pâine",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 20,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "es",
+      "ingredients": [
+        {
+          "id": "i007",
+          "quantity": 1000
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i093",
+          "quantity": 200
+        },
+        {
+          "id": "i146",
+          "quantity": 109
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r239",
+      "title": "Tocăniță madrilenă de năut cu spanac și ou",
+      "meal": "pranz",
+      "servings": 6,
+      "minutes": 160,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "es",
+      "ingredients": [
+        {
+          "id": "i108",
+          "quantity": 500
+        },
+        {
+          "id": "i017",
+          "quantity": 250
+        },
+        {
+          "id": "i003",
+          "quantity": 150
+        },
+        {
+          "id": "i002",
+          "quantity": 240
+        },
+        {
+          "id": "i007",
+          "quantity": 120
+        },
+        {
+          "id": "i152",
+          "quantity": 2
+        },
+        {
+          "id": "i146",
+          "quantity": 100
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i119",
+          "quantity": 0.4
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i117",
+          "quantity": 10
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i150",
+          "quantity": 2400
+        }
+      ]
+    },
+    {
+      "id": "r240",
+      "title": "Kartoffelpuffer – clătite germane de cartofi",
+      "meal": "garnitura",
+      "servings": 4,
+      "minutes": 60,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "de",
+      "ingredients": [
+        {
+          "id": "i001",
+          "quantity": 900
+        },
+        {
+          "id": "i152",
+          "quantity": 3
+        },
+        {
+          "id": "i002",
+          "quantity": 80
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i090",
+          "quantity": 32
+        },
+        {
+          "id": "i332",
+          "quantity": 20
+        },
+        {
+          "id": "i145",
+          "quantity": 40
+        },
+        {
+          "id": "i338",
+          "quantity": 160
+        }
+      ]
+    },
+    {
+      "id": "r241",
+      "title": "Linsensuppe – supă germană de linte și crenvurști",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 75,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "de",
+      "ingredients": [
+        {
+          "id": "i351",
+          "quantity": 380
+        },
+        {
+          "id": "i001",
+          "quantity": 250
+        },
+        {
+          "id": "i002",
+          "quantity": 120
+        },
+        {
+          "id": "i003",
+          "quantity": 150
+        },
+        {
+          "id": "i069",
+          "quantity": 40
+        },
+        {
+          "id": "i004",
+          "quantity": 150
+        },
+        {
+          "id": "i031",
+          "quantity": 80
+        },
+        {
+          "id": "i145",
+          "quantity": 10
+        },
+        {
+          "id": "i150",
+          "quantity": 1800
+        },
+        {
+          "id": "i128",
+          "quantity": 10
+        },
+        {
+          "id": "i362",
+          "quantity": 1
+        },
+        {
+          "id": "i119",
+          "quantity": 0.4
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i110",
+          "quantity": 2
+        },
+        {
+          "id": "i117",
+          "quantity": 10
+        },
+        {
+          "id": "i363",
+          "quantity": 30
+        },
+        {
+          "id": "i361",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "id": "r242",
+      "title": "Apple crumble – mere la cuptor cu crustă crocantă",
+      "meal": "desert",
+      "servings": 4,
+      "minutes": 55,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "gb",
+      "ingredients": [
+        {
+          "id": "i356",
+          "quantity": 575
+        },
+        {
+          "id": "i357",
+          "quantity": 135
+        },
+        {
+          "id": "i090",
+          "quantity": 175
+        },
+        {
+          "id": "i332",
+          "quantity": 110
+        }
+      ]
+    },
+    {
+      "id": "r243",
+      "title": "Scones britanice cu gem de căpșuni",
+      "meal": "gustare",
+      "servings": 8,
+      "minutes": 30,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "gb",
+      "ingredients": [
+        {
+          "id": "i358",
+          "quantity": 350
+        },
+        {
+          "id": "i136",
+          "quantity": 4
+        },
+        {
+          "id": "i332",
+          "quantity": 85
+        },
+        {
+          "id": "i126",
+          "quantity": 36
+        },
+        {
+          "id": "i144",
+          "quantity": 175
+        },
+        {
+          "id": "i242",
+          "quantity": 5
+        },
+        {
+          "id": "i188",
+          "quantity": 5
+        },
+        {
+          "id": "i152",
+          "quantity": 1
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i359",
+          "quantity": 80
+        },
+        {
+          "id": "i360",
+          "quantity": 80
         }
       ]
     }
