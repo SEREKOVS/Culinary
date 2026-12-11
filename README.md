@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.10.0-dev
+## v0.11.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -66,3 +66,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.10 — catalog cu proveniență și fotografii proporționale
 134 rețete, 208 ingrediente, 860 legături; 8 adaptări după surse oficiale NHLBI/NIH și USDA. `recipe_sources.json` separă valorile publicate pentru rețeta originală de estimările Culinary; conversiile volum/masă și gramajele nespecificate sunt aproximări editoriale. Nu afirmăm că adaptările au fost testate. Politica NHLBI: https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo ; fără logo/endorsement. Carduri 4:3, FIT_CENTER fără întindere ori decupaj, numărul de rețete pe bucătărie. Filtre de explorare: pește, fără sare adăugată (allowlist conservator, etichete necesare), sodiu estimat <=140 mg/porție, proteine >=20 g/porție, fibre >=6 g/porție, surse oficiale. Pragurile sunt criterii numerice de căutare, nu declarații nutriționale legale sau recomandări medicale. În plan, preferința de pește crește scorul, iar fără sare adăugată exclude ingredientele incerte; lipsa unei opțiuni rămâne explicită. 22 fotografii configurate pentru descărcare, nu toate rețetele ilustrate; surse Creative Commons și credite existente. Nu se modifică abonamentul. Extinderea catalogului, fotografiile originale, testarea practică și mapările nutriționale suplimentare rămân necesare.
+
+## v0.11 — rețete documentate și garnituri
+147 rețete, 234 ingrediente, 975 legături; 21 rețete cu surse oficiale (13 noi adaptate din NHLBI). 5 garnituri separate, neincluse automat ca mese principale. Căutare după ingredient sau titlu, filtre garnituri/deserturi/fotografii, afișare cantități cu până la 3 zecimale. 26 fotografii configurate pentru descărcare, dintre care 4 noi cu licență și autor verificate pe Commons; imaginile sunt ilustrative, nu fotografii ale adaptărilor. 15 mapări USDA suplimentare propuse prin descrieri exacte, nu toate garantat disponibile. Valorile de referință sunt ale surselor, nu ale adaptărilor; gramajele sunt aproximări și necesită testare practică. Se păstrează separarea prețurilor și nutriției incomplete. Fără modificări de abonament. Ținta de 500 de rețete și fotografierea integrală rămân neatinse.
