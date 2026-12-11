@@ -559,6 +559,66 @@
       "publisher": "Food Hero / MedlinePlus (variantă cu macrou)",
       "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Sursa permite explicit înlocuirea somonului cu macrou. Valorile nutriționale ale somonului nu sunt transferate variantei.",
       "reference_nutrition": null
+    },
+    "r177": {
+      "url": "https://jamilacuisine.ro/ciorba-radauteana-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Cantitățile de legume, apă, sare și condimente sunt alese editorial. Legumele sunt păstrate, deci diferă de varianta strecurată a sursei.",
+      "reference_nutrition": null
+    },
+    "r178": {
+      "url": "https://jamilacuisine.ro/ciorba-de-pui-a-la-grec-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Variantă românească a ciorbei de inspirație grecească. Apa, masa legumelor și sucul de lămâie sunt estimări.",
+      "reference_nutrition": null
+    },
+    "r179": {
+      "url": "https://jamilacuisine.ro/ciorba-de-pui-olteneasca-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Gramajele legumelor întregi, apa și sarea sunt standardizate editorial.",
+      "reference_nutrition": null
+    },
+    "r180": {
+      "url": "https://jamilacuisine.ro/ciorba-de-perisoare-de-pui-gustoasa-si-aromata-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Perișoare fără orez, conform ingredientelor sursei; cantitățile de apă și legume sunt aproximative.",
+      "reference_nutrition": null
+    },
+    "r181": {
+      "url": "https://jamilacuisine.ro/ostropel-de-pui-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Cantitățile de ulei, usturoi și sare sunt aproximative; garnitura se alege separat.",
+      "reference_nutrition": null
+    },
+    "r182": {
+      "url": "https://jamilacuisine.ro/tocanita-de-ceapa-cu-pui-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Două conserve de roșii sunt estimate la 800 g în total; condimentele după gust sunt standardizate.",
+      "reference_nutrition": null
+    },
+    "r183": {
+      "url": "https://jamilacuisine.ro/ciulama-de-pui-cu-ciuperci-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Legumele pentru supă și apa sunt definite editorial. O parte din supă poate rămâne nefolosită; valorile nutriționale sunt estimări.",
+      "reference_nutrition": null
+    },
+    "r184": {
+      "url": "https://jamilacuisine.ro/ardei-umpluti-la-cuptor-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Sursa indică aproximativ 12 ardei; Culinary definește 6 porții a câte doi ardei mici. Masa ardeilor, apa și temperatura sunt alegeri editoriale.",
+      "reference_nutrition": null
+    },
+    "r185": {
+      "url": "https://jamilacuisine.ro/salata-de-vinete-fara-maioneza-cu-ardei-kapia-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Masa legumelor și timpul de coacere sunt aproximative; metoda la cuptor este una dintre opțiunile sursei.",
+      "reference_nutrition": null
+    },
+    "r186": {
+      "url": "https://jamilacuisine.ro/sarmale-gustoase-de-post-reteta-video/",
+      "publisher": "JamilaCuisine",
+      "note": "Referință culinară publicată, instrucțiuni Culinary redactate independent. Nu sunt copiate fotografiile sau textul original. Adaptarea nu a fost testată practic. Sursa indică 42 de bucăți; Culinary definește 7 porții de circa șase sarmale. Masa frunzelor, apa și mixul sunt standardizate; conține sare din saramură.",
+      "reference_nutrition": null
     }
   }
 }
