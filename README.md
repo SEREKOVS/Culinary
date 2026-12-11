@@ -2,13 +2,13 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.22.0-dev
-- 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
+## v0.23.0-dev
+- 261 rețete în revizuire, 382 ingrediente, 29 bucătării, 2090 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
-- Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
+- Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile, 3 sau 4 mese pe zi la alegere, listă agregată și bifabilă.
 - Selecția de supermarket nu înseamnă acces la produsele lui: prețurile reale nu sunt importate. Simularea de prețuri este opțională, marcată DEMO, fără legătură cu comerciantul. Bugetul nu este garantat în modul real.
 - Ecran de abonament demonstrativ; nicio plată efectivă.
-- Fotografii ilustrative pentru un subset de 10 rețete, împachetate la compilare dacă sursa este accesibilă. Pentru celelalte, placeholder explicit. Calorii verificate, furnizor de prețuri, motor comercial, conturi și Google Play Billing lipsesc încă. Nu este versiune finală.
+- 55 fotografii candidate, doar 4 acceptate la ultima compilare documentată, împachetate la compilare dacă sursa este accesibilă. Pentru celelalte, placeholder explicit. Calorii verificate, furnizor de prețuri, motor comercial, conturi și Google Play Billing lipsesc încă. Nu este versiune finală.
 
 ## Preferințe și fotografii
 Selecția manuală Add/Skip a fost eliminată. Bucătăriile sunt preferințe, iar completările din alte bucătării sunt marcate. Filtrul alimentar și obiectivele folosesc informațiile orientative ale catalogului. Nu sunt recomandări medicale și nu garantează absența alergenilor. Gustările pot include deserturi. Filtrele și bugetul de simulare pot lăsa mese necompletate. Datele sunt draft, fără verificare nutrițională sau comercială. Fotografiile Commons sunt atribuite individual în aplicație; vezi tools/prepare_photos.py. Nu reprezintă o fotografie a rezultatului exact al rețetei.
@@ -102,3 +102,6 @@ Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; ba
 
 ## v0.22 — preparate portugheze, ungurești, poloneze și suedeze
 251 rețete, 376 ingrediente, 1983 asocieri, 125 referințe. Opt adaptări după pagini VisitPortugal, Good Food și Polish Your Kitchen consultate direct. Instrucțiuni redactate independent, conversii și porții aproximative, fără testare practică; chiftelele de cod sunt o adaptare la cuptor, iar cartofii Hasselback omit sarea. Codul sărat/desărat este exclus din filtrul fără sare adăugată. Șase mapări USDA candidate; batonul de scorțișoară folosit pentru aromatizare nu trebuie contabilizat ca ingredient consumat (maparea este omisă). Două fotografii candidate Commons cu pagini identificate (55 candidate în total); CI v0.21 confirmă doar 4 fotografii acceptate și 166 ingrediente cu date USDA. Acoperirea foto, verificarea practică și datele de preț rămân incomplete. Fără modificări la abonament.
+
+## v0.23 — număr de mese configurabil și catalog
+261 rețete, 382 ingrediente, 2090 asocieri, 135 referințe documentate. Alegerea 3 mese (mic dejun, prânz, cină) sau 4 (include gustare) înainte de generare, modificabilă din Meniu, salvată local. Generatorul, înlocuirile, totalurile nutriționale și lista de cumpărături folosesc numărul selectat. Implicit 4 pentru utilizatorii existenți; planurile v0.22 se regenerează. 10 adaptări Food Hero/MedlinePlus, porții și conversii aproximative, fără testare practică; 6 ingrediente noi. Fotografiile și valorile USDA suplimentare rămân de completat. Prioritate: creșterea ritmului de adăugare a rețetelor documentate, fără duplicare și fără a inventa gramaje. Fără modificări la abonament. CI și testarea pe telefon trebuie confirmate.

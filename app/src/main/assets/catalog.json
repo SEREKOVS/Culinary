@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 23,
   "review": "draft",
   "ingredients": [
     {
@@ -2633,6 +2633,48 @@
       "category": "condimente",
       "unit": "g",
       "allergens": ""
+    },
+    {
+      "id": "i377",
+      "name": "fasole albă conservată, scursă",
+      "category": "leguminoase",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i378",
+      "name": "varză kale",
+      "category": "legume",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i379",
+      "name": "mazăre conservată cu lichid",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i380",
+      "name": "bulgur fiert fără sare",
+      "category": "cereale",
+      "unit": "g",
+      "allergens": "gluten"
+    },
+    {
+      "id": "i381",
+      "name": "piure de dovleac simplu conservat",
+      "category": "conserve",
+      "unit": "g",
+      "allergens": ""
+    },
+    {
+      "id": "i382",
+      "name": "margarină",
+      "category": "lactate",
+      "unit": "g",
+      "allergens": "lapte posibil"
     }
   ],
   "cuisines": [
@@ -13736,6 +13778,554 @@
         {
           "id": "i306",
           "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r252",
+      "title": "Supă de fasole neagră cu lime",
+      "meal": "pranz",
+      "servings": 12,
+      "minutes": 60,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i145",
+          "quantity": 15
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 12
+        },
+        {
+          "id": "i139",
+          "quantity": 425
+        },
+        {
+          "id": "i160",
+          "quantity": 850
+        },
+        {
+          "id": "i001",
+          "quantity": 300
+        },
+        {
+          "id": "i150",
+          "quantity": 960
+        },
+        {
+          "id": "i167",
+          "quantity": 8
+        },
+        {
+          "id": "i166",
+          "quantity": 7
+        },
+        {
+          "id": "i189",
+          "quantity": 80
+        },
+        {
+          "id": "i217",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "r253",
+      "title": "Salată de linte cu orez și măsline umplute",
+      "meal": "garnitura",
+      "servings": 6,
+      "minutes": 35,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i351",
+          "quantity": 100
+        },
+        {
+          "id": "i150",
+          "quantity": 360
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i244",
+          "quantity": 195
+        },
+        {
+          "id": "i320",
+          "quantity": 120
+        },
+        {
+          "id": "i007",
+          "quantity": 90
+        },
+        {
+          "id": "i266",
+          "quantity": 40
+        },
+        {
+          "id": "i002",
+          "quantity": 30
+        },
+        {
+          "id": "i198",
+          "quantity": 15
+        },
+        {
+          "id": "i321",
+          "quantity": 25
+        },
+        {
+          "id": "i117",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r254",
+      "title": "Salată de trei tipuri de fasole cu legume",
+      "meal": "garnitura",
+      "servings": 13,
+      "minutes": 10,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i147",
+          "quantity": 60
+        },
+        {
+          "id": "i126",
+          "quantity": 50
+        },
+        {
+          "id": "i145",
+          "quantity": 30
+        },
+        {
+          "id": "i110",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.5
+        },
+        {
+          "id": "i377",
+          "quantity": 480
+        },
+        {
+          "id": "i161",
+          "quantity": 240
+        },
+        {
+          "id": "i104",
+          "quantity": 240
+        },
+        {
+          "id": "i002",
+          "quantity": 70
+        },
+        {
+          "id": "i003",
+          "quantity": 80
+        },
+        {
+          "id": "i198",
+          "quantity": 70
+        },
+        {
+          "id": "i006",
+          "quantity": 80
+        }
+      ]
+    },
+    {
+      "id": "r255",
+      "title": "Supă cremă de mazăre cu lapte",
+      "meal": "pranz",
+      "servings": 4,
+      "minutes": 20,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i379",
+          "quantity": 850
+        },
+        {
+          "id": "i240",
+          "quantity": 240
+        },
+        {
+          "id": "i262",
+          "quantity": 4
+        },
+        {
+          "id": "i219",
+          "quantity": 7
+        },
+        {
+          "id": "i197",
+          "quantity": 1.5
+        },
+        {
+          "id": "i111",
+          "quantity": 0.5
+        }
+      ]
+    },
+    {
+      "id": "r256",
+      "title": "Supă de kale și fasole albă",
+      "meal": "cina",
+      "servings": 5,
+      "minutes": 30,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 12
+        },
+        {
+          "id": "i085",
+          "quantity": 14
+        },
+        {
+          "id": "i236",
+          "quantity": 480
+        },
+        {
+          "id": "i377",
+          "quantity": 250
+        },
+        {
+          "id": "i139",
+          "quantity": 411
+        },
+        {
+          "id": "i319",
+          "quantity": 3
+        },
+        {
+          "id": "i378",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "id": "r257",
+      "title": "Supă vest-africană de pui și arahide",
+      "meal": "pranz",
+      "servings": 8,
+      "minutes": 30,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i002",
+          "quantity": 100
+        },
+        {
+          "id": "i178",
+          "quantity": 15
+        },
+        {
+          "id": "i013",
+          "quantity": 3
+        },
+        {
+          "id": "i222",
+          "quantity": 140
+        },
+        {
+          "id": "i122",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 1
+        },
+        {
+          "id": "i187",
+          "quantity": 1
+        },
+        {
+          "id": "i191",
+          "quantity": 720
+        },
+        {
+          "id": "i138",
+          "quantity": 170
+        },
+        {
+          "id": "i207",
+          "quantity": 822
+        },
+        {
+          "id": "i326",
+          "quantity": 96
+        }
+      ]
+    },
+    {
+      "id": "r258",
+      "title": "Salată de kiwi, banane și mere cu mentă",
+      "meal": "gustare",
+      "servings": 6,
+      "minutes": 20,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i189",
+          "quantity": 22.5
+        },
+        {
+          "id": "i145",
+          "quantity": 7.5
+        },
+        {
+          "id": "i002",
+          "quantity": 8
+        },
+        {
+          "id": "i147",
+          "quantity": 5
+        },
+        {
+          "id": "i127",
+          "quantity": 7
+        },
+        {
+          "id": "i110",
+          "quantity": 0.75
+        },
+        {
+          "id": "i039",
+          "quantity": 150
+        },
+        {
+          "id": "i035",
+          "quantity": 118
+        },
+        {
+          "id": "i033",
+          "quantity": 180
+        },
+        {
+          "id": "i272",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r259",
+      "title": "Supă de pui cu fasole albă și tortilla",
+      "meal": "pranz",
+      "servings": 12,
+      "minutes": 40,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "mx",
+      "ingredients": [
+        {
+          "id": "i145",
+          "quantity": 10
+        },
+        {
+          "id": "i002",
+          "quantity": 150
+        },
+        {
+          "id": "i013",
+          "quantity": 6
+        },
+        {
+          "id": "i166",
+          "quantity": 2
+        },
+        {
+          "id": "i377",
+          "quantity": 280
+        },
+        {
+          "id": "i139",
+          "quantity": 794
+        },
+        {
+          "id": "i191",
+          "quantity": 820
+        },
+        {
+          "id": "i227",
+          "quantity": 227
+        },
+        {
+          "id": "i229",
+          "quantity": 226
+        },
+        {
+          "id": "i114",
+          "quantity": 2
+        },
+        {
+          "id": "i222",
+          "quantity": 280
+        },
+        {
+          "id": "i167",
+          "quantity": 8
+        },
+        {
+          "id": "i162",
+          "quantity": 113
+        },
+        {
+          "id": "i158",
+          "quantity": 250
+        }
+      ]
+    },
+    {
+      "id": "r260",
+      "title": "Supă de dovleac cu ciuperci și curry",
+      "meal": "cina",
+      "servings": 8,
+      "minutes": 40,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i019",
+          "quantity": 227
+        },
+        {
+          "id": "i002",
+          "quantity": 75
+        },
+        {
+          "id": "i382",
+          "quantity": 28
+        },
+        {
+          "id": "i090",
+          "quantity": 16
+        },
+        {
+          "id": "i122",
+          "quantity": 2
+        },
+        {
+          "id": "i255",
+          "quantity": 720
+        },
+        {
+          "id": "i381",
+          "quantity": 425
+        },
+        {
+          "id": "i264",
+          "quantity": 355
+        },
+        {
+          "id": "i127",
+          "quantity": 21
+        },
+        {
+          "id": "i110",
+          "quantity": 3
+        },
+        {
+          "id": "i111",
+          "quantity": 0.5
+        },
+        {
+          "id": "i226",
+          "quantity": 0.5
+        },
+        {
+          "id": "i271",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "r261",
+      "title": "Vită tocată cu broccoli și bulgur",
+      "meal": "cina",
+      "servings": 7,
+      "minutes": 45,
+      "steps": "Instrucțiuni Culinary redactate independent, pe baza ingredientelor și tehnicii preparatului.",
+      "review": "draft",
+      "cuisine": "global",
+      "ingredients": [
+        {
+          "id": "i059",
+          "quantity": 340
+        },
+        {
+          "id": "i329",
+          "quantity": 0.5
+        },
+        {
+          "id": "i197",
+          "quantity": 2.3
+        },
+        {
+          "id": "i314",
+          "quantity": 25
+        },
+        {
+          "id": "i193",
+          "quantity": 60
+        },
+        {
+          "id": "i309",
+          "quantity": 5
+        },
+        {
+          "id": "i178",
+          "quantity": 15
+        },
+        {
+          "id": "i187",
+          "quantity": 0.5
+        },
+        {
+          "id": "i150",
+          "quantity": 120
+        },
+        {
+          "id": "i015",
+          "quantity": 364
+        },
+        {
+          "id": "i380",
+          "quantity": 540
         }
       ]
     }

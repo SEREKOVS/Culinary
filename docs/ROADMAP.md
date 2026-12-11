@@ -1,7 +1,7 @@
 # Culinary — plan de producție
 
 ## Disponibil în prototip
-Catalog local de 114 rețete draft, 184 ingrediente, 29 bucătării, 757 legături; selectare multiplă, căutare, favorite locale, porții, meniuri 1–14 zile, listă agregată, simulare explicită cu prețuri fictive, profil și ecran de abonament. Aplicația nu colectează date și nu efectuează plăți. Fotografiile sunt momentan înlocuite cu o pictogramă.
+Catalog local de 261 rețete draft, 382 ingrediente, 29 bucătării, 2090 legături; selectare multiplă, căutare, favorite locale, porții, meniuri 1–14 zile cu 3 sau 4 mese/zi, listă agregată, simulare explicită cu prețuri fictive, profil și ecran de abonament. Aplicația nu colectează date și nu efectuează plăți. Fotografiile sunt momentan înlocuite cu o pictogramă.
 
 ## Producție
 1. Obține contract de reutilizare comercială și chei API pentru catalog și prețuri. Posibile surse: Oferoo (https://oferoo.ro/), Monitorul Prețurilor (https://monitorulpreturilor.info/), catalog direct al comerciantului. Verifică acoperirea, drepturile de caching, rate limits, prețuri pe magazin, disponibilitate, promoții și cost. Nu utiliza scraping neautorizat.

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 23,
   "review": "editorial_draft_not_kitchen_tested",
   "recipes": {
     "r002": {
@@ -1793,6 +1793,76 @@
         "Încălzește cuptorul la 200°C. Spală {i001}, alege cartofi de mărime apropiată. Așază fiecare cartof între două linguri de lemn și fă felii la câțiva milimetri distanță, fără să tai până la bază.",
         "Pune cartofii într-o tavă și distribuie {i371} între felii. Adaugă {i013} ușor zdrobit și {i306}.",
         "Coace 50–60 minute, ungând cartofii cu uleiul din tavă la jumătatea timpului. Verifică dacă sunt moi în interior și rumeni la suprafață."
+      ]
+    },
+    "r252": {
+      "steps": [
+        "Într-o oală, înmoaie {i002} în {i145}, apoi adaugă {i013} și {i139}.",
+        "Pune {i160}, {i001} tăiați cuburi și {i150}; fierbe acoperit până se înmoaie cartofii, circa 20 de minute.",
+        "Adaugă {i167}, {i166}, {i189} și {i217}; mai lasă 10 minute pe foc mic."
+      ]
+    },
+    "r253": {
+      "steps": [
+        "Fierbe {i351} în {i150} cu {i110} până boabele sunt fragede, fără să se sfărâme. Scurge.",
+        "Amestecă lintea cu {i244} și {i320}; răcește la frigider.",
+        "Încorporează {i007}, {i266}, {i002}, {i198}, {i321} feliate și {i117}."
+      ]
+    },
+    "r254": {
+      "steps": [
+        "Scurge și clătește {i377}, {i161} și {i104}.",
+        "Taie fin {i002}, {i003}, {i198} și {i006}. Amestecă {i147}, {i126}, {i145}, {i110} și {i111} pentru dressing.",
+        "Combină ingredientele și păstrează la frigider până la servire."
+      ]
+    },
+    "r255": {
+      "steps": [
+        "Pasează {i379} cu {i240} până obții o cremă.",
+        "Transferă în oală, adaugă {i262}, {i219}, {i197} și {i111}.",
+        "Încălzește la foc mediu, amestecând până este fierbinte; nu lăsa laptele să se prindă."
+      ]
+    },
+    "r256": {
+      "steps": [
+        "Înmoaie {i002} și {i013} în {i085}.",
+        "Toarnă {i236}, adaugă {i377} și {i139}; fierbe acoperit 5 minute.",
+        "Adaugă {i378} tăiată și {i319}, apoi fierbe încă 3–5 minute până se înmoaie frunzele."
+      ]
+    },
+    "r257": {
+      "steps": [
+        "Înmoaie {i002} în {i178}, adaugă {i013} și {i222} deja gătit.",
+        "Presară {i122}, {i111} și {i187}, apoi adaugă {i191}, {i138}, {i207} și {i326}.",
+        "Amestecă bine și încălzește la foc mediu până este fierbinte, fără clocot puternic."
+      ]
+    },
+    "r258": {
+      "steps": [
+        "Amestecă {i189}, {i145}, {i002} tocată fin, {i147}, {i127} și {i110}.",
+        "Curăță și taie {i039}, {i035} și {i033} în bucăți mici.",
+        "Adaugă dressingul și {i272}; ține la rece până servești. Mierea nu se oferă copiilor sub un an."
+      ]
+    },
+    "r259": {
+      "steps": [
+        "Într-o oală, înmoaie {i002} în {i145} împreună cu {i013} și {i166}.",
+        "Adaugă {i377}, {i139}, {i191}, {i227}, {i229}, {i114} și {i222} deja gătit. Fierbe ușor 15 minute.",
+        "Încorporează {i167} și {i162}; servește cu {i158} tăiate fâșii."
+      ]
+    },
+    "r260": {
+      "steps": [
+        "Călește {i019} și {i002} în {i382}. Adaugă {i090} și {i122}, apoi toarnă treptat {i255}.",
+        "Fierbe amestecând până se îngroașă ușor.",
+        "Adaugă {i381}, {i264}, {i127}, {i110}, {i111} și {i226}; încălzește fără fierbere prelungită și presară {i271}. Mierea nu se oferă copiilor sub un an."
+      ]
+    },
+    "r261": {
+      "steps": [
+        "Rumenește {i059} cu {i329} și {i197} până carnea tocată ajunge la 71°C în interior.",
+        "Amestecă {i314}, {i193}, {i309}, {i178}, {i187} și {i150}; toarnă sosul peste carne și gătește 5 minute.",
+        "Adaugă {i015} și gătește până devine fraged, dar ferm. Servește pe {i380} deja fiert."
       ]
     }
   }

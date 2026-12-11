@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 23,
   "recipes": {
     "r127": {
       "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-salmon-dijon",
@@ -1085,6 +1085,66 @@
       "url": "https://www.bbcgoodfood.com/recipes/hasselback-potatoes",
       "publisher": "Good Food / Anna Glover",
       "note": "Referință consultată. Cantități convertite aproximativ, instrucțiuni redactate independent; adaptarea nu a fost testată practic. Sarea din rețeta sursă este omisă intenționat; nu se declară zero sodiu. Gramajul usturoiului și rozmarinului este aproximativ.",
+      "reference_nutrition": null
+    },
+    "r252": {
+      "url": "https://medlineplus.gov/recipes/black-bean-soup/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r253": {
+      "url": "https://medlineplus.gov/recipes/lentil-confetti-salad/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r254": {
+      "url": "https://medlineplus.gov/recipes/bean-salad/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r255": {
+      "url": "https://medlineplus.gov/recipes/green-pea-soup/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r256": {
+      "url": "https://medlineplus.gov/recipes/kale-and-white-bean-soup/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r257": {
+      "url": "https://medlineplus.gov/recipes/west-african-peanut-soup/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r258": {
+      "url": "https://medlineplus.gov/recipes/kiwi-banana-and-apple-salad/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r259": {
+      "url": "https://medlineplus.gov/recipes/chicken-soup-with-tortilla/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r260": {
+      "url": "https://medlineplus.gov/recipes/curried-pumpkin-soup/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
+      "reference_nutrition": null
+    },
+    "r261": {
+      "url": "https://medlineplus.gov/recipes/beef-and-broccoli/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Referință consultată. Conversii volum-masă, ingrediente echivalente și cantități aproximative; instrucțiuni proprii, adaptarea nu a fost testată practic. Porțiile sunt cele ale sursei și pot fi mici.",
       "reference_nutrition": null
     }
   }
