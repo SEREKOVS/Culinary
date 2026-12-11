@@ -2,7 +2,7 @@
 
 Aplicație Android în limba română pentru planificarea meselor și cumpărături inteligente, cu bucătării din toată lumea. Abonament propus: **5 lei/lună**, fără reclame și fără nivel gratuit în producție.
 
-## v0.7.0-dev
+## v0.8.0-dev
 - 114 rețete în revizuire, 184 ingrediente, 29 bucătării, 757 relații cantitative, 10 lanțuri de magazine configurate.
 - Interfață Android nativă, crem-verde; onboarding în 8 pași (magazin, buget, obiective, bucătării, stil alimentar, profil opțional, echipamente, ritm de gătit), Acasă, Explorează, Meniu, Cumpărături, Profil.
 - Căutare fără diacritice, filtre multiple, favorite salvate, rețete cu gramaje ajustabile, instrucțiuni, plan 1–14 zile cu mic dejun, gustare, prânz și cină, listă agregată și bifabilă.
@@ -57,3 +57,6 @@ Profil opțional pentru un singur adult (19–78 ani), local în SharedPreferenc
 
 ## v0.7 — nutriție zilnică
 Panou per zi cu energie și macronutrienți pe porție, progres către reperele opționale de calorii și proteine, detalii pe mese și marcarea datelor incomplete. Totalul zilei este afișat numai dacă toate cele patru mese au date complete. Optimizare euristică în două treceri a combinațiilor zilnice, cu filtre de ingrediente, dietă, timp, echipamente, preferințe culinare și limită de buget în simulare. Țintele personale sunt repere, nu garanții, nu prescripții medicale și nu modifică porțiile individuale ale familiei. Prețurile reale rămân neintegrate; importul USDA poate eșua sau avea mapări lipsă. Testele Java pentru scor și totaluri rulează în CI. Testarea interfeței pe dispozitiv și validarea culinară sunt încă necesare.
+
+## v0.8 — coș de cumpărături și prețuri datate
+Calcul cu ambalaje întregi, costul cantității utilizate și restul rămas; bani calculați în unități întregi. Patru observații online Auchan pentru demonstrarea integrării, din listările consultate la 10–11 decembrie 2026; nu sunt prețuri confirmate la o filială. Prețurile manuale sunt locale, pe lanț/ingredient, și au prioritate. Import local JSON prin selectorul Android, formatul `tools/import_prices.py date.csv --authorized`; maximum 1 MB, cu validarea unităților, datei și sursei. Observațiile din diverse magazine ale aceluiași lanț pot diferi; totalul este o estimare, nu garanție de stoc/preț. Datele mai vechi de 30 zile nu intră în total; lipsurile sunt explicite. Nu se declară buget respectat când coșul are date incomplete. Simularea fictivă este dezactivată în UI. Nu există sincronizare comercială automată; este necesar un acord/sursă autorizată pentru acoperirea tuturor produselor. Prețurile nu optimizează automat meniul în această versiune. Teste de matematică Java în CI. Sursa de referință pentru cercetare: https://monitorulpreturilor.info/ .
