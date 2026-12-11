@@ -439,6 +439,126 @@
       "publisher": "USDA MyPlate / Nutrition.gov",
       "note": "Adaptare editorială în română; măsurile volumetrice convertite aproximativ, ingredientul ales și unele cantități standardizate. Valorile publicate sunt ale originalului, nu ale adaptării. Netestată de Culinary.",
       "reference_nutrition": null
+    },
+    "r164": {
+      "url": "https://www.nutrition.gov/recipes/simple-fish-tacos",
+      "publisher": "USDA MyPlate",
+      "note": "Adaptare editorială în română; conversii aproximative. Sursa indică smântână degresată și maioneză fără grăsimi; sosul taco menționat doar în instrucțiunile sursei este omis. Netestată de Culinary.",
+      "reference_nutrition": null
+    },
+    "r165": {
+      "url": "https://www.nutrition.gov/recipes/leek-and-mushroom-orzo",
+      "publisher": "MedlinePlus / Nutrition.gov",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Porția originală este mică; tratată ca garnitură pentru generator.",
+      "reference_nutrition": null
+    },
+    "r166": {
+      "url": "https://www.nutrition.gov/recipes/watermelon-feta-salad",
+      "publisher": "USDA Agricultural Research Service",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Sarea și piperul «după gust» din sursă au primit cantități orientative.",
+      "reference_nutrition": null
+    },
+    "r167": {
+      "url": "https://www.nutrition.gov/recipes/asparagus-mushroom-melt",
+      "publisher": "Oregon State University Extension / Nutrition.gov",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Cantitățile pentru un praf de sare și piper sunt orientative.",
+      "reference_nutrition": null
+    },
+    "r168": {
+      "url": "https://medlineplus.gov/recipes/tuna-veggie-melt/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Maioneza cu grăsimi reduse este varianta selectată de Culinary.",
+      "reference_nutrition": null
+    },
+    "r169": {
+      "url": "https://medlineplus.gov/recipes/mushroom-bulgur-pilaf/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Sursa indică 70 mg sodiu/porție; produsul folosit poate modifica valoarea.",
+      "reference_nutrition": {
+        "kcal": 90,
+        "protein": 4,
+        "carbs": 18,
+        "fat": 1.5,
+        "sodium_mg": 70,
+        "fiber": 3
+      }
+    },
+    "r170": {
+      "url": "https://medlineplus.gov/recipes/wild-rice-with-salmon-stew/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Cantități selectate din intervalele sursei; orezul este cântărit fiert, nu uscat.",
+      "reference_nutrition": {
+        "kcal": 190,
+        "protein": 16,
+        "carbs": 20,
+        "fat": 5,
+        "sodium_mg": 280,
+        "fiber": 3
+      }
+    },
+    "r171": {
+      "url": "https://medlineplus.gov/recipes/sauteed-mung-beans/",
+      "publisher": "NHLBI / MedlinePlus",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Fasolea se cântărește fiartă; prepararea boabelor uscate nu intră în timpul afișat.",
+      "reference_nutrition": {
+        "kcal": 160,
+        "protein": 13,
+        "carbs": 19,
+        "fat": 4,
+        "sodium_mg": 350,
+        "fiber": 8
+      }
+    },
+    "r172": {
+      "url": "https://medlineplus.gov/recipes/salmon-patties/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Cantitatea de ulei pentru ungerea tigăii este standardizată editorial.",
+      "reference_nutrition": {
+        "kcal": 160,
+        "protein": 22,
+        "carbs": 6,
+        "fat": 5,
+        "sodium_mg": 380,
+        "fiber": 1
+      }
+    },
+    "r173": {
+      "url": "https://medlineplus.gov/recipes/pasta-caprese/",
+      "publisher": "NHLBI / MedlinePlus",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Măslinele negre din sursă sunt păstrate, fără a le prezenta ca Kalamata.",
+      "reference_nutrition": {
+        "kcal": 342,
+        "protein": 13,
+        "carbs": 52,
+        "fat": 10,
+        "sodium_mg": 233,
+        "fiber": 9
+      }
+    },
+    "r174": {
+      "url": "https://medlineplus.gov/recipes/quinoa-salad/",
+      "publisher": "Food Hero / MedlinePlus",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Sursa are nouă porții mici; păstrată drept garnitură. Apa include și apa pentru dressing; la scalare folosește aproximativ 94% pentru fiert.",
+      "reference_nutrition": {
+        "kcal": 110,
+        "protein": 3,
+        "carbs": 17,
+        "fat": 3,
+        "sodium_mg": 35,
+        "fiber": 3
+      }
+    },
+    "r175": {
+      "url": "https://www.nutrition.gov/recipes/fish-salad",
+      "publisher": "Oregon State University Extension / Nutrition.gov",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Sursa oferă opțiuni pentru legume și un randament de 6 căni; Culinary a ales combinația și 6 porții aproximative.",
+      "reference_nutrition": null
+    },
+    "r176": {
+      "url": "https://medlineplus.gov/recipes/salmon-patties/",
+      "publisher": "Food Hero / MedlinePlus (variantă cu macrou)",
+      "note": "Adaptare editorială în română; conversiile volum/masă și gramajele nespecificate sunt aproximative. Netestată de Culinary. Valorile de referință, dacă există, aparțin originalului. Sursa permite explicit înlocuirea somonului cu macrou. Valorile nutriționale ale somonului nu sunt transferate variantei.",
+      "reference_nutrition": null
     }
   }
 }
