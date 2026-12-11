@@ -897,6 +897,62 @@
         "Stoarce {i037} peste avocado și amestecă.",
         "Întinde crema pe {i093} și servește imediat."
       ]
+    },
+    "r127": {
+      "steps": [
+        "Încălzește cuptorul la 205°C. Amestecă {i194}, {i195}, {i028} tocată, {i196} și {i188}.",
+        "Unge tava cu {i190}. Așază {i070} cu pielea în jos; presară {i197} și {i111}, apoi întinde sosul.",
+        "Coace aproximativ 20 minute, până peștele ajunge la 63°C în centru. Servește imediat."
+      ]
+    },
+    "r128": {
+      "steps": [
+        "Pune {i191}, {i192} feliate, {i125} tocat, {i028} tocată, {i193} și {i178} într-o tigaie adâncă.",
+        "Adu la fierbere și redu focul pentru 2–3 minute. Așază {i070} în lichid, acoperă.",
+        "Gătește la foc mic 4–5 minute sau până peștele ajunge la 63°C în centru. Împarte peștele și lichidul în porții."
+      ]
+    },
+    "r129": {
+      "steps": [
+        "Coace {i070} proaspăt, fără sare, până ajunge la 63°C în centru; desfa-l în bucăți și răcește-l rapid la frigider.",
+        "Toacă {i028} și {i198}. Amestecă peștele răcit cu legumele, {i199} și {i188}.",
+        "Adaugă {i111}, amestecă și servește rece. Păstrează la frigider."
+      ]
+    },
+    "r130": {
+      "steps": [
+        "Încălzește cuptorul la 205°C. Unge tava cu {i190} și așază {i185} într-un singur strat.",
+        "Amestecă {i007} decojite și tocate, {i146}, {i113}, {i202} tocate, {i187}, {i013}, {i186} și {i189}. Distribuie peste pește.",
+        "Coace 15–20 minute sau până centrul ajunge la 63°C. Servește cu {i117} și felii din {i037}."
+      ]
+    },
+    "r131": {
+      "steps": [
+        "Topește {i085} într-o tigaie adâncă. Adaugă {i014} felii bine spălate și {i003} bastonașe; gătește 3–5 minute.",
+        "Pune {i001} rondele, {i191}, {i117}, {i110} și {i111}; fierbe ușor 10–12 minute.",
+        "Adaugă {i071}, acoperă și gătește încă aproximativ 5 minute sau până peștele atinge 63°C. Servește cu legumele și lichidul."
+      ]
+    },
+    "r132": {
+      "steps": [
+        "Amestecă {i146}, {i013} tocat, două treimi din {i188} și {i114}. Unge {i200} și lasă 5–10 minute la frigider.",
+        "Scurge și clătește {i201}, spală {i017}, taie {i007} felii și amestecă cu restul sucului de lămâie, {i110} și {i111}.",
+        "Gătește tonul pe grătar sau tigaie grill 3–4 minute pe fiecare parte, până atinge 63°C. Servește pe salată."
+      ]
+    },
+    "r133": {
+      "steps": [
+        "Încălzește cuptorul la 175°C și unge vasul cu {i085}. Așază {i204} în vas.",
+        "Feliază {i002} și amestecă cu {i205}, {i197}, {i206}, {i114} și {i166}. Distribuie amestecul peste pește.",
+        "Coace 10–20 minute, până peștele atinge 63°C în centru. Împarte în porții."
+      ]
+    },
+    "r134": {
+      "steps": [
+        "Încălzește jumătate din {i145}. Rumenește {i071} aproximativ 5 minute pe fiecare parte, apoi scoate pe o farfurie curată.",
+        "În restul uleiului călește {i002} și {i013} tocate 7 minute. Adaugă {i207} și {i150}; fierbe 10 minute.",
+        "Pune peștele înapoi cu {i208} și {i202} tocate. Acoperă și gătește până spanacul este complet încălzit și codul atinge 63°C."
+      ]
     }
   }
 }
