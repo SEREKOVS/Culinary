@@ -1109,6 +1109,14 @@
         "Spală {i042} și {i033}; taie mărul cuburi. Adaugă fructele sau păstrează-le separat la frigider până la servire.",
         "Acoperă și lasă la frigider 6–12 ore. Distribuie în porții și păstrează la rece."
       ]
+    },
+    "r157": {
+      "steps": [
+        "Încălzește cuptorul la 175°C, sau 165°C cu ventilație. Rezervă aproximativ un sfert din {i251}. Amestecă restul făinii cu {i249}, {i092}, {i250}, {i136}, {i120}, {i226} și {i110}.",
+        "Zdrobește {i035}. Într-un alt vas, amestecă banana cu {i152}, {i126}, {i145} și {i242}. Încorporează în ingredientele uscate, fără a bate excesiv.",
+        "Dezgheață {i252} la frigider, trece prin făina rezervată și încorporează ușor în aluat. Unge o tavă de aproximativ 20 × 20 cm cu {i190} pentru cantitatea de bază.",
+        "Coace 40–45 minute, până aluatul este rumen și o scobitoare introdusă în centru iese curată. Lasă să se răcească și taie în porții egale."
+      ]
     }
   }
 }
