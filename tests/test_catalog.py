@@ -7,10 +7,10 @@ class CatalogTest(unittest.TestCase):
     def setUp(self):
         self.data=json.loads((ROOT/'app/src/main/assets/catalog.json').read_text(encoding='utf-8'))
     def test_counts(self):
-        self.assertEqual(len(self.data['recipes']),114)
+        self.assertEqual(len(self.data['recipes']),126)
         self.assertEqual(len(self.data['ingredients']),184)
         self.assertEqual(len(self.data['cuisines']),29)
-        self.assertEqual(sum(len(r['ingredients']) for r in self.data['recipes']),757)
+        self.assertEqual(sum(len(r['ingredients']) for r in self.data['recipes']),791)
     def test_references(self):
         ids={x['id'] for x in self.data['ingredients']}
         cuisines={x['id'] for x in self.data['cuisines']}
@@ -26,7 +26,7 @@ class CatalogTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'test.sqlite3'
             counts=build(p)
-            self.assertEqual(counts['recipes'],114)
+            self.assertEqual(counts['recipes'],126)
             self.assertEqual(counts['products'],0)
             self.assertEqual(counts['price_observations'],0)
             with self.assertRaises(FileExistsError): build(p)
