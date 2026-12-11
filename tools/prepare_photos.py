@@ -10,6 +10,8 @@ OUT=ROOT/'app/src/main/assets/photos'
 OUT.mkdir(parents=True,exist_ok=True)
 # Illustrative dish photos: source attribution and license per file; not photos of our exact recipes.
 FILES={
+ 'r248':("Mizeria - 2024.03.16.jpg","","",""),
+ 'r251':("Hasselback Potatoes.jpg","","",""),
  'r234':("French Onion Soup.jpg","","",""),
  'r237':("Gazpacho.jpg","","",""),
  'r238':("Salmorejo.jpg","","",""),
@@ -64,7 +66,7 @@ FILES={
  'r053':('Cheeseburger.jpg','Renee Comet / National Cancer Institute','Public domain','https://creativecommons.org/publicdomain/mark/1.0/'),
  'r065':('Greek yoghurt with honey.jpg','ProjectManhattan','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'),
 }
-HEADERS={'User-Agent':'CulinaryAndroid/0.21 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
+HEADERS={'User-Agent':'CulinaryAndroid/0.22 (https://github.com/SEREKOVS/Culinary; recipe image packaging)'}
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=15) as response:
         return response.read(25_000_001)
