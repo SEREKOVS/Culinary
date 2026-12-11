@@ -153,3 +153,6 @@ Rapoarte locale zi/săptămână (luni–duminică)/lună, navigare între perio
 
 ## v0.31.3 — Widget Android Meniul zilei
 Widget redimensionabil 4×3, design crem-verde, data locală, 3/4 mese din plan, marcaj preparat, apăsare pentru rețetă și scurtături Meniu/Cumpărături/Frigider. Snapshot local verificat cu planul salvat, fără generare sau internet. Actualizare după salvarea/restaurarea planului, înregistrarea consumului și la deschiderea aplicației, plus actualizare periodică Android (30 min, orientativ), schimbarea datei/orei și alarmă inexactă la 00:01, numai dacă există widgeturi. Verificarea zilei și a rețetei la apăsare previne accesul la o rețetă dintr-un plan expirat. Mesaj clar pentru zile fără meniu. Adăugare din launcher sau cerere de fixare Android 8+ dacă launcherul permite. Teste automate pentru date/sloturi; aspectul, redimensionarea și actualizarea în fundal necesită verificare pe telefon.
+
+## Photo coverage batch 1
+Named-dish image candidates for existing recipes; Commons licensing and downloads checked per file, unique source per recipe. CI emits actual photo coverage; no recipe or UI changes. Candidate mappings do not guarantee photo availability.

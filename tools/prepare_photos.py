@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Package illustrative, individually attributed Commons photographs for the APK."""
-import io, json, time, urllib.parse, urllib.request, re
+import io, json, time, urllib.parse, urllib.request, re, os
 from html.parser import HTMLParser
 from pathlib import Path
 from PIL import Image, ImageOps
+Image.MAX_IMAGE_PIXELS=40_000_000
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'app/src/main/assets/photos'
@@ -105,50 +106,95 @@ def metadata(page):
             'source':'https://commons.wikimedia.org/wiki/'+urllib.parse.quote(title.replace(' ','_'),safe=':'),
             'attribution':val('Attribution'),'credit':val('Credit'),
             'changes':'Redimensionată și recomprimată. Fotografie ilustrativă, nu a adaptării Culinary.','url':url}
-def collect():
-    names={name.replace('_',' '):key for key,(name,*_) in FILES.items()}
+def norm(value):
+    return ' '.join(value.replace('_',' ').split()).casefold()
+
+def api(host, args):
+    return json.loads(get('https://'+host+'/w/api.php?'+urllib.parse.urlencode(args)))
+
+def canonical(title, aliases):
+    key=norm(title);seen=set()
+    while key in aliases and key not in seen:
+        seen.add(key);key=aliases[key]
+    return key
+
+def article_files():
+    sources=json.loads((ROOT/'tools/photo_articles.json').read_text(encoding='utf-8'))
     result={}
-    keys=list(names)
-    for start in range(0,len(keys),15):
-        batch=keys[start:start+15]
-        args={'action':'query','format':'json','formatversion':'2','prop':'imageinfo',
-              'iiprop':'url|extmetadata','iiurlwidth':'960','titles':'|'.join('File:'+n for n in batch)}
-        try:
-            data=json.loads(get('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(args)))
-            for p in data.get('query',{}).get('pages',[]):
-                title=p.get('title','')
-                key=names.get(title.removeprefix('File:').replace('_',' '))
-                if key:
-                    m=metadata(p)
-                    if m:result[key]=m
-        except Exception as exc:
-            print('::warning::Commons metadata unavailable:',exc)
-        time.sleep(1)
+    for lang in sorted(set(v[0] for v in sources.values())):
+        entries={k:v[1] for k,v in sources.items() if v[0]==lang}
+        titles=list(dict.fromkeys(entries.values()))
+        for start in range(0,len(titles),20):
+            batch=titles[start:start+20]
+            try:
+                q=api(lang+'.wikipedia.org',{'action':'query','format':'json','formatversion':'2','prop':'pageimages','piprop':'name','pilicense':'free','redirects':'1','titles':'|'.join(batch)}).get('query',{})
+                aliases={norm(x['from']):norm(x['to']) for x in q.get('normalized',[])+q.get('redirects',[])}
+                for page in q.get('pages',[]):
+                    name=page.get('pageimage')
+                    if not name or not re.search(r'\.(?:jpe?g|png|webp)$',name,re.I) or page.get('missing') is not None:continue
+                    for key,title in entries.items():
+                        if title in batch and canonical(title,aliases)==norm(page.get('title','')):result[key]=name
+            except Exception as exc:print('::warning::Article image lookup unavailable:',lang,exc)
+            time.sleep(.25)
     return result
-def main():
-    verified=collect()
-    credits={}
-    for key in FILES:
-        dest=OUT/(key+'.jpg')
-        # Never retain an old image whose rights cannot currently be verified.
-        if dest.exists():dest.unlink()
-        m=verified.get(key)
-        if not m:
-            print('::warning::Skipping unverified Commons image',key)
-            continue
+
+def collect(candidates):
+    names=list(dict.fromkeys(n for choices in candidates.values() for n in choices))
+    result={}
+    for start in range(0,len(names),12):
+        batch=names[start:start+12]
         try:
-            raw=get(m['url'])
-            if len(raw)>25_000_000:raise ValueError('image too large')
-            with Image.open(io.BytesIO(raw)) as im:
-                img=ImageOps.exif_transpose(im).convert('RGB')
-                img.thumbnail((960,960))
-                img.save(dest,'JPEG',quality=84,optimize=True)
-            credits[key]={k:v for k,v in m.items() if k!='url'}
-            print('Packaged',key,m['title'])
-        except Exception as exc:
-            if dest.exists():dest.unlink()
-            print('::warning::Image unavailable',key,str(exc))
-        time.sleep(.5)
+            q=api('commons.wikimedia.org',{'action':'query','format':'json','formatversion':'2','prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':'800','redirects':'1','titles':'|'.join('File:'+n for n in batch)}).get('query',{})
+            aliases={norm(x['from']):norm(x['to']) for x in q.get('normalized',[])+q.get('redirects',[])}
+            pages={norm(p.get('title','')):p for p in q.get('pages',[])}
+            for name in batch:
+                page=pages.get(canonical('File:'+name,aliases))
+                if page:
+                    m=metadata(page)
+                    if m:result[name]=m
+        except Exception as exc:print('::warning::Commons metadata unavailable:',exc)
+        time.sleep(.25)
+    return result
+
+def main():
+    catalog=json.loads((ROOT/'app/src/main/assets/catalog.json').read_text(encoding='utf-8'))
+    recipes={r['id']:r['title'] for r in catalog['recipes']}
+    candidates={key:[name] for key,(name,*_) in FILES.items() if key in recipes}
+    for key,name in article_files().items():
+        if key in recipes and name not in candidates.setdefault(key,[]):candidates[key].append(name)
+    verified=collect(candidates)
+    credits={}
+    used=set()
+    for key,choices in candidates.items():
+        dest=OUT/(key+'.jpg')
+        if dest.exists():dest.unlink()
+        for name in choices:
+            m=verified.get(name)
+            if not m or m['source'] in used:continue
+            try:
+                raw=get(m['url'])
+                if len(raw)>25_000_000:raise ValueError('image too large')
+                with Image.open(io.BytesIO(raw)) as im:
+                    img=ImageOps.exif_transpose(im).convert('RGB')
+                    if min(img.size)<220:raise ValueError('resolution too low')
+                    img.thumbnail((800,800))
+                    img.save(dest,'JPEG',quality=82,optimize=True)
+                credits[key]={k:v for k,v in m.items() if k!='url'}
+                credits[key]['recipe_title']=recipes[key]
+                used.add(m['source'])
+                print('Packaged',key,recipes[key],m['title'])
+                break
+            except Exception as exc:
+                if dest.exists():dest.unlink()
+                print('::warning::Image unavailable',key,str(exc))
+            time.sleep(.25)
+        if key not in credits:print('::warning::No verified photo',key,recipes[key])
+    for path in OUT.glob('r*.jpg'):
+        if path.stem not in credits:path.unlink()
     (OUT/'credits.json').write_text(json.dumps(credits,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(f'Packaged {len(credits)}/{len(FILES)} verified photos')
+    report={'total':len(recipes),'packaged':len(credits),'candidate_recipes':len(candidates),'missing':[{'id':k,'title':v} for k,v in recipes.items() if k not in credits]}
+    (ROOT/'photo_coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+    print(f"Packaged {len(credits)}/{len(recipes)} recipe photos (verified attribution and downloaded files)")
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:f.write(f"### Recipe photos\n\nPackaged **{len(credits)}/{len(recipes)}**. Remaining: **{len(recipes)-len(credits)}**.\n")
 if __name__=='__main__':main()

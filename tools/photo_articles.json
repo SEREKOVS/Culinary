@@ -1,0 +1,386 @@
+{
+  "r001": [
+    "ro",
+    "Ciorbă de perișoare"
+  ],
+  "r003": [
+    "en",
+    "Bolognese sauce"
+  ],
+  "r005": [
+    "en",
+    "Oatmeal"
+  ],
+  "r009": [
+    "en",
+    "Vegetable soup"
+  ],
+  "r010": [
+    "ro",
+    "Ciorbă de fasole"
+  ],
+  "r012": [
+    "en",
+    "Greek salad"
+  ],
+  "r013": [
+    "en",
+    "Chickpea salad"
+  ],
+  "r014": [
+    "en",
+    "Pumpkin soup"
+  ],
+  "r015": [
+    "en",
+    "Lentil soup"
+  ],
+  "r016": [
+    "ro",
+    "Cartofi țărănești"
+  ],
+  "r020": [
+    "ro",
+    "Varză călită"
+  ],
+  "r022": [
+    "en",
+    "Vegetable rice"
+  ],
+  "r023": [
+    "en",
+    "Pasta with tuna"
+  ],
+  "r024": [
+    "en",
+    "Mushroom pasta"
+  ],
+  "r027": [
+    "ro",
+    "Clătită"
+  ],
+  "r028": [
+    "en",
+    "Rice pudding"
+  ],
+  "r029": [
+    "en",
+    "Baked apple"
+  ],
+  "r030": [
+    "en",
+    "Fruit salad"
+  ],
+  "r033": [
+    "en",
+    "Hummus"
+  ],
+  "r034": [
+    "en",
+    "Potato salad"
+  ],
+  "r037": [
+    "en",
+    "Shakshouka"
+  ],
+  "r038": [
+    "en",
+    "Bruschetta"
+  ],
+  "r040": [
+    "en",
+    "Semolina pudding"
+  ],
+  "r044": [
+    "en",
+    "Mushroom risotto"
+  ],
+  "r045": [
+    "en",
+    "Pizza Margherita"
+  ],
+  "r047": [
+    "en",
+    "Huevos rancheros"
+  ],
+  "r050": [
+    "en",
+    "Guacamole"
+  ],
+  "r052": [
+    "en",
+    "Pancake"
+  ],
+  "r053": [
+    "en",
+    "Cheeseburger"
+  ],
+  "r054": [
+    "en",
+    "Macaroni and cheese"
+  ],
+  "r055": [
+    "en",
+    "Chocolate brownie"
+  ],
+  "r056": [
+    "en",
+    "Croque monsieur"
+  ],
+  "r057": [
+    "en",
+    "Ratatouille"
+  ],
+  "r059": [
+    "es",
+    "Pan con tomate"
+  ],
+  "r060": [
+    "es",
+    "Paella de pollo"
+  ],
+  "r061": [
+    "en",
+    "Spanish omelette"
+  ],
+  "r063": [
+    "en",
+    "Caldo verde"
+  ],
+  "r067": [
+    "en",
+    "Moussaka"
+  ],
+  "r071": [
+    "en",
+    "Full breakfast"
+  ],
+  "r072": [
+    "en",
+    "Fish and chips"
+  ],
+  "r074": [
+    "en",
+    "Goulash"
+  ],
+  "r075": [
+    "en",
+    "Chicken paprikash"
+  ],
+  "r077": [
+    "en",
+    "Borscht"
+  ],
+  "r080": [
+    "en",
+    "Menemen (food)"
+  ],
+  "r082": [
+    "en",
+    "İmam bayıldı"
+  ],
+  "r083": [
+    "en",
+    "Pancakes with maple syrup"
+  ],
+  "r084": [
+    "en",
+    "Poutine"
+  ],
+  "r085": [
+    "en",
+    "Feijoada"
+  ],
+  "r086": [
+    "en",
+    "Moqueca"
+  ],
+  "r087": [
+    "en",
+    "Empanada"
+  ],
+  "r089": [
+    "en",
+    "Lomo saltado"
+  ],
+  "r097": [
+    "en",
+    "Bibimbap"
+  ],
+  "r098": [
+    "en",
+    "Kimchi fried rice"
+  ],
+  "r100": [
+    "en",
+    "Chana masala"
+  ],
+  "r101": [
+    "en",
+    "Butter chicken"
+  ],
+  "r103": [
+    "en",
+    "Pad thai"
+  ],
+  "r106": [
+    "en",
+    "Fatteh"
+  ],
+  "r107": [
+    "en",
+    "Tabbouleh"
+  ],
+  "r108": [
+    "en",
+    "Mujaddara"
+  ],
+  "r112": [
+    "en",
+    "Koshary"
+  ],
+  "r113": [
+    "en",
+    "Avocado toast"
+  ],
+  "r120": [
+    "en",
+    "Roasted chickpeas"
+  ],
+  "r125": [
+    "en",
+    "Caprese salad"
+  ],
+  "r143": [
+    "en",
+    "Minestrone"
+  ],
+  "r149": [
+    "en",
+    "Red beans and rice"
+  ],
+  "r161": [
+    "en",
+    "Butternut squash soup"
+  ],
+  "r166": [
+    "en",
+    "Watermelon and feta salad"
+  ],
+  "r168": [
+    "en",
+    "Tuna melt"
+  ],
+  "r177": [
+    "ro",
+    "Ciorbă rădăuțeană"
+  ],
+  "r178": [
+    "ro",
+    "Ciorbă de pui a la grec"
+  ],
+  "r181": [
+    "ro",
+    "Ostropel"
+  ],
+  "r186": [
+    "ro",
+    "Sarmale de post"
+  ],
+  "r188": [
+    "ro",
+    "Fasole bătută"
+  ],
+  "r193": [
+    "en",
+    "Gratin dauphinois"
+  ],
+  "r196": [
+    "en",
+    "Sweet potato fries"
+  ],
+  "r210": [
+    "en",
+    "Tofu scramble"
+  ],
+  "r211": [
+    "en",
+    "Asparagus risotto"
+  ],
+  "r225": [
+    "tr",
+    "Mercimek çorbası"
+  ],
+  "r226": [
+    "en",
+    "Mercimek köftesi"
+  ],
+  "r227": [
+    "en",
+    "Fattoush"
+  ],
+  "r232": [
+    "en",
+    "Pico de gallo"
+  ],
+  "r234": [
+    "en",
+    "French onion soup"
+  ],
+  "r235": [
+    "en",
+    "Chicken chasseur"
+  ],
+  "r236": [
+    "en",
+    "Vichyssoise"
+  ],
+  "r237": [
+    "en",
+    "Gazpacho"
+  ],
+  "r238": [
+    "en",
+    "Salmorejo"
+  ],
+  "r240": [
+    "en",
+    "Potato pancake"
+  ],
+  "r244": [
+    "pt",
+    "Bacalhau com todos"
+  ],
+  "r245": [
+    "en",
+    "Pastéis de bacalhau"
+  ],
+  "r246": [
+    "pt",
+    "Arroz-doce"
+  ],
+  "r248": [
+    "en",
+    "Mizeria"
+  ],
+  "r249": [
+    "pl",
+    "Kapusta z grzybami"
+  ],
+  "r251": [
+    "en",
+    "Hasselback potatoes"
+  ],
+  "r252": [
+    "en",
+    "Black bean soup"
+  ],
+  "r254": [
+    "en",
+    "Bean salad"
+  ],
+  "r266": [
+    "en",
+    "Stir-fried bok choy"
+  ]
+}
