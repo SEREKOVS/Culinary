@@ -1,0 +1,25 @@
+import json,re,unittest
+from pathlib import Path
+ASSETS=Path(__file__).resolve().parents[1]/'app/src/main/assets'
+def load(name):
+    return json.loads((ASSETS/name).read_text(encoding='utf-8'))
+class RecipeSourcesTest(unittest.TestCase):
+    def test_source_links_and_reference_nutrition(self):
+        recipes={r['id']:r for r in load('catalog.json')['recipes']}
+        sources=load('recipe_sources.json')['recipes']
+        self.assertEqual(len(sources),21)
+        for rid,s in sources.items():
+            self.assertIn(rid,recipes)
+            self.assertTrue(s['url'].startswith('https://'))
+            self.assertTrue(s['publisher'])
+            self.assertTrue(s['note'])
+            self.assertEqual(recipes[rid]['review'],'draft')
+            for k,v in (s.get('reference_nutrition') or {}).items():
+                self.assertIsInstance(v,(int,float))
+                self.assertGreaterEqual(v,0)
+    def test_side_dishes_are_separate(self):
+        recipes=load('catalog.json')['recipes']
+        sides=[r for r in recipes if r['meal']=='garnitura']
+        self.assertEqual(len(sides),5)
+        self.assertEqual({r['id'] for r in sides},{'r136','r137','r138','r141','r144'})
+if __name__=='__main__':unittest.main()
