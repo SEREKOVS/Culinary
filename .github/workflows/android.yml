@@ -58,6 +58,11 @@ jobs:
           mkdir -p /tmp/culinary-finance-tests
           javac -d /tmp/culinary-finance-tests app/src/main/java/ro/culinary/app/FinanceMath.java tests/java/FinanceMathTest.java
           java -cp /tmp/culinary-finance-tests ro.culinary.app.FinanceMathTest
+      - name: Test widget calendar and meal slots
+        run: |
+          mkdir -p /tmp/culinary-widget-tests
+          javac -d /tmp/culinary-widget-tests app/src/main/java/ro/culinary/app/WidgetMath.java tests/java/WidgetMathTest.java
+          java -cp /tmp/culinary-widget-tests ro.culinary.app.WidgetMathTest
       - name: Prepare preinstalled Android SDK
         shell: bash
         run: |

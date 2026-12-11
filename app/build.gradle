@@ -6,8 +6,8 @@ android {
   applicationId 'ro.culinary.app'
   minSdk 24
   targetSdk 35
-  versionCode 37
-  versionName '0.31.2-dev'
+  versionCode 38
+  versionName '0.31.3-dev'
  }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
  buildTypes { release { minifyEnabled false } }
